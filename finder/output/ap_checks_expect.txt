@@ -1,0 +1,41 @@
+--- matter density 0.27 instead of 0.3152: along the line of sight all looks longer by SDSS +0.27%, BGS20 +0.63%, BGS +1.02%, BOSS1 +1.28%, BOSS2 +1.90%, LRG1 +1.64%, LRG2 +2.07%, LRG+ELG +2.46%
+SDSS     24 simulated surveys | in the wrong map, read with the right one, they show a stretch of +0.0032 ± 0.0006 (should be +0.0027) | with both in the same map the stretch moves by ± 0.0030, the motions by ± 0.032
+BGS20    24 simulated surveys | in the wrong map, read with the right one, they show a stretch of +0.0070 ± 0.0011 (should be +0.0063) | with both in the same map the stretch moves by ± 0.0055, the motions by ± 0.023
+BGS      24 simulated surveys | in the wrong map, read with the right one, they show a stretch of +0.0073 ± 0.0025 (should be +0.0102) | with both in the same map the stretch moves by ± 0.0123, the motions by ± 0.040
+BOSS1    24 simulated surveys | in the wrong map, read with the right one, they show a stretch of +0.0111 ± 0.0013 (should be +0.0128) | with both in the same map the stretch moves by ± 0.0063, the motions by ± 0.020
+BOSS2    24 simulated surveys | in the wrong map, read with the right one, they show a stretch of +0.0153 ± 0.0024 (should be +0.0190) | with both in the same map the stretch moves by ± 0.0117, the motions by ± 0.036
+LRG1     24 simulated surveys | in the wrong map, read with the right one, they show a stretch of +0.0144 ± 0.0022 (should be +0.0164) | with both in the same map the stretch moves by ± 0.0109, the motions by ± 0.041
+LRG2     24 simulated surveys | in the wrong map, read with the right one, they show a stretch of +0.0146 ± 0.0023 (should be +0.0207) | with both in the same map the stretch moves by ± 0.0111, the motions by ± 0.038
+LRG+ELG  24 simulated surveys | in the wrong map, read with the right one, they show a stretch of +0.0134 ± 0.0025 (should be +0.0246) | with both in the same map the stretch moves by ± 0.0124, the motions by ± 0.028
+all eight, stretch: moves by ± 0.0036, the error of the result itself is 0.0130 | control: in the wrong map, read with the right one, simulated +0.0108, should be +0.0142
+all eight, motions: moves by ± 0.0167, the error of the result itself is 0.0502
+--- matter density 0.37 instead of 0.3152: along the line of sight all looks longer by SDSS -0.32%, BGS20 -0.73%, BGS -1.16%, BOSS1 -1.44%, BOSS2 -2.04%, LRG1 -1.79%, LRG2 -2.20%, LRG+ELG -2.55%
+SDSS     24 simulated surveys | in the wrong map, read with the right one, they show a stretch of -0.0045 ± 0.0005 (should be -0.0032) | with both in the same map the stretch moves by ± 0.0026, the motions by ± 0.026
+BGS20    24 simulated surveys | in the wrong map, read with the right one, they show a stretch of -0.0073 ± 0.0011 (should be -0.0073) | with both in the same map the stretch moves by ± 0.0055, the motions by ± 0.019
+BGS      24 simulated surveys | in the wrong map, read with the right one, they show a stretch of -0.0178 ± 0.0025 (should be -0.0116) | with both in the same map the stretch moves by ± 0.0121, the motions by ± 0.042
+BOSS1    24 simulated surveys | in the wrong map, read with the right one, they show a stretch of -0.0178 ± 0.0013 (should be -0.0144) | with both in the same map the stretch moves by ± 0.0062, the motions by ± 0.018
+BOSS2    24 simulated surveys | in the wrong map, read with the right one, they show a stretch of -0.0293 ± 0.0029 (should be -0.0204) | with both in the same map the stretch moves by ± 0.0143, the motions by ± 0.032
+LRG1     24 simulated surveys | in the wrong map, read with the right one, they show a stretch of -0.0189 ± 0.0020 (should be -0.0179) | with both in the same map the stretch moves by ± 0.0098, the motions by ± 0.037
+LRG2     24 simulated surveys | in the wrong map, read with the right one, they show a stretch of -0.0256 ± 0.0020 (should be -0.0220) | with both in the same map the stretch moves by ± 0.0097, the motions by ± 0.035
+LRG+ELG  24 simulated surveys | in the wrong map, read with the right one, they show a stretch of -0.0350 ± 0.0017 (should be -0.0255) | with both in the same map the stretch moves by ± 0.0085, the motions by ± 0.014
+all eight, stretch: moves by ± 0.0027, the error of the result itself is 0.0130 | control: in the wrong map, read with the right one, simulated -0.0193, should be -0.0154
+all eight, motions: moves by ± 0.0099, the error of the result itself is 0.0502
+
+SDSS     north against east              ± 0.0644 | the simulated surveys themselves +0.0076 ± 0.0070 | the answer to a stretch across the sky is 0.19 of that along the line of sight | 25 fast mocks, 24 stretched
+SDSS     one diagonal against the other  ± 0.0645 | the simulated surveys themselves +0.0025 ± 0.0064 | the answer to a stretch across the sky is 0.19 of that along the line of sight | 25 fast mocks, 24 stretched
+BGS20    north against east              ± 0.0144 | the simulated surveys themselves +0.0079 ± 0.0026 | the answer to a stretch across the sky is 0.73 of that along the line of sight | 25 fast mocks, 24 stretched
+BGS20    one diagonal against the other  ± 0.0146 | the simulated surveys themselves +0.0054 ± 0.0024 | the answer to a stretch across the sky is 0.73 of that along the line of sight | 25 fast mocks, 24 stretched
+BGS      north against east              ± 0.0338 | the simulated surveys themselves +0.0035 ± 0.0041 | the answer to a stretch across the sky is 0.56 of that along the line of sight | 200 fast mocks, 24 stretched
+BGS      one diagonal against the other  ± 0.0340 | the simulated surveys themselves +0.0019 ± 0.0052 | the answer to a stretch across the sky is 0.56 of that along the line of sight | 200 fast mocks, 24 stretched
+BOSS1    north against east              ± 0.0160 | the simulated surveys themselves +0.0013 ± 0.0024 | the answer to a stretch across the sky is 0.66 of that along the line of sight | 200 fast mocks, 24 stretched
+BOSS1    one diagonal against the other  ± 0.0160 | the simulated surveys themselves -0.0019 ± 0.0026 | the answer to a stretch across the sky is 0.66 of that along the line of sight | 200 fast mocks, 24 stretched
+BOSS2    north against east              ± 0.0222 | the simulated surveys themselves +0.0038 ± 0.0036 | the answer to a stretch across the sky is 0.54 of that along the line of sight | 200 fast mocks, 24 stretched
+BOSS2    one diagonal against the other  ± 0.0222 | the simulated surveys themselves +0.0037 ± 0.0033 | the answer to a stretch across the sky is 0.54 of that along the line of sight | 200 fast mocks, 24 stretched
+LRG1     north against east              ± 0.0254 | the simulated surveys themselves +0.0099 ± 0.0044 | the answer to a stretch across the sky is 0.61 of that along the line of sight | 200 fast mocks, 24 stretched
+LRG1     one diagonal against the other  ± 0.0253 | the simulated surveys themselves +0.0058 ± 0.0035 | the answer to a stretch across the sky is 0.61 of that along the line of sight | 200 fast mocks, 24 stretched
+LRG2     north against east              ± 0.0191 | the simulated surveys themselves +0.0071 ± 0.0026 | the answer to a stretch across the sky is 0.62 of that along the line of sight | 200 fast mocks, 24 stretched
+LRG2     one diagonal against the other  ± 0.0194 | the simulated surveys themselves +0.0065 ± 0.0032 | the answer to a stretch across the sky is 0.62 of that along the line of sight | 200 fast mocks, 24 stretched
+LRG+ELG  north against east              ± 0.0141 | the simulated surveys themselves +0.0091 ± 0.0019 | the answer to a stretch across the sky is 0.60 of that along the line of sight | 200 fast mocks, 24 stretched
+LRG+ELG  one diagonal against the other  ± 0.0141 | the simulated surveys themselves -0.0001 ± 0.0020 | the answer to a stretch across the sky is 0.60 of that along the line of sight | 200 fast mocks, 24 stretched
+all eight, north against east: ± 0.0073
+all eight, one diagonal against the other: ± 0.0073

@@ -1,0 +1,5 @@
+LRG2 NGC: 515137 galaxies, 10301122 random points (made in 22 s), 4 threads
+set up in 0.3 s
+smoothing 1.0 of a spacing (16.4 Mpc/h): 2.2 s, 40 million cells, peak 5.3 GB | 2813 voids, 1835 clear of the edges | grid moved: found within 5 Mpc/h 0.80, largest 300 0.87; within 15 Mpc/h 0.93, 0.99
+smoothing 0.6 of a spacing (16.4 Mpc/h): 7.6 s, 182 million cells, peak 12.3 GB | 11953 voids, 8292 clear of the edges | grid moved: found within 5 Mpc/h 0.87, largest 300 0.94; within 15 Mpc/h 0.92, 0.97
+pairs out to 120 Mpc/h for 8292 small voids: 1.3e+07 with galaxies in 0.1 s, 2.6e+08 with random points in 1.0 s

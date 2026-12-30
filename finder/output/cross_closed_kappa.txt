@@ -1,0 +1,65 @@
+planck 9 done
+planck 0 done
+planck 7 done
+planck 6 done
+planck 4 done
+planck 2 done
+planck 1 done
+planck 3 done
+planck 5 done
+planck 8 done
+act 9 done
+act 4 done
+act 2 done
+act 7 done
+act 6 done
+act 0 done
+act 3 done
+act 1 done
+act 5 done
+act 8 done
+planck 10 done
+planck 11 done
+planck 12 done
+planck 15 done
+planck 13 done
+planck 16 done
+planck 14 done
+planck 18 done
+planck 17 done
+planck 19 done
+act 10 done
+act 11 done
+act 12 done
+act 16 done
+act 15 done
+act 17 done
+act 13 done
+act 14 done
+act 18 done
+act 19 done
+planck SDSS     amplitude, should be 1 | alone: large 0.97 ± 0.53, small 1.08 ± 0.45, vide too few | noisy: large -0.06 ± 1.12, small 1.05 ± 1.20, vide too few
+planck BGS20    amplitude, should be 1 | alone: large 0.99 ± 0.18, small 1.00 ± 0.08, vide 1.24 ± 0.25 | noisy: large 0.44 ± 0.49, small 0.57 ± 0.12, vide 1.87 ± 0.66
+planck BGS      amplitude, should be 1 | alone: large 1.00 ± 0.04, small 1.00 ± 0.03, vide 1.05 ± 0.17 | noisy: large 0.86 ± 0.14, small 0.92 ± 0.11, vide 0.89 ± 1.58
+planck BOSS1    amplitude, should be 1 | alone: large 1.00 ± 0.01, small 1.00 ± 0.01, vide 1.02 ± 0.03 | noisy: large 1.06 ± 0.04, small 1.02 ± 0.04, vide 1.02 ± 0.07
+planck BOSS2    amplitude, should be 1 | alone: large 1.00 ± 0.02, small 1.00 ± 0.01, vide 1.01 ± 0.03 | noisy: large 0.99 ± 0.04, small 1.02 ± 0.03, vide 1.07 ± 0.09
+planck LRG1     amplitude, should be 1 | alone: large 1.00 ± 0.03, small 1.00 ± 0.01, vide 1.01 ± 0.04 | noisy: large 0.90 ± 0.08, small 0.98 ± 0.08, vide 0.94 ± 0.12
+planck LRG2     amplitude, should be 1 | alone: large 1.00 ± 0.02, small 1.00 ± 0.01, vide 1.01 ± 0.02 | noisy: large 0.97 ± 0.04, small 0.99 ± 0.05, vide 0.96 ± 0.08
+planck LRG+ELG  amplitude, should be 1 | alone: large 1.00 ± 0.01, small 1.00 ± 0.00, vide 1.00 ± 0.02 | noisy: large 0.95 ± 0.05, small 0.95 ± 0.03, vide 1.05 ± 0.08
+act    SDSS     amplitude, should be 1 | alone: large too few, small 1.10 ± 0.49, vide too few | noisy: large too few, small -0.50 ± 2.28, vide too few
+act    BGS20    amplitude, should be 1 | alone: large 1.00 ± 0.15, small 1.00 ± 0.11, vide 0.91 ± 0.33 | noisy: large 0.33 ± 0.43, small 0.21 ± 0.39, vide 1.22 ± 0.66
+act    BGS      amplitude, should be 1 | alone: large 1.00 ± 0.04, small 1.00 ± 0.03, vide 1.04 ± 0.15 | noisy: large 0.79 ± 0.18, small 0.86 ± 0.21, vide 1.27 ± 1.08
+act    BOSS1    amplitude, should be 1 | alone: large 1.00 ± 0.01, small 1.00 ± 0.01, vide 1.01 ± 0.03 | noisy: large 1.07 ± 0.08, small 0.99 ± 0.07, vide 1.08 ± 0.13
+act    BOSS2    amplitude, should be 1 | alone: large 1.00 ± 0.02, small 1.00 ± 0.01, vide 1.01 ± 0.03 | noisy: large 1.01 ± 0.05, small 1.03 ± 0.04, vide 1.02 ± 0.09
+act    LRG1     amplitude, should be 1 | alone: large 1.00 ± 0.03, small 1.00 ± 0.01, vide 1.01 ± 0.05 | noisy: large 1.07 ± 0.11, small 1.01 ± 0.08, vide 0.84 ± 0.27
+act    LRG2     amplitude, should be 1 | alone: large 1.00 ± 0.01, small 1.00 ± 0.01, vide 1.01 ± 0.02 | noisy: large 0.99 ± 0.04, small 1.02 ± 0.04, vide 1.04 ± 0.11
+act    LRG+ELG  amplitude, should be 1 | alone: large 1.00 ± 0.01, small 1.00 ± 0.00, vide 1.00 ± 0.02 | noisy: large 1.01 ± 0.05, small 0.98 ± 0.04, vide 1.05 ± 0.04
+all maps, large and small, SDSS     alone 1.04 ± 0.33, noisy 0.38 ± 1.38, error of one survey 7.42
+all maps, large and small, BGS20    alone 1.00 ± 0.12, noisy 0.36 ± 0.27, error of one survey 1.03
+all maps, large and small, BGS      alone 1.00 ± 0.03, noisy 0.89 ± 0.12, error of one survey 0.44
+all maps, large and small, BOSS1    alone 1.00 ± 0.01, noisy 1.03 ± 0.05, error of one survey 0.17
+all maps, large and small, BOSS2    alone 1.00 ± 0.01, noisy 1.02 ± 0.03, error of one survey 0.11
+all maps, large and small, LRG1     alone 1.00 ± 0.02, noisy 0.98 ± 0.06, error of one survey 0.22
+all maps, large and small, LRG2     alone 1.00 ± 0.01, noisy 1.00 ± 0.04, error of one survey 0.18
+all maps, large and small, LRG+ELG  alone 1.00 ± 0.01, noisy 0.98 ± 0.04, error of one survey 0.15
+all samples together, by the inverse squares of their errors: alone 1.000 ± 0.006, noisy 1.000 ± 0.022

@@ -1,0 +1,2 @@
+growth: rms miss of the average 0.0419, the errors say 0.0288, so all samples get one more error of 0.0304, the same in all. The misses of two samples go together by 0.50, the errors said 0.11, and say 0.35 now
+stretch: rms miss of the average 0.0109, the errors say 0.0080, so all samples get one more error of 0.0074, the same in all. The misses of two samples go together by 0.38, the errors said 0.01, and say 0.21 now

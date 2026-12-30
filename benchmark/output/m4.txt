@@ -1,0 +1,62 @@
+videC
+   all, equal                 S/N 0.210  N=4688
+   weight = expected depth    S/N 0.301  N=4688
+   R>2 mean sep               S/N 0.242  N=3688
+   largest 500                S/N 0.180  N=500
+   best 500 by score          S/N 0.198  N=500
+   largest 1000               S/N 0.217  N=1000
+   best 1000 by score         S/N 0.240  N=1000
+   largest 2000               S/N 0.235  N=2000
+   best 2000 by score         S/N 0.283  N=2000
+   ZOBOV contrast >1.57       S/N 0.100  N=304
+   core density <0.2          S/N 0.245  N=1037
+vide
+   all, equal                 S/N 0.106  N=4688
+   weight = expected depth    S/N 0.251  N=4688
+   R>2 mean sep               S/N 0.170  N=3688
+   largest 500                S/N 0.167  N=500
+   best 500 by score          S/N 0.190  N=500
+   largest 1000               S/N 0.195  N=1000
+   best 1000 by score         S/N 0.231  N=1000
+   largest 2000               S/N 0.204  N=2000
+   best 2000 by score         S/N 0.255  N=2000
+   ZOBOV contrast >1.57       S/N 0.100  N=304
+voxel
+   all, equal                 S/N 0.309  N=9563
+   weight = expected depth    S/N 0.357  N=9563
+   R>2 mean sep               S/N 0.331  N=4454
+   largest 500                S/N 0.189  N=500
+   best 500 by score          S/N 0.179  N=500
+   largest 1000               S/N 0.232  N=1000
+   best 1000 by score         S/N 0.229  N=1000
+   largest 2000               S/N 0.281  N=2000
+   best 2000 by score         S/N 0.283  N=2000
+swater
+   all, equal                 S/N 0.291  N=2897
+   weight = expected depth    S/N 0.321  N=2897
+   R>2 mean sep               S/N 0.312  N=2376
+   largest 500                S/N 0.215  N=500
+   best 500 by score          S/N 0.220  N=500
+   largest 1000               S/N 0.268  N=1000
+   best 1000 by score         S/N 0.266  N=1000
+   largest 2000               S/N 0.311  N=2000
+   best 2000 by score         S/N 0.313  N=2000
+exodus
+   all, equal                 S/N 0.205  N=8934
+   weight = expected depth    S/N 0.357  N=8934
+   R>2 mean sep               S/N 0.262  N=1308
+   largest 500                S/N 0.214  N=500
+   best 500 by score          S/N 0.207  N=500
+   largest 1000               S/N 0.247  N=1000
+   best 1000 by score         S/N 0.245  N=1000
+   largest 2000               S/N 0.272  N=2000
+   best 2000 by score         S/N 0.290  N=2000
+versus
+   all, equal                 S/N 0.280  N=1733
+   weight = expected depth    S/N 0.286  N=1733
+   R>2 mean sep               S/N 0.262  N=1196
+   largest 500                S/N 0.208  N=500
+   best 500 by score          S/N 0.197  N=500
+   largest 1000               S/N 0.253  N=1000
+   best 1000 by score         S/N 0.250  N=1000
+true matter minima, top 2000: 0.345  all galaxies as (negative) weights: 0.903

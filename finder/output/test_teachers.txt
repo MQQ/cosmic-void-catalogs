@@ -1,0 +1,104 @@
+===== BGS large
+taught by DESI, in DESI       8516 voids, truly empty 0.747, expected 0.748 | error of the chance (Brier) 0.1213, knowing only the average 0.1890 | largest miss of a bin 0.053 | the safest tenth: 0.993 | 0.06:0.05 0.15:0.15 0.25:0.26 0.35:0.36 0.45:0.40 0.55:0.51 0.65:0.67 0.75:0.75 0.86:0.85 0.96:0.96
+taught by DESI, in no fibre lost   33968 voids, truly empty 0.761, expected 0.745 | error of the chance (Brier) 0.1215, knowing only the average 0.1819 | largest miss of a bin 0.061 | the safest tenth: 0.994 | 0.06:0.07 0.15:0.16 0.25:0.30 0.35:0.40 0.45:0.51 0.55:0.59 0.65:0.66 0.75:0.76 0.86:0.86 0.96:0.96
+taught by DESI, in ours (r00)   33591 voids, truly empty 0.720, expected 0.693 | error of the chance (Brier) 0.1411, knowing only the average 0.2017 | largest miss of a bin 0.073 | the safest tenth: 0.987 | 0.06:0.10 0.15:0.21 0.25:0.32 0.35:0.42 0.45:0.51 0.55:0.60 0.65:0.69 0.75:0.77 0.85:0.85 0.95:0.96
+    taught by DESI           tested in DESI             4254 voids, truly empty 0.740, expected 0.748, Brier 0.1287
+    taught by DESI           tested in no fibre lost   16976 voids, truly empty 0.756, expected 0.746, Brier 0.1241
+    taught by DESI           tested in ours (r00)      16675 voids, truly empty 0.722, expected 0.700, Brier 0.1428
+    taught by no fibre lost  tested in DESI             4254 voids, truly empty 0.740, expected 0.756, Brier 0.1292
+    taught by no fibre lost  tested in no fibre lost   16976 voids, truly empty 0.756, expected 0.757, Brier 0.1229
+    taught by no fibre lost  tested in ours (r00)      16675 voids, truly empty 0.722, expected 0.710, Brier 0.1397
+    taught by ours (r00)     tested in DESI             4254 voids, truly empty 0.740, expected 0.766, Brier 0.1283
+    taught by ours (r00)     tested in no fibre lost   16976 voids, truly empty 0.756, expected 0.763, Brier 0.1223
+    taught by ours (r00)     tested in ours (r00)      16675 voids, truly empty 0.722, expected 0.720, Brier 0.1383
+===== LRG1 large
+taught by DESI, in DESI      18587 voids, truly empty 0.716, expected 0.718 | error of the chance (Brier) 0.1383, knowing only the average 0.2031 | largest miss of a bin 0.016 | the safest tenth: 0.990 | 0.06:0.05 0.15:0.15 0.25:0.25 0.35:0.36 0.45:0.46 0.55:0.54 0.65:0.65 0.75:0.75 0.85:0.84 0.96:0.96
+taught by DESI, in no fibre lost   73549 voids, truly empty 0.721, expected 0.710 | error of the chance (Brier) 0.1400, knowing only the average 0.2012 | largest miss of a bin 0.048 | the safest tenth: 0.989 | 0.06:0.07 0.15:0.16 0.25:0.29 0.35:0.38 0.45:0.50 0.55:0.58 0.65:0.68 0.75:0.75 0.85:0.85 0.96:0.96
+taught by DESI, in ours (r00)   73970 voids, truly empty 0.717, expected 0.708 | error of the chance (Brier) 0.1393, knowing only the average 0.2029 | largest miss of a bin 0.027 | the safest tenth: 0.991 | 0.06:0.06 0.15:0.17 0.25:0.27 0.35:0.38 0.45:0.48 0.55:0.57 0.65:0.66 0.75:0.76 0.85:0.85 0.96:0.96
+    taught by DESI           tested in DESI             9371 voids, truly empty 0.717, expected 0.716, Brier 0.1411
+    taught by DESI           tested in no fibre lost   36815 voids, truly empty 0.724, expected 0.711, Brier 0.1408
+    taught by DESI           tested in ours (r00)      37011 voids, truly empty 0.716, expected 0.707, Brier 0.1403
+    taught by no fibre lost  tested in DESI             9371 voids, truly empty 0.717, expected 0.730, Brier 0.1412
+    taught by no fibre lost  tested in no fibre lost   36815 voids, truly empty 0.724, expected 0.724, Brier 0.1390
+    taught by no fibre lost  tested in ours (r00)      37011 voids, truly empty 0.716, expected 0.720, Brier 0.1392
+    taught by ours (r00)     tested in DESI             9371 voids, truly empty 0.717, expected 0.729, Brier 0.1410
+    taught by ours (r00)     tested in no fibre lost   36815 voids, truly empty 0.724, expected 0.723, Brier 0.1392
+    taught by ours (r00)     tested in ours (r00)      37011 voids, truly empty 0.716, expected 0.718, Brier 0.1392
+===== LRG2 large
+taught by DESI, in DESI      33083 voids, truly empty 0.697, expected 0.697 | error of the chance (Brier) 0.1462, knowing only the average 0.2114 | largest miss of a bin 0.023 | the safest tenth: 0.988 | 0.06:0.04 0.15:0.15 0.25:0.27 0.35:0.37 0.45:0.44 0.55:0.54 0.65:0.64 0.75:0.75 0.85:0.86 0.95:0.96
+taught by DESI, in no fibre lost  130459 voids, truly empty 0.705, expected 0.683 | error of the chance (Brier) 0.1455, knowing only the average 0.2079 | largest miss of a bin 0.050 | the safest tenth: 0.989 | 0.06:0.06 0.15:0.18 0.25:0.29 0.35:0.39 0.45:0.50 0.55:0.59 0.65:0.68 0.75:0.77 0.85:0.87 0.95:0.96
+taught by DESI, in ours (r00)  131831 voids, truly empty 0.707, expected 0.693 | error of the chance (Brier) 0.1457, knowing only the average 0.2073 | largest miss of a bin 0.038 | the safest tenth: 0.988 | 0.06:0.07 0.15:0.17 0.25:0.28 0.35:0.39 0.45:0.48 0.55:0.58 0.65:0.67 0.75:0.77 0.85:0.86 0.95:0.96
+    taught by DESI           tested in DESI            16657 voids, truly empty 0.692, expected 0.703, Brier 0.1489
+    taught by DESI           tested in no fibre lost   65679 voids, truly empty 0.702, expected 0.690, Brier 0.1461
+    taught by DESI           tested in ours (r00)      66021 voids, truly empty 0.705, expected 0.698, Brier 0.1463
+    taught by no fibre lost  tested in DESI            16657 voids, truly empty 0.692, expected 0.724, Brier 0.1501
+    taught by no fibre lost  tested in no fibre lost   65679 voids, truly empty 0.702, expected 0.710, Brier 0.1454
+    taught by no fibre lost  tested in ours (r00)      66021 voids, truly empty 0.705, expected 0.718, Brier 0.1460
+    taught by ours (r00)     tested in DESI            16657 voids, truly empty 0.692, expected 0.714, Brier 0.1495
+    taught by ours (r00)     tested in no fibre lost   65679 voids, truly empty 0.702, expected 0.700, Brier 0.1452
+    taught by ours (r00)     tested in ours (r00)      66021 voids, truly empty 0.705, expected 0.707, Brier 0.1455
+===== LRG+ELG large
+taught by DESI, in DESI      91331 voids, truly empty 0.610, expected 0.611 | error of the chance (Brier) 0.1706, knowing only the average 0.2379 | largest miss of a bin 0.012 | the safest tenth: 0.981 | 0.07:0.06 0.15:0.16 0.25:0.25 0.35:0.36 0.45:0.45 0.55:0.54 0.65:0.64 0.75:0.74 0.85:0.85 0.95:0.96
+taught by DESI, in no fibre lost  360219 voids, truly empty 0.638, expected 0.592 | error of the chance (Brier) 0.1700, knowing only the average 0.2309 | largest miss of a bin 0.075 | the safest tenth: 0.983 | 0.07:0.08 0.15:0.19 0.25:0.31 0.35:0.43 0.45:0.52 0.55:0.61 0.65:0.70 0.75:0.79 0.85:0.88 0.95:0.97
+taught by DESI, in ours (r00)  377105 voids, truly empty 0.622, expected 0.581 | error of the chance (Brier) 0.1742, knowing only the average 0.2352 | largest miss of a bin 0.062 | the safest tenth: 0.978 | 0.07:0.09 0.15:0.19 0.25:0.31 0.35:0.41 0.45:0.51 0.55:0.60 0.65:0.69 0.75:0.78 0.85:0.88 0.95:0.96
+    taught by DESI           tested in DESI            45724 voids, truly empty 0.610, expected 0.608, Brier 0.1713
+    taught by DESI           tested in no fibre lost  180352 voids, truly empty 0.637, expected 0.590, Brier 0.1702
+    taught by DESI           tested in ours (r00)     188408 voids, truly empty 0.621, expected 0.579, Brier 0.1747
+    taught by no fibre lost  tested in DESI            45724 voids, truly empty 0.610, expected 0.658, Brier 0.1745
+    taught by no fibre lost  tested in no fibre lost  180352 voids, truly empty 0.637, expected 0.638, Brier 0.1666
+    taught by no fibre lost  tested in ours (r00)     188408 voids, truly empty 0.621, expected 0.628, Brier 0.1718
+    taught by ours (r00)     tested in DESI            45724 voids, truly empty 0.610, expected 0.651, Brier 0.1737
+    taught by ours (r00)     tested in no fibre lost  180352 voids, truly empty 0.637, expected 0.633, Brier 0.1667
+    taught by ours (r00)     tested in ours (r00)     188408 voids, truly empty 0.621, expected 0.622, Brier 0.1717
+===== BGS small
+taught by DESI, in DESI      35818 voids, truly empty 0.571, expected 0.572 | error of the chance (Brier) 0.1203, knowing only the average 0.2449 | largest miss of a bin 0.017 | the safest tenth: 0.990 | 0.03:0.03 0.15:0.15 0.25:0.25 0.35:0.36 0.45:0.43 0.55:0.54 0.65:0.64 0.75:0.74 0.85:0.85 0.96:0.96
+taught by DESI, in no fibre lost  141586 voids, truly empty 0.579, expected 0.565 | error of the chance (Brier) 0.1217, knowing only the average 0.2438 | largest miss of a bin 0.033 | the safest tenth: 0.989 | 0.03:0.04 0.15:0.18 0.25:0.27 0.35:0.38 0.45:0.48 0.55:0.57 0.65:0.67 0.75:0.76 0.85:0.86 0.96:0.96
+taught by DESI, in ours (r00)  142142 voids, truly empty 0.545, expected 0.506 | error of the chance (Brier) 0.1416, knowing only the average 0.2480 | largest miss of a bin 0.099 | the safest tenth: 0.976 | 0.03:0.06 0.15:0.24 0.25:0.35 0.35:0.44 0.45:0.53 0.55:0.61 0.65:0.68 0.75:0.77 0.85:0.85 0.95:0.95
+    taught by DESI           tested in DESI            17914 voids, truly empty 0.572, expected 0.574, Brier 0.1225
+    taught by DESI           tested in no fibre lost   71199 voids, truly empty 0.578, expected 0.565, Brier 0.1238
+    taught by DESI           tested in ours (r00)      70891 voids, truly empty 0.548, expected 0.513, Brier 0.1422
+    taught by no fibre lost  tested in DESI            17914 voids, truly empty 0.572, expected 0.585, Brier 0.1228
+    taught by no fibre lost  tested in no fibre lost   71199 voids, truly empty 0.578, expected 0.576, Brier 0.1223
+    taught by no fibre lost  tested in ours (r00)      70891 voids, truly empty 0.548, expected 0.525, Brier 0.1403
+    taught by ours (r00)     tested in DESI            17914 voids, truly empty 0.572, expected 0.606, Brier 0.1249
+    taught by ours (r00)     tested in no fibre lost   71199 voids, truly empty 0.578, expected 0.597, Brier 0.1233
+    taught by ours (r00)     tested in ours (r00)      70891 voids, truly empty 0.548, expected 0.548, Brier 0.1389
+===== LRG1 small
+taught by DESI, in DESI      78036 voids, truly empty 0.531, expected 0.531 | error of the chance (Brier) 0.1340, knowing only the average 0.2490 | largest miss of a bin 0.011 | the safest tenth: 0.984 | 0.03:0.03 0.15:0.15 0.25:0.26 0.35:0.35 0.45:0.44 0.55:0.54 0.65:0.64 0.75:0.74 0.85:0.86 0.95:0.96
+taught by DESI, in no fibre lost  309189 voids, truly empty 0.532, expected 0.519 | error of the chance (Brier) 0.1359, knowing only the average 0.2489 | largest miss of a bin 0.038 | the safest tenth: 0.980 | 0.03:0.04 0.15:0.18 0.25:0.29 0.35:0.38 0.45:0.47 0.55:0.57 0.65:0.67 0.75:0.76 0.85:0.85 0.95:0.96
+taught by DESI, in ours (r00)  310536 voids, truly empty 0.531, expected 0.519 | error of the chance (Brier) 0.1354, knowing only the average 0.2491 | largest miss of a bin 0.026 | the safest tenth: 0.981 | 0.03:0.04 0.15:0.17 0.25:0.28 0.35:0.37 0.45:0.47 0.55:0.57 0.65:0.67 0.75:0.76 0.85:0.85 0.95:0.96
+    taught by DESI           tested in DESI            39082 voids, truly empty 0.535, expected 0.532, Brier 0.1352
+    taught by DESI           tested in no fibre lost  154015 voids, truly empty 0.537, expected 0.520, Brier 0.1378
+    taught by DESI           tested in ours (r00)     154895 voids, truly empty 0.530, expected 0.517, Brier 0.1353
+    taught by no fibre lost  tested in DESI            39082 voids, truly empty 0.535, expected 0.547, Brier 0.1358
+    taught by no fibre lost  tested in no fibre lost  154015 voids, truly empty 0.537, expected 0.533, Brier 0.1368
+    taught by no fibre lost  tested in ours (r00)     154895 voids, truly empty 0.530, expected 0.530, Brier 0.1344
+    taught by ours (r00)     tested in DESI            39082 voids, truly empty 0.535, expected 0.548, Brier 0.1356
+    taught by ours (r00)     tested in no fibre lost  154015 voids, truly empty 0.537, expected 0.534, Brier 0.1368
+    taught by ours (r00)     tested in ours (r00)     154895 voids, truly empty 0.530, expected 0.531, Brier 0.1344
+===== LRG2 small
+taught by DESI, in DESI     139357 voids, truly empty 0.520, expected 0.520 | error of the chance (Brier) 0.1399, knowing only the average 0.2496 | largest miss of a bin 0.006 | the safest tenth: 0.977 | 0.03:0.03 0.15:0.15 0.25:0.25 0.35:0.35 0.45:0.45 0.55:0.55 0.65:0.65 0.75:0.75 0.85:0.85 0.95:0.96
+taught by DESI, in no fibre lost  552100 voids, truly empty 0.521, expected 0.505 | error of the chance (Brier) 0.1420, knowing only the average 0.2496 | largest miss of a bin 0.040 | the safest tenth: 0.975 | 0.03:0.04 0.15:0.18 0.25:0.28 0.35:0.39 0.45:0.48 0.55:0.57 0.65:0.67 0.75:0.76 0.85:0.86 0.95:0.96
+taught by DESI, in ours (r00)  554131 voids, truly empty 0.525, expected 0.516 | error of the chance (Brier) 0.1406, knowing only the average 0.2494 | largest miss of a bin 0.025 | the safest tenth: 0.976 | 0.03:0.04 0.15:0.17 0.25:0.27 0.35:0.37 0.45:0.47 0.55:0.57 0.65:0.66 0.75:0.75 0.85:0.85 0.95:0.96
+    taught by DESI           tested in DESI            70258 voids, truly empty 0.516, expected 0.526, Brier 0.1411
+    taught by DESI           tested in no fibre lost  277757 voids, truly empty 0.519, expected 0.511, Brier 0.1421
+    taught by DESI           tested in ours (r00)     277043 voids, truly empty 0.525, expected 0.521, Brier 0.1409
+    taught by no fibre lost  tested in DESI            70258 voids, truly empty 0.516, expected 0.541, Brier 0.1421
+    taught by no fibre lost  tested in no fibre lost  277757 voids, truly empty 0.519, expected 0.525, Brier 0.1416
+    taught by no fibre lost  tested in ours (r00)     277043 voids, truly empty 0.525, expected 0.535, Brier 0.1406
+    taught by ours (r00)     tested in DESI            70258 voids, truly empty 0.516, expected 0.533, Brier 0.1415
+    taught by ours (r00)     tested in no fibre lost  277757 voids, truly empty 0.519, expected 0.516, Brier 0.1416
+    taught by ours (r00)     tested in ours (r00)     277043 voids, truly empty 0.525, expected 0.526, Brier 0.1404
+===== LRG+ELG small
+taught by DESI, in DESI     394144 voids, truly empty 0.408, expected 0.408 | error of the chance (Brier) 0.1492, knowing only the average 0.2416 | largest miss of a bin 0.011 | the safest tenth: 0.946 | 0.04:0.04 0.15:0.15 0.25:0.25 0.35:0.35 0.45:0.45 0.55:0.54 0.65:0.64 0.75:0.74 0.85:0.85 0.95:0.96
+taught by DESI, in no fibre lost 1570381 voids, truly empty 0.416, expected 0.386 | error of the chance (Brier) 0.1496, knowing only the average 0.2430 | largest miss of a bin 0.053 | the safest tenth: 0.950 | 0.04:0.05 0.15:0.18 0.25:0.30 0.35:0.40 0.45:0.50 0.55:0.59 0.65:0.68 0.75:0.78 0.85:0.87 0.95:0.97
+taught by DESI, in ours (r00) 1649089 voids, truly empty 0.402, expected 0.376 | error of the chance (Brier) 0.1516, knowing only the average 0.2405 | largest miss of a bin 0.045 | the safest tenth: 0.935 | 0.04:0.05 0.15:0.18 0.25:0.29 0.35:0.39 0.45:0.49 0.55:0.58 0.65:0.68 0.75:0.77 0.85:0.87 0.95:0.96
+    taught by DESI           tested in DESI           197115 voids, truly empty 0.408, expected 0.408, Brier 0.1494
+    taught by DESI           tested in no fibre lost  785130 voids, truly empty 0.416, expected 0.386, Brier 0.1497
+    taught by DESI           tested in ours (r00)     824839 voids, truly empty 0.402, expected 0.376, Brier 0.1514
+    taught by no fibre lost  tested in DESI           197115 voids, truly empty 0.408, expected 0.442, Brier 0.1516
+    taught by no fibre lost  tested in no fibre lost  785130 voids, truly empty 0.416, expected 0.416, Brier 0.1480
+    taught by no fibre lost  tested in ours (r00)     824839 voids, truly empty 0.402, expected 0.407, Brier 0.1501
+    taught by ours (r00)     tested in DESI           197115 voids, truly empty 0.408, expected 0.437, Brier 0.1511
+    taught by ours (r00)     tested in no fibre lost  785130 voids, truly empty 0.416, expected 0.412, Brier 0.1481
+    taught by ours (r00)     tested in ours (r00)     824839 voids, truly empty 0.402, expected 0.403, Brier 0.1499

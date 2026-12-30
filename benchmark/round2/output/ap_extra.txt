@@ -1,0 +1,47 @@
+72 runs from 24 universes
+
+SMOOTHING LENGTH of our finder, in galaxy spacings: 12 runs
+0.3                                      all          | stretch  1.59 (0.06) scatter  2.05 growth   7.6 (0.3) | with pairs: stretch 1.40 (0.04) growth  6.1 | kept 0.08
+0.3                                      3 size bins  | stretch  1.26 (0.05) scatter  1.53 growth   6.0 (0.1) | with pairs: stretch 1.21 (0.04) growth  5.5 | kept 0.08
+0.45                                     all          | stretch  1.59 (0.04) scatter  1.41 growth   9.3 (0.4) | with pairs: stretch 1.52 (0.05) growth  8.1 | kept 0.11
+0.45                                     3 size bins  | stretch  1.34 (0.04) scatter  1.28 growth   7.6 (0.2) | with pairs: stretch 1.29 (0.04) growth  7.2 | kept 0.11
+0.6                                      all          | stretch  1.73 (0.08) scatter  1.88 growth   6.7 (0.1) | with pairs: stretch 1.59 (0.07) growth  6.1 | kept 0.15
+0.6                                      3 size bins  | stretch  1.52 (0.08) scatter  1.68 growth   6.3 (0.2) | with pairs: stretch 1.43 (0.07) growth  5.9 | kept 0.15
+0.8                                      all          | stretch  2.98 (0.17) scatter  3.54 growth  15.8 (0.8) | with pairs: stretch 2.44 (0.13) growth 12.1 | kept 0.22
+0.8                                      3 size bins  | stretch  2.32 (0.16) scatter  3.48 growth  11.3 (0.6) | with pairs: stretch 2.05 (0.11) growth  9.8 | kept 0.23
+1.0                                      all          | stretch  5.86 (1.20) scatter  8.19 growth  24.9 (4.8) | with pairs: stretch 3.47 (0.38) growth 14.8 | kept 0.21
+1.0                                      3 size bins  | stretch  4.61 (0.65) scatter 10.17 growth  16.2 (2.3) | with pairs: stretch 3.05 (0.35) growth 11.3 | kept 0.21
+1.5                                      all          | stretch  6.37 (1.30) scatter  7.56 growth  21.3 (4.1) | with pairs: stretch 3.55 (0.37) growth 14.0 | kept 0.23
+1.5                                      3 size bins  | stretch  6.37 (1.30) scatter  7.56 growth  21.3 (4.1) | with pairs: stretch 3.55 (0.37) growth 14.0 | kept 0.23
+
+ONE COMMON RADIUS (sphere at half the mean density) instead of each finder's own: 24 runs
+VIDE, own radius                         all          | stretch  4.82 (0.72) scatter  4.59 growth  26.3 (4.5) | with pairs: stretch 3.47 (0.23) growth 15.5 | kept 0.34
+VIDE, own radius                         3 size bins  | stretch  3.60 (0.33) scatter  4.82 growth  13.1 (1.2) | with pairs: stretch 2.89 (0.18) growth 11.1 | kept 0.29
+VIDE, common radius                      all          | stretch  4.82 (0.72) scatter  4.59 growth  26.3 (4.5) | with pairs: stretch 3.47 (0.23) growth 15.5 | kept 0.34
+VIDE, common radius                      3 size bins  | stretch  3.19 (0.23) scatter  3.77 growth  10.8 (0.6) | with pairs: stretch 2.66 (0.14) growth  9.3 | kept 0.23
+VIDE emptiest point, own                 all          | stretch  4.95 (0.59) scatter  6.87 growth  22.7 (2.5) | with pairs: stretch 3.61 (0.18) growth 14.8 | kept 0.14
+VIDE emptiest point, own                 3 size bins  | stretch  3.46 (0.34) scatter  5.20 growth  11.6 (0.9) | with pairs: stretch 2.86 (0.22) growth 10.5 | kept 0.15
+VIDE emptiest point, common              all          | stretch  4.95 (0.59) scatter  6.87 growth  22.7 (2.5) | with pairs: stretch 3.61 (0.18) growth 14.8 | kept 0.14
+VIDE emptiest point, common              3 size bins  | stretch  2.99 (0.22) scatter  3.38 growth  10.6 (0.6) | with pairs: stretch 2.52 (0.13) growth  9.4 | kept 0.18
+REVOLVER grid, own                       all          | stretch  5.42 (0.63) scatter  7.15 growth  24.0 (2.8) | with pairs: stretch 3.62 (0.19) growth 15.8 | kept 0.21
+REVOLVER grid, own                       3 size bins  | stretch  3.82 (0.36) scatter  6.06 growth  15.3 (1.2) | with pairs: stretch 3.01 (0.18) growth 12.5 | kept 0.21
+REVOLVER grid, common                    all          | stretch  5.42 (0.63) scatter  7.15 growth  24.0 (2.8) | with pairs: stretch 3.62 (0.19) growth 15.8 | kept 0.21
+REVOLVER grid, common                    3 size bins  | stretch  3.21 (0.29) scatter  4.43 growth  11.5 (0.9) | with pairs: stretch 2.68 (0.18) growth 10.3 | kept 0.19
+ours, own                                all          | stretch  5.60 (0.54) scatter  5.96 growth  24.3 (2.1) | with pairs: stretch 3.69 (0.21) growth 16.0 | kept 0.22
+ours, own                                3 size bins  | stretch  3.79 (0.36) scatter  6.01 growth  14.1 (1.1) | with pairs: stretch 3.01 (0.23) growth 11.9 | kept 0.22
+ours, common                             all          | stretch  5.60 (0.54) scatter  5.96 growth  24.3 (2.1) | with pairs: stretch 3.69 (0.21) growth 16.0 | kept 0.22
+ours, common                             3 size bins  | stretch  3.62 (0.33) scatter  6.08 growth  13.2 (0.8) | with pairs: stretch 2.89 (0.19) growth 11.2 | kept 0.21
+ours 0.6, own                            all          | stretch  1.82 (0.05) scatter  1.62 growth   7.2 (0.2) | with pairs: stretch 1.70 (0.04) growth  6.6 | kept 0.14
+ours 0.6, own                            3 size bins  | stretch  1.64 (0.05) scatter  1.33 growth   6.7 (0.2) | with pairs: stretch 1.55 (0.05) growth  6.4 | kept 0.14
+ours 0.6, common                         all          | stretch  1.82 (0.05) scatter  1.62 growth   7.2 (0.2) | with pairs: stretch 1.70 (0.04) growth  6.6 | kept 0.14
+ours 0.6, common                         3 size bins  | stretch  1.66 (0.05) scatter  1.48 growth   4.8 (0.1) | with pairs: stretch 1.56 (0.04) growth  4.7 | kept 0.14
+spheres, own                             all          | stretch  1.99 (0.07) scatter  1.93 growth   7.5 (0.2) | with pairs: stretch 1.76 (0.05) growth  6.4 | kept 0.22
+spheres, own                             3 size bins  | stretch  1.56 (0.04) scatter  1.74 growth   4.8 (0.1) | with pairs: stretch 1.50 (0.04) growth  4.6 | kept 0.15
+spheres, common                          all          | stretch  1.99 (0.07) scatter  1.93 growth   7.5 (0.2) | with pairs: stretch 1.76 (0.05) growth  6.4 | kept 0.22
+spheres, common                          3 size bins  | stretch  1.55 (0.04) scatter  2.02 growth   4.9 (0.1) | with pairs: stretch 1.49 (0.04) growth  4.7 | kept 0.16
+
+DENSITY SPLIT with less smoothing: 24 runs
+1.0                                      all fifths   | stretch  4.81 (0.40) scatter  6.71 growth  16.1 (1.1) | with pairs: stretch 3.56 (0.21) growth 13.4 | kept 0.30
+0.8                                      all fifths   | stretch  3.59 (0.17) scatter  4.45 growth  12.8 (0.4) | with pairs: stretch 3.03 (0.12) growth 11.6 | kept 0.31
+0.6                                      all fifths   | stretch  2.52 (0.06) scatter  2.88 growth   9.9 (0.3) | with pairs: stretch 2.35 (0.06) growth  9.4 | kept 0.30
+0.45                                     all fifths   | stretch  2.08 (0.04) scatter  2.21 growth   8.7 (0.2) | with pairs: stretch 1.99 (0.05) growth  8.3 | kept 0.25

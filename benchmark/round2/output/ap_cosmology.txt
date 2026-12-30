@@ -1,0 +1,54 @@
+72 runs from 24 universes
+Runs in own coordinates: {'H': 24, 'L': 24, 'P': 24, 'M': 24}  hidden: {'P': 24, 'M': 24}
+
+1  THE MOCKS HAVE THE WRONG MATTER DENSITY, 0.05 too low for a universe H or P, too high for L or M. By how much the fitted stretch is then off, per cent (error)
+   For comparison, the real stretch between these cosmologies at z = 0.5: +1.60 for H and P, -1.82 for L and M
+galaxy pairs from 8              | H +2.41 (0.27) | L -3.30 (0.43) | P +0.21 (0.27) | M +0.17 (0.33)
+VIDE                             | H -7.11 (0.92) | L +8.78 (1.93) | P -3.99 (0.87) | M +4.14 (1.11)
+VIDE, emptiest point             | H -3.84 (1.09) | L +5.22 (0.89) | P -2.53 (0.81) | M +3.67 (1.14)
+REVOLVER grid                    | H -0.25 (0.67) | L -0.66 (0.66) | P +0.01 (0.38) | M +0.55 (0.59)
+ours, large voids                | H -3.57 (0.77) | L +4.50 (0.96) | P -1.83 (0.60) | M +2.71 (0.58)
+ours, small voids                | H -2.86 (0.28) | L +3.98 (0.25) | P -1.82 (0.23) | M +2.29 (0.24)
+spheres (exodus)                 | H -0.34 (0.34) | L +0.70 (0.37) | P -0.78 (0.31) | M +1.42 (0.28)
+VIDE and pairs                   | H -1.31 (0.25) | L +2.00 (0.44) | P -1.08 (0.22) | M +1.32 (0.26)
+ours, large voids and pairs      | H -0.50 (0.20) | L +1.14 (0.23) | P -0.68 (0.10) | M +0.95 (0.11)
+ours, small voids and pairs      | H +0.24 (0.16) | L +0.18 (0.17) | P -0.21 (0.11) | M +0.47 (0.14)
+spheres (exodus) and pairs       | H +0.80 (0.26) | L -0.24 (0.17) | P -0.11 (0.21) | M +0.43 (0.20)
+
+2  ERROR OF ONE CUBE ON THE STRETCH AND ON THE GROWTH, per cent, by what the mocks teach
+                                 | no satellites, one cosmology | satellites known to 20%, one cosmology | and the shape of the clustering free | satellites free too
+galaxy pairs from 8              |  2.72 (0.04),  4.3 |  2.95 (0.04),  4.9 |  3.25 (0.08),  7.1 | 48.93 (128.33), 90.9
+VIDE                             |  3.73 (0.17), 13.6 |  3.82 (0.18), 13.6 |  4.47 (0.33), 17.7 | 10.94 (65.86), 19.9
+VIDE, emptiest point             |  3.57 (0.15), 13.1 |  3.63 (0.15), 13.1 |  3.92 (0.21), 15.5 |  8.60 (23.40), 16.0
+REVOLVER grid                    |  3.85 (0.19), 16.4 |  3.87 (0.19), 16.4 |  3.87 (0.19), 16.5 |  4.61 (0.67), 16.5
+ours, large voids                |  3.66 (0.16), 14.1 |  3.68 (0.16), 14.1 |  3.87 (0.17), 15.1 |  4.50 (0.42), 15.1
+ours, small voids                |  1.64 (0.02),  7.1 |  1.88 (0.03),  7.3 |  2.01 (0.03),  9.3 |  3.30 (0.20), 11.4
+spheres (exodus)                 |  1.59 (0.03),  4.9 |  1.84 (0.05),  5.0 |  1.88 (0.05),  6.5 |  2.87 (0.27),  8.4
+VIDE and pairs                   |  1.64 (0.02),  3.0 |  2.09 (0.04),  3.9 |  2.14 (0.05),  3.9 |  6.50 (2.39), 11.9
+ours, large voids and pairs      |  1.51 (0.01),  2.9 |  1.91 (0.02),  4.0 |  1.92 (0.02),  4.0 |  4.11 (0.34),  9.3
+ours, small voids and pairs      |  1.22 (0.01),  2.6 |  1.64 (0.02),  3.7 |  1.64 (0.02),  3.7 |  2.93 (0.15),  6.8
+spheres (exodus) and pairs       |  1.32 (0.02),  2.6 |  1.69 (0.04),  3.3 |  1.72 (0.04),  3.5 |  2.62 (0.19),  5.4
+
+3  HIDDEN UNIVERSES, seen through the map that assumes 0.3111, satellites included. True stretch +1.60 (P, matter density 0.36) and -1.82 (M, 0.26). Found, by what the mocks teach
+galaxy pairs from 8              P | no satellites, one cosmology: +7.71 (0.35) | satellites known to 20%, one cosmology: +1.92 (0.37) | and the shape of the clustering free: +1.43 (0.41)
+galaxy pairs from 8              M | no satellites, one cosmology: +3.87 (0.37) | satellites known to 20%, one cosmology: -1.81 (0.40) | and the shape of the clustering free: -0.69 (0.43)
+VIDE                             P | no satellites, one cosmology: +3.71 (1.41) | satellites known to 20%, one cosmology: -0.50 (1.43) | and the shape of the clustering free: +1.38 (1.77)
+VIDE                             M | no satellites, one cosmology: +4.26 (1.35) | satellites known to 20%, one cosmology: +0.05 (1.43) | and the shape of the clustering free: -2.18 (1.88)
+VIDE, emptiest point             P | no satellites, one cosmology: +4.91 (0.91) | satellites known to 20%, one cosmology: +1.75 (0.96) | and the shape of the clustering free: +2.46 (1.08)
+VIDE, emptiest point             M | no satellites, one cosmology: +3.61 (0.93) | satellites known to 20%, one cosmology: +0.53 (1.09) | and the shape of the clustering free: -1.00 (1.09)
+REVOLVER grid                    P | no satellites, one cosmology: +4.24 (0.82) | satellites known to 20%, one cosmology: +2.31 (0.83) | and the shape of the clustering free: +2.23 (0.82)
+REVOLVER grid                    M | no satellites, one cosmology: -0.23 (0.57) | satellites known to 20%, one cosmology: -2.23 (0.57) | and the shape of the clustering free: -2.21 (0.56)
+ours, large voids                P | no satellites, one cosmology: +2.87 (0.79) | satellites known to 20%, one cosmology: +0.74 (0.86) | and the shape of the clustering free: +1.26 (0.96)
+ours, large voids                M | no satellites, one cosmology: +1.10 (0.75) | satellites known to 20%, one cosmology: -1.04 (0.85) | and the shape of the clustering free: -2.34 (0.99)
+ours, small voids                P | no satellites, one cosmology: +5.92 (0.28) | satellites known to 20%, one cosmology: +0.78 (0.32) | and the shape of the clustering free: +1.57 (0.40)
+ours, small voids                M | no satellites, one cosmology: +4.57 (0.27) | satellites known to 20%, one cosmology: -0.26 (0.31) | and the shape of the clustering free: -1.54 (0.32)
+spheres (exodus)                 P | no satellites, one cosmology: +7.03 (0.33) | satellites known to 20%, one cosmology: +1.05 (0.39) | and the shape of the clustering free: +1.54 (0.37)
+spheres (exodus)                 M | no satellites, one cosmology: +4.65 (0.26) | satellites known to 20%, one cosmology: -0.01 (0.32) | and the shape of the clustering free: -0.73 (0.32)
+VIDE and pairs                   P | no satellites, one cosmology: +7.47 (0.35) | satellites known to 20%, one cosmology: +0.62 (0.47) | and the shape of the clustering free: +1.03 (0.43)
+VIDE and pairs                   M | no satellites, one cosmology: +5.36 (0.32) | satellites known to 20%, one cosmology: -1.34 (0.42) | and the shape of the clustering free: -1.96 (0.38)
+ours, large voids and pairs      P | no satellites, one cosmology: +7.43 (0.25) | satellites known to 20%, one cosmology: +1.24 (0.25) | and the shape of the clustering free: +1.36 (0.25)
+ours, large voids and pairs      M | no satellites, one cosmology: +4.65 (0.21) | satellites known to 20%, one cosmology: -1.48 (0.30) | and the shape of the clustering free: -1.71 (0.28)
+ours, small voids and pairs      P | no satellites, one cosmology: +7.53 (0.18) | satellites known to 20%, one cosmology: +1.23 (0.23) | and the shape of the clustering free: +1.44 (0.23)
+ours, small voids and pairs      M | no satellites, one cosmology: +4.44 (0.15) | satellites known to 20%, one cosmology: -1.24 (0.21) | and the shape of the clustering free: -1.57 (0.20)
+spheres (exodus) and pairs       P | no satellites, one cosmology: +8.02 (0.30) | satellites known to 20%, one cosmology: +0.92 (0.35) | and the shape of the clustering free: +1.35 (0.35)
+spheres (exodus) and pairs       M | no satellites, one cosmology: +5.10 (0.21) | satellites known to 20%, one cosmology: -0.20 (0.23) | and the shape of the clustering free: -0.87 (0.24)

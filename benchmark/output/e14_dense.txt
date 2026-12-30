@@ -1,0 +1,15 @@
+dense galaxies per sample 53725 n=2.8e-03 mean separation 7.1
+times: V2 32 s, prototype x3 21 s, VERSUS 12 s {'V2-REVOLVER': 337, 'V2-VIDE': 337, 'smooth1.0': 507, 'smooth1.5': 185, 'smooth2.0': 104, 'versus': 38}
+volume further than 20 from the edge: 0.30 of all match distance 10.0
+V2-REVOLVER  interior voids    122 top50 median R  26.5: found again 0.35 (chance 0.07) corrected 0.30+-0.01
+V2-REVOLVER  interior voids    122 top100 median R  22.1: found again 0.30 (chance 0.08) corrected 0.24+-0.01
+V2-VIDE      interior voids    124 top50 median R  27.6: found again 0.32 (chance 0.07) corrected 0.27+-0.03
+V2-VIDE      interior voids    124 top100 median R  22.4: found again 0.27 (chance 0.08) corrected 0.20+-0.00
+smooth1.0    interior voids     82 top50 median R  20.5: found again 0.59 (chance 0.06) corrected 0.57+-0.02
+smooth1.0    interior voids     82 top100 median R  17.2: found again 0.56 (chance 0.06) corrected 0.53+-0.01
+smooth1.5    interior voids     18 top50 median R  23.6: found again 0.56 (chance 0.01) corrected 0.55+-0.07
+smooth1.5    interior voids     18 top100 median R  23.6: found again 0.56 (chance 0.01) corrected 0.55+-0.07
+smooth2.0    interior voids      6 top50 median R  26.9: found again 0.59 (chance 0.00) corrected 0.59+-0.11
+smooth2.0    interior voids      6 top100 median R  26.9: found again 0.59 (chance 0.00) corrected 0.59+-0.11
+versus       interior voids      6 top50 median R  21.0: found again 0.51 (chance 0.00) corrected 0.51+-0.06
+versus       interior voids      6 top100 median R  21.0: found again 0.51 (chance 0.00) corrected 0.51+-0.06

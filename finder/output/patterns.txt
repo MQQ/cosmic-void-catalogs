@@ -1,0 +1,121 @@
+What patterns.py printed on 29 December 2026. The rules were written down before the real surveys were read (docstring of patterns.py).
+
+=== python patterns.py expect /data
+--- BOSS: 6 pairs of shells at least 100 Mpc/h apart, 500 fast mocks. All numbers x 10^4, at 0.3-0.6 0.6-0.9 0.9-1.2 1.2-1.6 1.6-2.0 2.0-2.5 2.5-3.0 3.0-4.0 degrees
+in all directions            simulations -1.4 -1.6 -0.8 -0.6 -0.9 -1.1 -0.5 +0.2 | scatter 9.4 8.4 7.5 6.4 5.6 5.0 4.5 3.7 | the mean over the distances ± 4.45, the fast mocks +1.70 ± 0.20
+north-south less east-west   simulations +0.3 +0.1 -0.3 +0.2 -0.5 +0.1 +0.4 +1.7 | scatter 5.2 5.0 4.6 4.5 4.7 4.5 4.4 4.1 | the mean over the distances ± 2.97, the fast mocks -0.67 ± 0.13
+one diagonal less the other  simulations -0.8 +0.2 +0.5 +0.8 +0.3 +0.0 +0.2 +0.1 | scatter 5.1 5.0 4.6 4.6 4.4 4.3 4.4 3.9 | the mean over the distances ± 2.76, the fast mocks -0.06 ± 0.12
+--- DESI: 50 pairs of shells at least 100 Mpc/h apart, 400 fast mocks. All numbers x 10^4, at 0.3-0.6 0.6-0.9 0.9-1.2 1.2-1.6 1.6-2.0 2.0-2.5 2.5-3.0 3.0-4.0 degrees
+in all directions            simulations -3.7 -0.8 +0.0 +0.7 +0.4 -0.1 -0.4 -0.3 | scatter 2.9 2.5 2.1 1.7 1.5 1.3 1.2 1.0 | the mean over the distances ± 1.07, the fast mocks +2.92 ± 0.05
+north-south less east-west   simulations -0.3 -0.3 -0.1 -0.1 -0.0 +0.3 +0.5 +0.3 | scatter 1.4 1.5 1.5 1.5 1.5 1.5 1.5 1.3 | the mean over the distances ± 0.91, the fast mocks -0.04 ± 0.04
+one diagonal less the other  simulations -0.0 +0.2 +0.5 -0.2 +0.1 +0.1 +0.0 +0.2 | scatter 1.4 1.5 1.4 1.6 1.6 1.5 1.4 1.3 | the mean over the distances ± 0.90, the fast mocks -0.11 ± 0.04
+SDSS     north against east              galaxy pairs ± 0.1075, the simulated surveys themselves -0.0138
+BGS20    north against east              galaxy pairs ± 0.0264, the simulated surveys themselves -0.0058
+BGS      north against east              galaxy pairs ± 0.0184, the simulated surveys themselves +0.0065
+BOSS1    north against east              galaxy pairs ± 0.0146, the simulated surveys themselves -0.0056
+BOSS2    north against east              galaxy pairs ± 0.0144, the simulated surveys themselves +0.0044
+LRG1     north against east              galaxy pairs ± 0.0154, the simulated surveys themselves +0.0032
+LRG2     north against east              galaxy pairs ± 0.0134, the simulated surveys themselves +0.0027
+LRG+ELG  north against east              galaxy pairs ± 0.0121, the simulated surveys themselves +0.0026
+all             north against east              galaxy pairs ± 0.0060
+beyond z = 0.6  north against east              galaxy pairs ± 0.0076
+nearer          north against east              galaxy pairs ± 0.0091
+SDSS     one diagonal against the other  galaxy pairs ± 0.1075, the simulated surveys themselves -0.0119
+BGS20    one diagonal against the other  galaxy pairs ± 0.0256, the simulated surveys themselves +0.0032
+BGS      one diagonal against the other  galaxy pairs ± 0.0184, the simulated surveys themselves -0.0018
+BOSS1    one diagonal against the other  galaxy pairs ± 0.0144, the simulated surveys themselves -0.0024
+BOSS2    one diagonal against the other  galaxy pairs ± 0.0144, the simulated surveys themselves +0.0023
+LRG1     one diagonal against the other  galaxy pairs ± 0.0153, the simulated surveys themselves -0.0033
+LRG2     one diagonal against the other  galaxy pairs ± 0.0134, the simulated surveys themselves +0.0047
+LRG+ELG  one diagonal against the other  galaxy pairs ± 0.0122, the simulated surveys themselves +0.0008
+all             one diagonal against the other  galaxy pairs ± 0.0064
+beyond z = 0.6  one diagonal against the other  galaxy pairs ± 0.0081
+nearer          one diagonal against the other  galaxy pairs ± 0.0099
+
+=== python patterns.py real /data: the first two questions
+--- BOSS: 6 pairs of shells at least 100 Mpc/h apart, 500 fast mocks. All numbers x 10^4, at 0.3-0.6 0.6-0.9 0.9-1.2 1.2-1.6 1.6-2.0 2.0-2.5 2.5-3.0 3.0-4.0 degrees
+in all directions            simulations -1.4 -1.6 -0.8 -0.6 -0.9 -1.1 -0.5 +0.2 | scatter 9.4 8.4 7.5 6.4 5.6 5.0 4.5 3.7 | the mean over the distances ± 4.45, the fast mocks +1.70 ± 0.20 | REAL -0.3 -1.9 +3.6 +4.9 +8.3 +5.6 +0.2 -6.3 | mean +0.74, +0.2 sigma | chi2 14.7 for 8, 0.072 of the mocks have more
+north-south less east-west   simulations +0.3 +0.1 -0.3 +0.2 -0.5 +0.1 +0.4 +1.7 | scatter 5.2 5.0 4.6 4.5 4.7 4.5 4.4 4.1 | the mean over the distances ± 2.97, the fast mocks -0.67 ± 0.13 | REAL -13.3 -0.9 -11.6 -5.3 -6.0 -9.1 -12.3 -13.1 | mean -9.18, -3.1 sigma | chi2 24.6 for 8, 0.000 of the mocks have more
+one diagonal less the other  simulations -0.8 +0.2 +0.5 +0.8 +0.3 +0.0 +0.2 +0.1 | scatter 5.1 5.0 4.6 4.6 4.4 4.3 4.4 3.9 | the mean over the distances ± 2.76, the fast mocks -0.06 ± 0.12 | REAL +4.7 +0.6 -2.1 -3.8 -6.2 -6.8 -3.6 -0.8 | mean -2.51, -0.9 sigma | chi2 4.1 for 8, 0.848 of the mocks have more
+--- DESI: 50 pairs of shells at least 100 Mpc/h apart, 400 fast mocks. All numbers x 10^4, at 0.3-0.6 0.6-0.9 0.9-1.2 1.2-1.6 1.6-2.0 2.0-2.5 2.5-3.0 3.0-4.0 degrees
+in all directions            simulations -3.7 -0.8 +0.0 +0.7 +0.4 -0.1 -0.4 -0.3 | scatter 2.9 2.5 2.1 1.7 1.5 1.3 1.2 1.0 | the mean over the distances ± 1.07, the fast mocks +2.92 ± 0.05 | REAL +9.0 +5.2 +4.1 +3.0 +1.6 +1.8 +1.7 +1.0 | mean +2.20, +2.1 sigma | chi2 13.4 for 8, 0.087 of the mocks have more
+north-south less east-west   simulations -0.3 -0.3 -0.1 -0.1 -0.0 +0.3 +0.5 +0.3 | scatter 1.4 1.5 1.5 1.5 1.5 1.5 1.5 1.3 | the mean over the distances ± 0.91, the fast mocks -0.04 ± 0.04 | REAL +3.1 +3.9 +1.4 +0.2 +1.0 +0.1 +1.6 +0.4 | mean +1.46, +1.6 sigma | chi2 16.9 for 8, 0.037 of the mocks have more
+one diagonal less the other  simulations -0.0 +0.2 +0.5 -0.2 +0.1 +0.1 +0.0 +0.2 | scatter 1.4 1.5 1.4 1.6 1.6 1.5 1.4 1.3 | the mean over the distances ± 0.90, the fast mocks -0.11 ± 0.04 | REAL +0.6 -0.4 +0.9 +2.1 -0.3 +0.9 +0.9 -0.6 | mean +0.46, +0.5 sigma | chi2 9.3 for 8, 0.330 of the mocks have more
+the largest of the 6 means: 3.1 sigma
+SDSS     north against east              galaxy pairs ± 0.1075, the simulated surveys themselves -0.0138 | REAL +0.0174 (+0.2 sigma), what is left: chi2 3.9 for 6 | voids -0.1044. In the mocks both go together (correlation +0.23), so of the voids' -0.1071 remains ± 0.0704
+BGS20    north against east              galaxy pairs ± 0.0264, the simulated surveys themselves -0.0058 | REAL -0.0322 (-1.2 sigma), what is left: chi2 5.9 for 6 | voids +0.0127. In the mocks both go together (correlation +0.23), so of the voids' +0.0165 remains ± 0.0113
+BGS      north against east              galaxy pairs ± 0.0184, the simulated surveys themselves +0.0065 | REAL -0.0159 (-0.9 sigma), what is left: chi2 3.4 for 6 | voids -0.0064. In the mocks both go together (correlation +0.24), so of the voids' -0.0001 remains ± 0.0298
+BOSS1    north against east              galaxy pairs ± 0.0146, the simulated surveys themselves -0.0056 | REAL +0.0089 (+0.6 sigma), what is left: chi2 5.3 for 6 | voids -0.0065. In the mocks both go together (correlation +0.28), so of the voids' -0.0097 remains ± 0.0179
+BOSS2    north against east              galaxy pairs ± 0.0144, the simulated surveys themselves +0.0044 | REAL -0.0213 (-1.5 sigma), what is left: chi2 11.3 for 6 | voids -0.0499. In the mocks both go together (correlation +0.22), so of the voids' -0.0416 remains ± 0.0252
+LRG1     north against east              galaxy pairs ± 0.0154, the simulated surveys themselves +0.0032 | REAL +0.0062 (+0.4 sigma), what is left: chi2 7.4 for 6 | voids +0.0092. In the mocks both go together (correlation +0.33), so of the voids' +0.0060 remains ± 0.0226
+LRG2     north against east              galaxy pairs ± 0.0134, the simulated surveys themselves +0.0027 | REAL -0.0300 (-2.2 sigma), what is left: chi2 8.7 for 6 | voids -0.0393. In the mocks both go together (correlation +0.34), so of the voids' -0.0257 remains ± 0.0169
+LRG+ELG  north against east              galaxy pairs ± 0.0121, the simulated surveys themselves +0.0026 | REAL -0.0120 (-1.0 sigma), what is left: chi2 4.1 for 6 | voids -0.0359. In the mocks both go together (correlation +0.25), so of the voids' -0.0326 remains ± 0.0123
+all             north against east              galaxy pairs -0.0121 ± 0.0060 (-2.0 sigma), chi2 against zero 10.7 for 8
+beyond z = 0.6  north against east              galaxy pairs -0.0204 ± 0.0076 (-2.7 sigma), chi2 against zero 8.2 for 3
+nearer          north against east              galaxy pairs +0.0005 ± 0.0091 (+0.1 sigma), chi2 against zero 2.2 for 5
+SDSS     one diagonal against the other  galaxy pairs ± 0.1075, the simulated surveys themselves -0.0119 | REAL +0.0299 (+0.3 sigma), what is left: chi2 2.6 for 6 | voids -0.0168. In the mocks both go together (correlation -0.19), so of the voids' -0.0142 remains ± 0.0483
+BGS20    one diagonal against the other  galaxy pairs ± 0.0256, the simulated surveys themselves +0.0032 | REAL +0.0316 (+1.2 sigma), what is left: chi2 4.3 for 6 | voids +0.0113. In the mocks both go together (correlation +0.36), so of the voids' +0.0071 remains ± 0.0095
+BGS      one diagonal against the other  galaxy pairs ± 0.0184, the simulated surveys themselves -0.0018 | REAL -0.0019 (-0.1 sigma), what is left: chi2 4.9 for 6 | voids +0.0406. In the mocks both go together (correlation +0.33), so of the voids' +0.0416 remains ± 0.0280
+BOSS1    one diagonal against the other  galaxy pairs ± 0.0144, the simulated surveys themselves -0.0024 | REAL -0.0012 (-0.1 sigma), what is left: chi2 6.8 for 6 | voids +0.0146. In the mocks both go together (correlation +0.29), so of the voids' +0.0150 remains ± 0.0184
+BOSS2    one diagonal against the other  galaxy pairs ± 0.0144, the simulated surveys themselves +0.0023 | REAL +0.0112 (+0.8 sigma), what is left: chi2 1.2 for 6 | voids +0.0392. In the mocks both go together (correlation +0.34), so of the voids' +0.0322 remains ± 0.0238
+LRG1     one diagonal against the other  galaxy pairs ± 0.0153, the simulated surveys themselves -0.0033 | REAL +0.0004 (+0.0 sigma), what is left: chi2 8.3 for 6 | voids +0.0109. In the mocks both go together (correlation +0.22), so of the voids' +0.0107 remains ± 0.0215
+LRG2     one diagonal against the other  galaxy pairs ± 0.0134, the simulated surveys themselves +0.0047 | REAL -0.0326 (-2.4 sigma), what is left: chi2 1.2 for 6 | voids +0.0115. In the mocks both go together (correlation +0.38), so of the voids' +0.0292 remains ± 0.0169
+LRG+ELG  one diagonal against the other  galaxy pairs ± 0.0122, the simulated surveys themselves +0.0008 | REAL -0.0113 (-0.9 sigma), what is left: chi2 2.2 for 6 | voids -0.0071. In the mocks both go together (correlation +0.28), so of the voids' -0.0039 remains ± 0.0119
+all             one diagonal against the other  galaxy pairs -0.0070 ± 0.0064 (-1.1 sigma), chi2 against zero 10.7 for 8
+beyond z = 0.6  one diagonal against the other  galaxy pairs -0.0121 ± 0.0081 (-1.5 sigma), chi2 against zero 8.7 for 3
+nearer          one diagonal against the other  galaxy pairs +0.0021 ± 0.0099 (+0.2 sigma), chi2 against zero 1.9 for 5
+
+=== python patterns.py scan real /data: afterwards, along the lines in which the camera of SDSS took the images
+--- BOSS: 6 pairs of shells at least 100 Mpc/h apart, 500 fast mocks. All numbers x 10^4, at 0.3-0.6 0.6-0.9 0.9-1.2 1.2-1.6 1.6-2.0 2.0-2.5 2.5-3.0 3.0-4.0 degrees
+in all directions            simulations -1.4 -1.5 -0.9 -0.6 -0.9 -1.0 -0.6 +0.3 | scatter 9.4 8.4 7.6 6.4 5.6 5.0 4.5 3.7 | the mean over the distances ± 4.45, the fast mocks +1.69 ± 0.19 | REAL -0.1 -2.9 +3.8 +5.0 +8.1 +5.5 +0.1 -6.3 | mean +0.65, +0.1 sigma | chi2 15.3 for 8, 0.062 of the mocks have more
+along less across the scans  simulations -0.1 +0.2 -0.0 -0.3 +1.2 +0.4 -0.2 -0.6 | scatter 4.8 4.9 4.6 4.6 4.6 4.3 4.4 4.1 | the mean over the distances ± 2.92, the fast mocks +0.32 ± 0.13 | REAL +13.6 -0.4 +7.4 +6.8 +3.0 +9.2 +13.0 +11.6 | mean +8.26, +2.8 sigma | chi2 22.5 for 8, 0.004 of the mocks have more
+the diagonals between these  simulations +0.1 +0.4 -0.6 -0.0 -0.7 -0.6 -0.3 +0.2 | scatter 5.2 4.6 4.7 4.7 4.4 4.5 4.5 3.9 | the mean over the distances ± 2.77, the fast mocks -0.06 ± 0.12 | REAL -6.6 -0.5 +0.3 +2.8 +6.3 +8.2 +5.3 +4.1 | mean +2.91, +1.0 sigma | chi2 5.8 for 8, 0.658 of the mocks have more
+the largest of the 3 means: 2.8 sigma
+
+=== python patterns.py flat /data: the third question, simulated surveys only
+SDSS     north against east              ± 0.0775, in the flat map ± 0.0557, a step of ± 0.0461 between them (25 mocks); the simulated surveys +0.0104, flat +0.0096
+BGS20    north against east              ± 0.0143, in the flat map ± 0.0111, a step of ± 0.0071 between them (25 mocks); the simulated surveys +0.0058, flat +0.0084
+BGS      north against east              ± 0.0312, in the flat map ± 0.0284, a step of ± 0.0213 between them (200 mocks); the simulated surveys +0.0146, flat +0.0131
+BOSS1    north against east              ± 0.0193, in the flat map ± 0.0180, a step of ± 0.0114 between them (200 mocks); the simulated surveys -0.0048, flat -0.0043
+BOSS2    north against east              ± 0.0261, in the flat map ± 0.0251, a step of ± 0.0184 between them (200 mocks); the simulated surveys -0.0006, flat -0.0002
+LRG1     north against east              ± 0.0238, in the flat map ± 0.0231, a step of ± 0.0137 between them (200 mocks); the simulated surveys +0.0107, flat +0.0090
+LRG2     north against east              ± 0.0188, in the flat map ± 0.0170, a step of ± 0.0104 between them (200 mocks); the simulated surveys +0.0040, flat +0.0083
+LRG+ELG  north against east              ± 0.0132, in the flat map ± 0.0132, a step of ± 0.0063 between them (200 mocks); the simulated surveys +0.0079, flat +0.0102
+all             north against east              in the flat map ± 0.0064, the step ± 0.0039
+beyond z = 0.6  north against east              in the flat map ± 0.0097, the step ± 0.0055
+nearer          north against east              in the flat map ± 0.0084, the step ± 0.0056
+SDSS     one diagonal against the other  ± 0.0768, in the flat map ± 0.0487, a step of ± 0.0402 between them (25 mocks); the simulated surveys -0.0225, flat -0.0029
+BGS20    one diagonal against the other  ± 0.0138, in the flat map ± 0.0114, a step of ± 0.0096 between them (25 mocks); the simulated surveys +0.0023, flat +0.0049
+BGS      one diagonal against the other  ± 0.0311, in the flat map ± 0.0314, a step of ± 0.0225 between them (200 mocks); the simulated surveys -0.0068, flat +0.0016
+BOSS1    one diagonal against the other  ± 0.0192, in the flat map ± 0.0182, a step of ± 0.0106 between them (200 mocks); the simulated surveys -0.0026, flat -0.0031
+BOSS2    one diagonal against the other  ± 0.0261, in the flat map ± 0.0255, a step of ± 0.0180 between them (200 mocks); the simulated surveys -0.0032, flat -0.0048
+LRG1     one diagonal against the other  ± 0.0237, in the flat map ± 0.0219, a step of ± 0.0153 between them (200 mocks); the simulated surveys +0.0014, flat +0.0005
+LRG2     one diagonal against the other  ± 0.0189, in the flat map ± 0.0166, a step of ± 0.0102 between them (200 mocks); the simulated surveys -0.0002, flat +0.0048
+LRG+ELG  one diagonal against the other  ± 0.0131, in the flat map ± 0.0121, a step of ± 0.0063 between them (200 mocks); the simulated surveys +0.0004, flat -0.0000
+all             one diagonal against the other  in the flat map ± 0.0062, the step ± 0.0042
+beyond z = 0.6  one diagonal against the other  in the flat map ± 0.0092, the step ± 0.0054
+nearer          one diagonal against the other  in the flat map ± 0.0085, the step ± 0.0064
+
+=== python patterns.py flat /data real: the third question
+SDSS     north against east              ± 0.0775, in the flat map ± 0.0557, a step of ± 0.0461 between them (25 mocks); the simulated surveys +0.0104, flat +0.0096 | REAL -0.1044, flat -0.0847, a step of +0.0196
+BGS20    north against east              ± 0.0143, in the flat map ± 0.0111, a step of ± 0.0071 between them (25 mocks); the simulated surveys +0.0058, flat +0.0084 | REAL +0.0127, flat +0.0109, a step of -0.0018
+BGS      north against east              ± 0.0312, in the flat map ± 0.0284, a step of ± 0.0213 between them (200 mocks); the simulated surveys +0.0146, flat +0.0131 | REAL -0.0064, flat -0.0014, a step of +0.0050
+BOSS1    north against east              ± 0.0193, in the flat map ± 0.0180, a step of ± 0.0114 between them (200 mocks); the simulated surveys -0.0048, flat -0.0043 | REAL -0.0065, flat -0.0110, a step of -0.0045
+BOSS2    north against east              ± 0.0261, in the flat map ± 0.0251, a step of ± 0.0184 between them (200 mocks); the simulated surveys -0.0006, flat -0.0002 | REAL -0.0499, flat -0.0511, a step of -0.0012
+LRG1     north against east              ± 0.0238, in the flat map ± 0.0231, a step of ± 0.0137 between them (200 mocks); the simulated surveys +0.0107, flat +0.0090 | REAL +0.0092, flat +0.0240, a step of +0.0148
+LRG2     north against east              ± 0.0188, in the flat map ± 0.0170, a step of ± 0.0104 between them (200 mocks); the simulated surveys +0.0040, flat +0.0083 | REAL -0.0393, flat -0.0363, a step of +0.0030
+LRG+ELG  north against east              ± 0.0132, in the flat map ± 0.0132, a step of ± 0.0063 between them (200 mocks); the simulated surveys +0.0079, flat +0.0102 | REAL -0.0359, flat -0.0313, a step of +0.0047
+all             north against east              in the flat map ± 0.0064, the step ± 0.0039 | REAL -0.0172, flat -0.0149, a step of +0.0023 (+0.6 sigma). Half the way to zero would be +0.0086
+beyond z = 0.6  north against east              in the flat map ± 0.0097, the step ± 0.0055 | REAL -0.0389, flat -0.0356, a step of +0.0034 (+0.6 sigma). Half the way to zero would be +0.0195
+nearer          north against east              in the flat map ± 0.0084, the step ± 0.0056 | REAL +0.0035, flat +0.0048, a step of +0.0013 (+0.2 sigma). Half the way to zero would be -0.0018
+SDSS     one diagonal against the other  ± 0.0768, in the flat map ± 0.0487, a step of ± 0.0402 between them (25 mocks); the simulated surveys -0.0225, flat -0.0029 | REAL -0.0168, flat +0.0208, a step of +0.0376
+BGS20    one diagonal against the other  ± 0.0138, in the flat map ± 0.0114, a step of ± 0.0096 between them (25 mocks); the simulated surveys +0.0023, flat +0.0049 | REAL +0.0113, flat -0.0037, a step of -0.0149
+BGS      one diagonal against the other  ± 0.0311, in the flat map ± 0.0314, a step of ± 0.0225 between them (200 mocks); the simulated surveys -0.0068, flat +0.0016 | REAL +0.0406, flat -0.0031, a step of -0.0437
+BOSS1    one diagonal against the other  ± 0.0192, in the flat map ± 0.0182, a step of ± 0.0106 between them (200 mocks); the simulated surveys -0.0026, flat -0.0031 | REAL +0.0146, flat +0.0160, a step of +0.0014
+BOSS2    one diagonal against the other  ± 0.0261, in the flat map ± 0.0255, a step of ± 0.0180 between them (200 mocks); the simulated surveys -0.0032, flat -0.0048 | REAL +0.0392, flat +0.0202, a step of -0.0190
+LRG1     one diagonal against the other  ± 0.0237, in the flat map ± 0.0219, a step of ± 0.0153 between them (200 mocks); the simulated surveys +0.0014, flat +0.0005 | REAL +0.0109, flat +0.0084, a step of -0.0025
+LRG2     one diagonal against the other  ± 0.0189, in the flat map ± 0.0166, a step of ± 0.0102 between them (200 mocks); the simulated surveys -0.0002, flat +0.0048 | REAL +0.0115, flat +0.0099, a step of -0.0016
+LRG+ELG  one diagonal against the other  ± 0.0131, in the flat map ± 0.0121, a step of ± 0.0063 between them (200 mocks); the simulated surveys +0.0004, flat -0.0000 | REAL -0.0071, flat -0.0032, a step of +0.0038
+all             one diagonal against the other  in the flat map ± 0.0062, the step ± 0.0042 | REAL +0.0098, flat +0.0037, a step of -0.0061 (-1.4 sigma). Half the way to zero would be -0.0049
+beyond z = 0.6  one diagonal against the other  in the flat map ± 0.0092, the step ± 0.0054 | REAL +0.0048, flat +0.0038, a step of -0.0010 (-0.2 sigma). Half the way to zero would be -0.0024
+nearer          one diagonal against the other  in the flat map ± 0.0085, the step ± 0.0064 | REAL +0.0144, flat +0.0036, a step of -0.0108 (-1.7 sigma). Half the way to zero would be -0.0072

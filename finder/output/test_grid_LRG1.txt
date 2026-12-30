@@ -1,0 +1,9 @@
+LRG1: 332720 galaxies
+  smoothed over 1.0 of a spacing (16.2 Mpc/h): 1923 voids, 1196 clear of the edges, 3.3 s, 2.2 GB, starts that did not arrive 0.01%
+    grid moved by 0.25 cells: found again within 1 / 5 Mpc/h: all 0.996 / 0.996, clear of the edges 0.995 / 0.995, largest 300 of those 1.000 / 1.000; their size changes by 1.1% (median), 12.6% (worst tenth)
+    grid moved by 0.50 cells: found again within 1 / 5 Mpc/h: all 1.000 / 1.000, clear of the edges 1.000 / 1.000, largest 300 of those 1.000 / 1.000; their size changes by 1.5% (median), 21.0% (worst tenth)
+    grid moved by 0.13 cells: found again within 1 / 5 Mpc/h: all 0.997 / 0.997, clear of the edges 0.997 / 0.997, largest 300 of those 1.000 / 1.000; their size changes by 0.9% (median), 7.0% (worst tenth)
+  smoothed over 0.6 of a spacing (9.7 Mpc/h): 8461 voids, 5714 clear of the edges, 7.4 s, 5.3 GB, starts that did not arrive 0.02%
+    grid moved by 0.25 cells: found again within 1 / 5 Mpc/h: all 0.997 / 0.997, clear of the edges 0.998 / 0.998, largest 300 of those 1.000 / 1.000; their size changes by 1.4% (median), 19.5% (worst tenth)
+    grid moved by 0.50 cells: found again within 1 / 5 Mpc/h: all 1.000 / 1.000, clear of the edges 1.000 / 1.000, largest 300 of those 1.000 / 1.000; their size changes by 1.7% (median), 23.6% (worst tenth)
+    grid moved by 0.13 cells: found again within 1 / 5 Mpc/h: all 0.997 / 0.997, clear of the edges 0.998 / 0.998, largest 300 of those 1.000 / 1.000; their size changes by 1.0% (median), 14.0% (worst tenth)

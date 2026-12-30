@@ -1,0 +1,175 @@
+--- close: FAINT and SDSS, z = 0.02 to 0.11, 10 AbacusSummit mocks, 0 EZmocks
+  voids of FAINT voids      real   46.000   mocks   52.900 +- 3.814
+  voids of FAINT again      real    0.630   mocks    0.509 +- 0.061   by chance 0.004
+  voids of FAINT again_big  real    0.652   mocks    0.602 +- 0.099   by chance 0.007
+  voids of FAINT own        real    0.523   mocks    0.651 +- 0.032
+  voids of FAINT other      real    0.492   mocks    0.605 +- 0.048
+  voids of FAINT other_big  real    0.345   mocks    0.403 +- 0.058
+  voids of FAINT empty            mocks 0.747 (10)
+  voids of FAINT empty_again      mocks 0.862 (10)
+  voids of FAINT empty_alone      mocks 0.631 (10)
+  voids of FAINT empty_big        mocks 0.952 (10)
+  voids of FAINT empty_big_again  mocks 0.970 (10)
+  voids of FAINT empty_big_alone  mocks 0.919 (10)
+  voids of SDSS voids      real   56.000   mocks   51.500 +- 7.397
+  voids of SDSS again      real    0.554   mocks    0.535 +- 0.072   by chance 0.009
+  voids of SDSS again_big  real    0.536   mocks    0.593 +- 0.100   by chance 0.014
+  voids of SDSS own        real    0.528   mocks    0.566 +- 0.049
+  voids of SDSS other      real    0.578   mocks    0.635 +- 0.041
+  voids of SDSS other_big  real    0.417   mocks    0.470 +- 0.038
+  voids of SDSS empty            mocks 0.757 (10)
+  voids of SDSS empty_again      mocks 0.844 (10)
+  voids of SDSS empty_alone      mocks 0.665 (10)
+  voids of SDSS empty_big        mocks 0.944 (10)
+  voids of SDSS empty_big_again  mocks 0.957 (10)
+  voids of SDSS empty_big_alone  mocks 0.919 (10)
+--- near: BGS and BOSS, z = 0.20 to 0.40, 10 AbacusSummit mocks, 0 EZmocks
+  voids of BGS  voids      real  196.000   mocks  189.700 +- 11.383
+  voids of BGS  again      real    0.235   mocks    0.339 +- 0.043   by chance 0.013
+  voids of BGS  again_big  real    0.296   mocks    0.403 +- 0.052   by chance 0.010
+  voids of BGS  own        real    0.142   mocks    0.121 +- 0.011
+  voids of BGS  other      real    0.263   mocks    0.261 +- 0.014
+  voids of BGS  other_big  real    0.190   mocks    0.199 +- 0.023
+  voids of BGS  empty            mocks 0.726 (10)
+  voids of BGS  empty_again      mocks 0.877 (10)
+  voids of BGS  empty_alone      mocks 0.647 (10)
+  voids of BGS  empty_big        mocks 0.839 (10)
+  voids of BGS  empty_big_again  mocks 0.934 (10)
+  voids of BGS  empty_big_alone  mocks 0.773 (10)
+  voids of BOSS voids      real  179.000   mocks  206.500 +- 12.385
+  voids of BOSS again      real    0.268   mocks    0.318 +- 0.032   by chance 0.017
+  voids of BOSS again_big  real    0.270   mocks    0.384 +- 0.046   by chance 0.016
+  voids of BOSS own        real    0.140   mocks    0.129 +- 0.007
+  voids of BOSS other      real    0.341   mocks    0.267 +- 0.022
+  voids of BOSS other_big  real    0.282   mocks    0.215 +- 0.031
+  voids of BOSS empty            mocks 0.731 (10)
+  voids of BOSS empty_again      mocks 0.874 (10)
+  voids of BOSS empty_alone      mocks 0.663 (10)
+  voids of BOSS empty_big        mocks 0.845 (10)
+  voids of BOSS empty_big_again  mocks 0.934 (10)
+  voids of BOSS empty_big_alone  mocks 0.789 (10)
+--- middle: LRG and BOSS, z = 0.40 to 0.65, 10 AbacusSummit mocks, 0 EZmocks
+  voids of LRG  voids      real  894.000   mocks  878.900 +- 18.669
+  voids of LRG  again      real    0.292   mocks    0.270 +- 0.009   by chance 0.015
+  voids of LRG  again_big  real    0.332   mocks    0.332 +- 0.023   by chance 0.016
+  voids of LRG  own        real    0.151   mocks    0.135 +- 0.006
+  voids of LRG  other      real    0.295   mocks    0.288 +- 0.010
+  voids of LRG  other_big  real    0.244   mocks    0.238 +- 0.009
+  voids of LRG  empty            mocks 0.668 (10)
+  voids of LRG  empty_again      mocks 0.848 (10)
+  voids of LRG  empty_alone      mocks 0.601 (10)
+  voids of LRG  empty_big        mocks 0.788 (10)
+  voids of LRG  empty_big_again  mocks 0.915 (10)
+  voids of LRG  empty_big_alone  mocks 0.725 (10)
+  voids of BOSS voids      real  870.000   mocks  923.700 +- 27.841
+  voids of BOSS again      real    0.300   mocks    0.266 +- 0.011   by chance 0.016
+  voids of BOSS again_big  real    0.345   mocks    0.322 +- 0.016   by chance 0.015
+  voids of BOSS own        real    0.134   mocks    0.130 +- 0.004
+  voids of BOSS other      real    0.318   mocks    0.305 +- 0.010
+  voids of BOSS other_big  real    0.263   mocks    0.254 +- 0.017
+  voids of BOSS empty            mocks 0.674 (10)
+  voids of BOSS empty_again      mocks 0.856 (10)
+  voids of BOSS empty_alone      mocks 0.608 (10)
+  voids of BOSS empty_big        mocks 0.790 (10)
+  voids of BOSS empty_big_again  mocks 0.908 (10)
+  voids of BOSS empty_big_alone  mocks 0.734 (10)
+--- far: LRG and ELG, z = 0.80 to 1.10, 25 AbacusSummit mocks, 50 EZmocks
+  voids of LRG  voids      real 3801.000   mocks 3657.360 +- 40.240   EZmocks 3880.880 +- 48.421
+  voids of LRG  again      real    0.136   mocks    0.158 +- 0.005   EZmocks    0.159 +- 0.004   by chance 0.017
+  voids of LRG  again_big  real    0.163   mocks    0.188 +- 0.008   EZmocks    0.192 +- 0.008   by chance 0.018
+  voids of LRG  own        real    0.135   mocks    0.128 +- 0.004   EZmocks    0.121 +- 0.003
+  voids of LRG  other      real    0.576   mocks    0.547 +- 0.006   EZmocks    0.548 +- 0.006
+  voids of LRG  other_big  real    0.519   mocks    0.489 +- 0.007   EZmocks    0.488 +- 0.009
+  voids of LRG  empty            mocks 0.591 (10)
+  voids of LRG  empty_again      mocks 0.821 (10)
+  voids of LRG  empty_alone      mocks 0.547 (10)
+  voids of LRG  empty_big        mocks 0.709 (10)
+  voids of LRG  empty_big_again  mocks 0.890 (10)
+  voids of LRG  empty_big_alone  mocks 0.666 (10)
+  voids of ELG  voids      real 4137.000   mocks 4032.800 +- 44.859   EZmocks 4285.800 +- 37.870
+  voids of ELG  again      real    0.125   mocks    0.143 +- 0.004   EZmocks    0.144 +- 0.005   by chance 0.015
+  voids of ELG  again_big  real    0.165   mocks    0.183 +- 0.009   EZmocks    0.187 +- 0.009   by chance 0.015
+  voids of ELG  own        real    0.253   mocks    0.255 +- 0.004   EZmocks    0.247 +- 0.004
+  voids of ELG  other      real    0.399   mocks    0.375 +- 0.007   EZmocks    0.366 +- 0.006
+  voids of ELG  other_big  real    0.327   mocks    0.301 +- 0.008   EZmocks    0.290 +- 0.008
+  voids of ELG  empty            mocks 0.506 (10)
+  voids of ELG  empty_again      mocks 0.819 (10)
+  voids of ELG  empty_alone      mocks 0.454 (10)
+  voids of ELG  empty_big        mocks 0.621 (10)
+  voids of ELG  empty_big_again  mocks 0.874 (10)
+  voids of ELG  empty_big_alone  mocks 0.563 (10)
+--- flat: LRG and ELG, z = 0.80 to 1.10, 25 AbacusSummit mocks, 50 EZmocks
+  voids of LRG  voids      real 3846.000   mocks 3731.400 +- 42.178   EZmocks 3971.540 +- 48.632
+  voids of LRG  again      real    0.145   mocks    0.160 +- 0.005   EZmocks    0.160 +- 0.005   by chance 0.018
+  voids of LRG  again_big  real    0.175   mocks    0.191 +- 0.007   EZmocks    0.194 +- 0.009   by chance 0.017
+  voids of LRG  own        real    0.132   mocks    0.131 +- 0.003   EZmocks    0.125 +- 0.003
+  voids of LRG  other      real    0.577   mocks    0.549 +- 0.005   EZmocks    0.553 +- 0.006
+  voids of LRG  other_big  real    0.521   mocks    0.496 +- 0.006   EZmocks    0.497 +- 0.009
+  voids of LRG  empty            mocks 0.585 (10)
+  voids of LRG  empty_again      mocks 0.805 (10)
+  voids of LRG  empty_alone      mocks 0.543 (10)
+  voids of LRG  empty_big        mocks 0.701 (10)
+  voids of LRG  empty_big_again  mocks 0.874 (10)
+  voids of LRG  empty_big_alone  mocks 0.660 (10)
+  voids of ELG  voids      real 4218.000   mocks 4128.960 +- 49.382   EZmocks 4382.940 +- 38.469
+  voids of ELG  again      real    0.130   mocks    0.144 +- 0.005   EZmocks    0.145 +- 0.005   by chance 0.017
+  voids of ELG  again_big  real    0.168   mocks    0.187 +- 0.009   EZmocks    0.188 +- 0.009   by chance 0.016
+  voids of ELG  own        real    0.257   mocks    0.257 +- 0.004   EZmocks    0.250 +- 0.003
+  voids of ELG  other      real    0.407   mocks    0.379 +- 0.006   EZmocks    0.373 +- 0.005
+  voids of ELG  other_big  real    0.331   mocks    0.309 +- 0.008   EZmocks    0.299 +- 0.008
+  voids of ELG  empty            mocks 0.502 (10)
+  voids of ELG  empty_again      mocks 0.799 (10)
+  voids of ELG  empty_alone      mocks 0.451 (10)
+  voids of ELG  empty_big        mocks 0.613 (10)
+  voids of ELG  empty_big_again  mocks 0.861 (10)
+  voids of ELG  empty_big_alone  mocks 0.556 (10)
+--- imaged: LRG and ELG, z = 0.80 to 1.10, 25 AbacusSummit mocks, 0 EZmocks
+  voids of LRG  voids      real 3801.000   mocks 3654.000 +- 38.495
+  voids of LRG  again      real    0.136   mocks    0.158 +- 0.005   by chance 0.017
+  voids of LRG  again_big  real    0.163   mocks    0.189 +- 0.007   by chance 0.017
+  voids of LRG  own        real    0.135   mocks    0.128 +- 0.004
+  voids of LRG  other      real    0.576   mocks    0.546 +- 0.006
+  voids of LRG  other_big  real    0.519   mocks    0.489 +- 0.007
+  voids of LRG  empty            mocks 0.591 (10)
+  voids of LRG  empty_again      mocks 0.822 (10)
+  voids of LRG  empty_alone      mocks 0.548 (10)
+  voids of LRG  empty_big        mocks 0.709 (10)
+  voids of LRG  empty_big_again  mocks 0.890 (10)
+  voids of LRG  empty_big_alone  mocks 0.667 (10)
+  voids of ELG  voids      real 4137.000   mocks 4038.160 +- 41.773
+  voids of ELG  again      real    0.125   mocks    0.143 +- 0.004   by chance 0.016
+  voids of ELG  again_big  real    0.165   mocks    0.185 +- 0.008   by chance 0.015
+  voids of ELG  own        real    0.253   mocks    0.255 +- 0.004
+  voids of ELG  other      real    0.399   mocks    0.375 +- 0.007
+  voids of ELG  other_big  real    0.327   mocks    0.301 +- 0.008
+  voids of ELG  empty            mocks 0.505 (10)
+  voids of ELG  empty_again      mocks 0.817 (10)
+  voids of ELG  empty_alone      mocks 0.453 (10)
+  voids of ELG  empty_big        mocks 0.620 (10)
+  voids of ELG  empty_big_again  mocks 0.872 (10)
+  voids of ELG  empty_big_alone  mocks 0.563 (10)
+--- weak: LRG and ELG, z = 0.80 to 1.10, 25 AbacusSummit mocks, 0 EZmocks
+  voids of LRG  voids      real 3801.000   mocks 3694.920 +- 44.829
+  voids of LRG  again      real    0.136   mocks    0.144 +- 0.004   by chance 0.017
+  voids of LRG  again_big  real    0.163   mocks    0.168 +- 0.005   by chance 0.018
+  voids of LRG  own        real    0.135   mocks    0.144 +- 0.003
+  voids of LRG  other      real    0.576   mocks    0.573 +- 0.005
+  voids of LRG  other_big  real    0.519   mocks    0.520 +- 0.008
+  voids of LRG  empty            mocks 0.578 (10)
+  voids of LRG  empty_again      mocks 0.811 (10)
+  voids of LRG  empty_alone      mocks 0.538 (10)
+  voids of LRG  empty_big        mocks 0.696 (10)
+  voids of LRG  empty_big_again  mocks 0.873 (10)
+  voids of LRG  empty_big_alone  mocks 0.659 (10)
+  voids of ELG  voids      real 4137.000   mocks 4069.520 +- 46.782
+  voids of ELG  again      real    0.125   mocks    0.131 +- 0.004   by chance 0.016
+  voids of ELG  again_big  real    0.165   mocks    0.166 +- 0.006   by chance 0.016
+  voids of ELG  own        real    0.253   mocks    0.267 +- 0.002
+  voids of ELG  other      real    0.399   mocks    0.409 +- 0.009
+  voids of ELG  other_big  real    0.327   mocks    0.340 +- 0.009
+  voids of ELG  empty            mocks 0.491 (10)
+  voids of ELG  empty_again      mocks 0.800 (10)
+  voids of ELG  empty_alone      mocks 0.444 (10)
+  voids of ELG  empty_big        mocks 0.602 (10)
+  voids of ELG  empty_big_again  mocks 0.867 (10)
+  voids of ELG  empty_big_alone  mocks 0.549 (10)

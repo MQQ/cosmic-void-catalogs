@@ -1,0 +1,14 @@
+four files                   large: 1604 voids, 883 clear, area 3251 deg2, spacing 17.16, 12865527 points
+four files                   small: 6265 voids, 3947 clear, area 3251 deg2, spacing 17.16, 12865527 points
+files 0, 1                   large: 1605 voids, 875 clear, area 3249 deg2, spacing 17.16, 12824199 points
+files 0, 1                   small: 6252 voids, 3925 clear, area 3249 deg2, spacing 17.16, 12824199 points
+files 2, 3                   large: 1596 voids, 880 clear, area 3248 deg2, spacing 17.16, 12829163 points
+files 2, 3                   small: 6296 voids, 3973 clear, area 3248 deg2, spacing 17.16, 12829163 points
+25 random points per galaxy  large: 1626 voids, 889 clear, area 3248 deg2, spacing 17.16, 8392125 points
+25 random points per galaxy  small: 6338 voids, 3951 clear, area 3248 deg2, spacing 17.16, 8392125 points
+four files -> files 0, 1, large: again within 1 Mpc/h: all 0.897, clear 0.900, the 300 largest 0.970; within 0.3 spacings: 0.977, 0.983, 0.997
+four files -> files 0, 1, small: again within 1 Mpc/h: all 0.952, clear 0.957, the 300 largest 0.993; within 0.3 spacings: 0.973, 0.977, 0.997
+files 0, 1 -> files 2, 3, large: again within 1 Mpc/h: all 0.731, clear 0.755, the 300 largest 0.880; within 0.3 spacings: 0.947, 0.955, 0.987
+files 0, 1 -> files 2, 3, small: again within 1 Mpc/h: all 0.882, clear 0.893, the 300 largest 0.970; within 0.3 spacings: 0.959, 0.969, 0.993
+four files -> 25 random points per galaxy, large: again within 1 Mpc/h: all 0.271, clear 0.298, the 300 largest 0.450; within 0.3 spacings: 0.867, 0.891, 0.960
+four files -> 25 random points per galaxy, small: again within 1 Mpc/h: all 0.485, clear 0.486, the 300 largest 0.860; within 0.3 spacings: 0.886, 0.895, 0.987

@@ -1,0 +1,116 @@
+# The final method
+
+Written on 29 December 2026, before the real surveys were read with it. It says how the numbers of the paper on growth, geometry, lensing and gravity will be made, and what changes compared with the results of 28 December, which are the first version in the paper. After the freeze (git tag `method-final`) nothing here changes any more. The test of the method is in [test-set.md](test-set.md).
+
+**What we knew when we wrote this:** the results of 28 December, the two failed checks of the geometry, and the first two answers about false patterns on the sky (`finder/patterns.py`). So this is not a blind analysis.
+What we can promise: the changes were decided for reasons that don't depend on what they do to the results, no result from the real surveys was read with them before, and both sets of results will be in the paper.
+
+## What changes
+
+| | 28 December | Now | Why |
+|---|---|---|---|
+| The map, for growth and geometry | As the surveys give it | Flat: every patch of the sky of 0.9 degrees gets the number of galaxies that it should have. The same is done to all simulated surveys | BOSS has a false pattern on the sky (3.1 sigma), and the rule fixed beforehand asks for flat maps then |
+| The map, for lensing and cooling | As the surveys give it | The same | A false pattern of the galaxies has nothing to do with the CMB, and flat maps would lose most of the cooling ([below](#what-the-tests-before-the-freeze-changed)) |
+| The level of the CMB maps | The mean at the voids of the fast mocks | The mean at the voids of our own 40 surveys | The voids of the fast mocks are spread over the sky in another way than the real ones ([below](#what-the-tests-before-the-freeze-changed)) |
+| What the voids are compared with | DESI's AbacusSummit mocks, for BOSS and `BGS20` 24 surveys of our own | 40 surveys of our own for all eight samples, in ten simulations, set `r00` | One way for all. The galaxies cluster like the real ones in each sample |
+| Lost fibres | In DESI's mocks, not in ours | Measured with DESI's mocks, with and without lost fibres, and added: to the galaxies around the voids, and to the lensing | Our surveys don't lose any |
+| How galaxies sit in halos | Not in the errors, about 0.1 on the growth | 14 other recipes, in pairs. Half the difference of each pair is a part of the error, the same recipe being wrong in all samples at once. The weights know it, too | It was the largest error left out |
+| Other universes | Not in the errors | The typical miss in ten known universes is a part of the error | The simulations assume one universe |
+| The scatter | 400 and 500 fast mocks | 1,000 and 2,048 | Steadier weights |
+| The lensing maps | Taken as they are | How much of the lensing they show is measured with simulations made by the teams behind the maps: 1% too much for ACT, 1% to 2% too little for Planck | It is known |
+
+## What stays
+
+- The galaxies, the samples, the assumed universe, the finder, both kinds of voids, and the rule for the edges are those of version 1.0 of the catalogs.
+- Growth and stretch are read as before (`finder/growth.py`): the galaxies around large and small voids out to 96 Mpc/h, their squash, and the shapes of the voids, 34 numbers for each sample. Five numbers are fitted: the motions, the stretch,
+  the clustering, the scale, and the random speeds, which are kept near those of the simulations (a limit of 0.5).
+- All eight samples stay in the average, also `BGS20`, which gave too much growth on 28 December. A sample is not left out because of its result.
+- Lensing and cooling are read as before (`finder/cross.py`, `finder/supervoids.py`), but for the level of the maps. Gravity is, too (`finder/cosmology.py`): the motions come from the flat maps, the lensing and the galaxies around the voids from the usual ones.
+
+## The errors
+
+The error of each number is made of these parts. The first four differ from sample to sample, the last two hit all samples at once.
+
+1. **Chance:** the scatter of the fast mocks. Samples that see the same space share a part of it
+2. **The random speeds,** as far as the limit leaves them open
+3. **The noise of the simulated surveys** that say what to expect, and of the correction for the fibres
+4. **The clustering** of the real galaxies, for the growth
+5. **The recipes** for the galaxies
+6. **Other universes**
+
+The paper gives the total and the part that is chance.
+
+The error of the lensing has three parts: chance (the power of the real maps at the places of the voids), the noise of what we expect, with that of the correction for the fibres (the scatter between the ten simulations), and the recipes. Those of
+gravity follow from both. For the cooling only chance counts, because it is so large.
+
+## Checks of the lensing and the cooling
+
+Added on 29 December 2026, before any of them was run. They come with the final reading of the real surveys. Each asks whether something else than matter makes the signal.
+
+| Map, read at the same voids | What it would show |
+|---|---|
+| ACT's map of the curl | Faults of the lensing maps: matter makes no curl |
+| ACT at 150 GHz less ACT at 90 GHz | Light from dust and hot gas in front of the CMB |
+| ACT with the dust of distant galaxies taken out, less the usual map | The same, for dust |
+| ACT from the polarization alone, and from the temperature alone, each less the usual map | The same: the polarization has hardly any light in front of it |
+| Planck from the polarization alone, and from the temperature alone, each less the usual map | The same for Planck |
+
+All seven should show nothing. **The rule:** for all samples together none lies more than 3 sigma from zero, and at most one more than 2 sigma. In units of the lensing that we expect, their errors also say how large such a fault could be.
+
+Two more numbers are given without a rule: the lensing without the largest scales (from l = 50 instead of 40), and the cooling measured on another of Planck's maps (SMICA without the hot gas of clusters).
+The commands are at the top of `finder/cross.py`. If the rule fails, the paper says so, and the result stays as it is.
+
+## What the tests before the freeze changed
+
+Written on 29 December 2026, 10:40 UTC. Both changes were decided with simulations, and with the places of the real voids on the sky. No lensing or cooling of a real void was read for them.
+
+**The level of the CMB maps.** The CMB varies so much on large scales that its mean at the voids is not zero. So we subtract the mean at the voids of simulated surveys, which have nothing to do with the real sky. Until now these were the fast
+mocks. The test with our own surveys (`cross.py closed isw`) showed that this goes wrong. With the real map added as noise, the cooling around their voids came back as −0.97 ± 0.42, and it should be 1.
+
+The reason: the voids of the fast mocks are spread over the sky in another way. Between declination −10 and 5 degrees in the north, for example, the real `LRG+ELG` sample has 4.3% ± 0.5% more of its voids than the EZmocks, and our own surveys
+have 4.2% more. So the mean of the map at the fast mocks' voids is another one, by 1.6 times the cooling that we look for. The real voids spread like ours: in 120 patches of the sky chi2 is 103 against our surveys and 137 against the fast mocks.
+With the level from our own surveys (each simulation tested against the nine others) the test gives 0.62 ± 0.48 for the cooling and 1.02 ± 0.06 for the lensing. The lensing had passed before as well, with 1.04 ± 0.05.
+In the usual maps, which we use for both, the test gives 0.81 ± 0.27 for the cooling and 1.000 ± 0.022 for the lensing.
+
+**The maps for lensing and cooling.** Flat maps have lost everything larger than a degree, and most of the cooling comes from there. With them the cooling of all samples would have an error of 1.70, with the usual maps it is 0.66 (chance alone,
+from the fast mocks). For the lensing it is 0.111 and 0.069. We make flat maps because BOSS's galaxies have a false pattern on the sky. But a map of the CMB can't know about it. So lensing, cooling and supervoids are read with the voids of the
+usual maps, as on 28 December. The paper will also say what flat maps give for the lensing and the cooling.
+
+**The error for other universes.** It is the typical miss in ten known universes, less the noise between each survey and its twin, which sees the same waves in the assumed universe. The first look at these misses (11:00 UTC) showed a shift that
+nearly all universes share, +0.024 for the stretch of `BOSS2`. It is the noise of the twins, since all universes are compared with the same four. So a twin is now the mean of 24 draws of the galaxies in the same halos, for the known and for the hidden
+universes ([test-set.md](test-set.md)), and the noise that is left comes from the scatter between the draws. With all 24 draws (13:00 UTC) the shift is gone: the averages over the samples miss by +0.003 ± 0.006 for the growth and by +0.0009 ± 0.0016
+for the stretch in the ten known universes. With one draw it was +0.011 ± 0.006 and +0.0063 ± 0.0015. The error for other universes is 0.015 on the average growth and 0.002 on the average stretch. If the ten were the hidden ones, rules 1 to 3 of the test
+set would be passed.
+
+**The chance of being truly empty: nothing changed, but one part of the test may fail.** For `BGS`, `LRG1`, `LRG2` and `LRG+ELG` the chance is learned in DESI's own mocks, whose galaxies lose fibres as the real ones do. The test set uses
+our own surveys, which lose none and place their galaxies in another way. So it asks more than the real surveys do. In our own surveys of the ten learning simulations (12:40 UTC, usual maps) the chance is too low by 1 to 4 points on average (allowed: 5),
+and the tenth that is off by most by 7 points for the large voids of `BGS`, 10 for its small ones, and 3 to 6 for the other three samples (allowed: 10). In a rehearsal with two simulations `BGS` failed. About half of its misses go away
+when the chance is learned in the same mocks without lost fibres. DESI's mocks stay the teachers, because the real galaxies do lose fibres, and the rule stays as it is.
+
+**What we knew:** the results of 28 December, which used the usual maps and the old level. In the flat maps the new level raises the cooling by 1.6. In the usual maps we have not worked out what it does, but it will probably go the same way.
+
+## Before the freeze
+
+- [x] The recipes `r00` to `r14` meet the clustering of the real galaxies in all samples. In the boxes all 15 lie within 0.2% of what they were tuned to. In the 40 surveys of `r00`, the real galaxies have 0.88 ± 0.10 times the power of ours in `SDSS`, 0.989 ± 0.030 in `BGS20`, 0.998 ± 0.016 in `BGS`, 1.007 ± 0.010 in `BOSS1`, 0.995 ± 0.010 in `BOSS2`, 0.988 ± 0.010 in `LRG1`, 0.990 ± 0.008 in `LRG2`, and 1.006 ± 0.006 in `LRG+ELG` (its red ones alone 1.019 ± 0.008, its emission-line ones 0.984 ± 0.008) (`recipes.py compare`, 29 December 2026)
+- [x] The tests with changed simulations come out right (`growth.py test`, 15:12 UTC, with all fast mocks). Motions 20% slower come back as 0.76 to 0.81 of the simulated ones, 20% faster as 1.16 to 1.21. Maps stretched by −5% and +5% come back as −5.2% to −6.1% and +3.9% to +4.8%. Maps for a matter density of 0.27 and 0.37 are right within 1.1%. The largest miss is 0.45 of its sample's error from chance (the stretch of `LRG+ELG` in the map for 0.27; allowed: 0.5)
+- [x] DESI's own mocks, without the effect of the lost fibres, are read correctly with our surveys. They miss growth and stretch by −0.029 and −0.010 in `BGS20` (allowed: 0.078 and 0.012), −0.070 and +0.001 in `BGS` (0.123 and 0.034), +0.013 and −0.007 in `LRG1` (0.087 and 0.026), −0.035 and −0.007 in `LRG2` (0.064 and 0.020), −0.023 and +0.006 in `LRG+ELG` (0.067 and 0.019) (15:12 UTC)
+- [x] The misses in the known universes are measured, and the error for them is written down here. Beyond the noise of the test the ten universes miss the growth by 0.017 in `BGS20`, 0 in `BGS`, 0.049 in `BOSS1`, 0.021 in `BOSS2`, 0.037 in `LRG1`, 0 in `LRG2` and 0.019 in `LRG+ELG` (rms), and the average by 0.015. The stretch: 0, 0.010, 0.006, 0.010, 0, 0.003 and 0.004, and the average by 0.002. These are the errors for other universes. The mean misses are zero within their errors, +0.002 ± 0.006 and +0.0006 ± 0.0017 (15:15 UTC)
+- [x] The whole lensing measurement returns 1 on simulated surveys (`cross.py closed`), and on DESI's own mocks with their lost fibres (`cross.py desi`). Our own surveys with the noise of the real maps give 1.000 ± 0.022 for all samples together. The sample that is off by most is `BGS20`, with 0.36 ± 0.27, 2.4 times its error. DESI's own mocks give 1.56 ± 0.25 in `BGS20`, 1.16 ± 0.08 in `BGS`, 1.01 ± 0.03 in `LRG1`, 1.05 ± 0.02 in `LRG2` and 0.97 ± 0.02 in `LRG+ELG`, together 1.02 ± 0.01. Without the correction for the fibres `LRG+ELG` would give 0.74. The cooling gives 0.81 ± 0.27 (`cross.py closed isw`). All in the usual maps, 29 December 2026, 11:50 UTC
+- [x] The hidden universes are drawn, made and searched, but not read. So are the 20 new surveys of rules 4 and 5 and the 84 N-series surveys. No list is missing
+
+**What "right" means here,** written down on 29 December at 08:15 UTC. Until then only a first test had been run, with 8 of the 40 surveys. All this uses simulations of the learning pile only.
+
+- **Changed simulations:** for each sample the growth and the stretch come back with a miss of less than half of that sample's error from chance, or of less than twice the noise of the test.
+- **DESI's own mocks:** the misses are less than twice the errors that the paper would give for the recipes, the noise of what we expect, and the correction for the fibres. `SDSS` doesn't count here, because DESI has no mocks for it, only a stand-in that clusters too little.
+- **Known universes:** no limit. They set the error.
+- **The lensing:** all samples together give 1 within twice the error of the test, and no single sample is off by more than three times its own.
+
+If one of them fails, we look for the reason before the freeze, and write here what was found and what was changed.
+
+## Then, in this order
+
+1. The freeze: commit, tag `method-final`. **Done** on 29 December 2026, 15:20 UTC. The checksums of all programs are in [cloud/final/frozen.sha](../cloud/final/frozen.sha), and the scripts of the next steps refuse to run with any other
+2. The test set is read once, the readings are committed, and the truth is opened. **Done,** 15:34 UTC: five of six rules passed. The third failed, because the averages scatter 1.45 (growth) and 1.36 (stretch) times as much as our errors say ([test-set.md](test-set.md))
+3. The real surveys are read with the final method, once. If the test has shown that the errors are too small, they are raised first. **It has.** So every sample gets one more error, the same in all samples: 0.030 for the growth, 0.0074 for the stretch. For this, `cosmology.py` and `others.py` were changed after the freeze (tag `method-final-raised`, [frozen-2.sha](../cloud/final/frozen-2.sha)). Without the new error both give the same numbers as the frozen ones. The programs that only print the paper's numbers and draw its figures are no longer on the list
+   **Done,** 15:55 UTC. All samples together: growth 1.02 ± 0.06 times the standard model's, stretch +0.7% ± 1.5%, lensing 0.84 ± 0.08, cooling 0.5 ± 0.9, gravity 0.84 (0.75 to 0.94), supervoids 1.3 ± 0.8. The rule for the seven lensing maps that should show nothing is met
+4. The two checks of the geometry (other maps, and across the sky) are repeated with the final method, by their old rules. **Done,** 16:00 UTC. The first passed: in maps for a matter density of 0.27 and 0.37 the average stretch moves by −0.2% ± 0.4% and +0.3% ± 0.3% (allowed: 0.65%). The second failed again: voids look 1.7% ± 0.7% longer from east to west than from north to south, 2.4 sigma. Between the two diagonals it is 0.2% ± 0.7%

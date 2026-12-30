@@ -1,0 +1,121 @@
+=== robust_SDSS
+--- SDSS NGC
+matter density 0.29                large:    522 voids clear, now    520 | found again within half a smoothing length 0.996, within a tenth 0.992 | the emptiest tenth 1.000 | typical move 0.02 Mpc/h | r_half changes by 0.4% (scatter), -0.1% on average | depth by 0.001
+matter density 0.29                small:   2073 voids clear, now   2077 | found again within half a smoothing length 0.991, within a tenth 0.989 | the emptiest tenth 1.000 | typical move 0.01 Mpc/h | r_half changes by 0.3% (scatter), 0.0% on average | depth by 0.001
+matter density 0.34                large:    522 voids clear, now    519 | found again within half a smoothing length 0.994, within a tenth 0.994 | the emptiest tenth 1.000 | typical move 0.02 Mpc/h | r_half changes by 0.4% (scatter), 0.1% on average | depth by 0.001
+matter density 0.34                small:   2073 voids clear, now   2077 | found again within half a smoothing length 0.993, within a tenth 0.990 | the emptiest tenth 0.990 | typical move 0.01 Mpc/h | r_half changes by 0.3% (scatter), -0.0% on average | depth by 0.001
+no weights at all                  large:    522 voids clear, now    520 | found again within half a smoothing length 0.987, within a tenth 0.920 | the emptiest tenth 0.943 | typical move 0.17 Mpc/h | r_half changes by 0.9% (scatter), 0.2% on average | depth by 0.006
+no weights at all                  small:   2073 voids clear, now   2069 | found again within half a smoothing length 0.984, within a tenth 0.956 | the emptiest tenth 0.986 | typical move 0.08 Mpc/h | r_half changes by 0.9% (scatter), 0.2% on average | depth by 0.004
+a tenth of the galaxies left out   large:    522 voids clear, now    461 | found again within half a smoothing length 0.799, within a tenth 0.303 | the emptiest tenth 0.774 | typical move 0.73 Mpc/h | r_half changes by 1.9% (scatter), -0.6% on average | depth by 0.018
+a tenth of the galaxies left out   small:   2073 voids clear, now   1909 | found again within half a smoothing length 0.748, within a tenth 0.353 | the emptiest tenth 0.726 | typical move 0.37 Mpc/h | r_half changes by 2.1% (scatter), -0.1% on average | depth by 0.019
+
+=== robust_BGS20
+--- BGS20 SGC
+matter density 0.29                large:    632 voids clear, now    624 | found again within half a smoothing length 0.992, within a tenth 0.991 | the emptiest tenth 1.000 | typical move 0.03 Mpc/h | r_half changes by 0.6% (scatter), -0.3% on average | depth by 0.002
+matter density 0.29                small:   2636 voids clear, now   2639 | found again within half a smoothing length 0.991, within a tenth 0.988 | the emptiest tenth 0.985 | typical move 0.03 Mpc/h | r_half changes by 0.7% (scatter), -0.2% on average | depth by 0.001
+matter density 0.34                large:    632 voids clear, now    623 | found again within half a smoothing length 0.989, within a tenth 0.987 | the emptiest tenth 1.000 | typical move 0.03 Mpc/h | r_half changes by 0.7% (scatter), 0.3% on average | depth by 0.002
+matter density 0.34                small:   2636 voids clear, now   2652 | found again within half a smoothing length 0.993, within a tenth 0.991 | the emptiest tenth 0.989 | typical move 0.03 Mpc/h | r_half changes by 0.7% (scatter), 0.2% on average | depth by 0.001
+   scatter of the imaging weights of BGS20 NGC: 0.000
+   scatter of the imaging weights of BGS20 SGC: 0.000
+no weights for uneven imaging      large:    632 voids clear, now    632 | found again within half a smoothing length 1.000, within a tenth 1.000 | the emptiest tenth 1.000 | typical move 0.00 Mpc/h | r_half changes by 0.0% (scatter), 0.0% on average | depth by 0.000
+no weights for uneven imaging      small:   2636 voids clear, now   2636 | found again within half a smoothing length 1.000, within a tenth 1.000 | the emptiest tenth 1.000 | typical move 0.00 Mpc/h | r_half changes by 0.0% (scatter), 0.0% on average | depth by 0.000
+no weights at all                  large:    632 voids clear, now    620 | found again within half a smoothing length 0.799, within a tenth 0.153 | the emptiest tenth 0.844 | typical move 1.21 Mpc/h | r_half changes by 3.6% (scatter), 2.6% on average | depth by 0.027
+no weights at all                  small:   2636 voids clear, now   2678 | found again within half a smoothing length 0.815, within a tenth 0.205 | the emptiest tenth 0.845 | typical move 0.67 Mpc/h | r_half changes by 4.5% (scatter), 2.7% on average | depth by 0.024
+a tenth of the galaxies left out   large:    632 voids clear, now    569 | found again within half a smoothing length 0.812, within a tenth 0.259 | the emptiest tenth 0.812 | typical move 0.89 Mpc/h | r_half changes by 2.4% (scatter), -0.2% on average | depth by 0.020
+a tenth of the galaxies left out   small:   2636 voids clear, now   2373 | found again within half a smoothing length 0.728, within a tenth 0.318 | the emptiest tenth 0.682 | typical move 0.46 Mpc/h | r_half changes by 2.5% (scatter), -0.0% on average | depth by 0.022
+
+=== robust_BGS
+--- BGS NGC
+matter density 0.29                large:    639 voids clear, now    639 | found again within half a smoothing length 0.984, within a tenth 0.983 | the emptiest tenth 1.000 | typical move 0.15 Mpc/h | r_half changes by 1.0% (scatter), -0.4% on average | depth by 0.004
+matter density 0.29                small:   2701 voids clear, now   2715 | found again within half a smoothing length 0.992, within a tenth 0.986 | the emptiest tenth 0.989 | typical move 0.09 Mpc/h | r_half changes by 1.0% (scatter), -0.4% on average | depth by 0.003
+matter density 0.34                large:    639 voids clear, now    632 | found again within half a smoothing length 0.984, within a tenth 0.980 | the emptiest tenth 1.000 | typical move 0.15 Mpc/h | r_half changes by 1.0% (scatter), 0.5% on average | depth by 0.004
+matter density 0.34                small:   2701 voids clear, now   2712 | found again within half a smoothing length 0.990, within a tenth 0.986 | the emptiest tenth 0.996 | typical move 0.09 Mpc/h | r_half changes by 1.0% (scatter), 0.4% on average | depth by 0.003
+   scatter of the imaging weights of BGS NGC: 0.021
+   scatter of the imaging weights of BGS SGC: 0.034
+no weights for uneven imaging      large:    639 voids clear, now    637 | found again within half a smoothing length 0.992, within a tenth 0.984 | the emptiest tenth 1.000 | typical move 0.19 Mpc/h | r_half changes by 0.6% (scatter), 0.1% on average | depth by 0.007
+no weights for uneven imaging      small:   2701 voids clear, now   2693 | found again within half a smoothing length 0.994, within a tenth 0.992 | the emptiest tenth 1.000 | typical move 0.06 Mpc/h | r_half changes by 0.4% (scatter), 0.1% on average | depth by 0.004
+no weights at all                  large:    639 voids clear, now    640 | found again within half a smoothing length 0.754, within a tenth 0.122 | the emptiest tenth 0.859 | typical move 3.19 Mpc/h | r_half changes by 4.8% (scatter), 2.5% on average | depth by 0.033
+no weights at all                  small:   2701 voids clear, now   2769 | found again within half a smoothing length 0.800, within a tenth 0.163 | the emptiest tenth 0.919 | typical move 1.69 Mpc/h | r_half changes by 4.6% (scatter), 2.4% on average | depth by 0.028
+a tenth of the galaxies left out   large:    639 voids clear, now    571 | found again within half a smoothing length 0.761, within a tenth 0.182 | the emptiest tenth 0.906 | typical move 2.51 Mpc/h | r_half changes by 3.3% (scatter), -0.2% on average | depth by 0.023
+a tenth of the galaxies left out   small:   2701 voids clear, now   2497 | found again within half a smoothing length 0.734, within a tenth 0.268 | the emptiest tenth 0.800 | typical move 1.30 Mpc/h | r_half changes by 2.8% (scatter), 0.1% on average | depth by 0.026
+
+=== robust_BOSS1
+--- BOSS1 SGC
+matter density 0.29                large:    912 voids clear, now    922 | found again within half a smoothing length 0.981, within a tenth 0.961 | the emptiest tenth 1.000 | typical move 0.27 Mpc/h | r_half changes by 1.6% (scatter), -0.9% on average | depth by 0.011
+matter density 0.29                small:   3776 voids clear, now   3776 | found again within half a smoothing length 0.984, within a tenth 0.964 | the emptiest tenth 0.989 | typical move 0.14 Mpc/h | r_half changes by 1.6% (scatter), -0.7% on average | depth by 0.007
+matter density 0.34                large:    912 voids clear, now    916 | found again within half a smoothing length 0.985, within a tenth 0.965 | the emptiest tenth 0.989 | typical move 0.25 Mpc/h | r_half changes by 1.6% (scatter), 0.8% on average | depth by 0.011
+matter density 0.34                small:   3776 voids clear, now   3771 | found again within half a smoothing length 0.984, within a tenth 0.967 | the emptiest tenth 0.989 | typical move 0.13 Mpc/h | r_half changes by 1.5% (scatter), 0.7% on average | depth by 0.007
+   scatter of the imaging weights of BOSS NGC: 0.045
+   scatter of the imaging weights of BOSS SGC: 0.075
+no weights for uneven imaging      large:    912 voids clear, now    905 | found again within half a smoothing length 0.979, within a tenth 0.928 | the emptiest tenth 0.978 | typical move 0.29 Mpc/h | r_half changes by 0.6% (scatter), 0.1% on average | depth by 0.009
+no weights for uneven imaging      small:   3776 voids clear, now   3762 | found again within half a smoothing length 0.984, within a tenth 0.949 | the emptiest tenth 0.989 | typical move 0.13 Mpc/h | r_half changes by 0.4% (scatter), 0.0% on average | depth by 0.006
+no weights at all                  large:    912 voids clear, now    918 | found again within half a smoothing length 0.940, within a tenth 0.639 | the emptiest tenth 0.967 | typical move 1.06 Mpc/h | r_half changes by 1.9% (scatter), 0.5% on average | depth by 0.013
+no weights at all                  small:   3776 voids clear, now   3788 | found again within half a smoothing length 0.949, within a tenth 0.724 | the emptiest tenth 0.979 | typical move 0.38 Mpc/h | r_half changes by 1.4% (scatter), 0.6% on average | depth by 0.011
+a tenth of the galaxies left out   large:    912 voids clear, now    816 | found again within half a smoothing length 0.776, within a tenth 0.219 | the emptiest tenth 0.957 | typical move 2.29 Mpc/h | r_half changes by 2.9% (scatter), -0.2% on average | depth by 0.022
+a tenth of the galaxies left out   small:   3776 voids clear, now   3449 | found again within half a smoothing length 0.742, within a tenth 0.302 | the emptiest tenth 0.836 | typical move 1.13 Mpc/h | r_half changes by 2.8% (scatter), 0.1% on average | depth by 0.025
+
+=== robust_BOSS2
+--- BOSS2 SGC
+matter density 0.29                large:    950 voids clear, now    945 | found again within half a smoothing length 0.966, within a tenth 0.913 | the emptiest tenth nan | typical move 0.48 Mpc/h | r_half changes by 2.5% (scatter), -0.1% on average | depth by 0.029
+matter density 0.29                small:   3827 voids clear, now   3822 | found again within half a smoothing length 0.982, within a tenth 0.952 | the emptiest tenth nan | typical move 0.24 Mpc/h | r_half changes by 2.1% (scatter), -0.4% on average | depth by 0.016
+matter density 0.34                large:    950 voids clear, now    957 | found again within half a smoothing length 0.976, within a tenth 0.934 | the emptiest tenth nan | typical move 0.48 Mpc/h | r_half changes by 2.5% (scatter), 0.1% on average | depth by 0.026
+matter density 0.34                small:   3827 voids clear, now   3835 | found again within half a smoothing length 0.979, within a tenth 0.959 | the emptiest tenth nan | typical move 0.23 Mpc/h | r_half changes by 2.2% (scatter), 0.3% on average | depth by 0.013
+   scatter of the imaging weights of BOSS NGC: 0.045
+   scatter of the imaging weights of BOSS SGC: 0.075
+no weights for uneven imaging      large:    950 voids clear, now    958 | found again within half a smoothing length 0.968, within a tenth 0.814 | the emptiest tenth nan | typical move 0.83 Mpc/h | r_half changes by 2.3% (scatter), 0.5% on average | depth by 0.028
+no weights for uneven imaging      small:   3827 voids clear, now   3848 | found again within half a smoothing length 0.977, within a tenth 0.906 | the emptiest tenth nan | typical move 0.31 Mpc/h | r_half changes by 1.5% (scatter), 0.3% on average | depth by 0.018
+no weights at all                  large:    950 voids clear, now    962 | found again within half a smoothing length 0.888, within a tenth 0.403 | the emptiest tenth nan | typical move 2.08 Mpc/h | r_half changes by 3.9% (scatter), 1.4% on average | depth by 0.034
+no weights at all                  small:   3827 voids clear, now   3851 | found again within half a smoothing length 0.922, within a tenth 0.613 | the emptiest tenth nan | typical move 0.70 Mpc/h | r_half changes by 2.6% (scatter), 0.9% on average | depth by 0.022
+a tenth of the galaxies left out   large:    950 voids clear, now    842 | found again within half a smoothing length 0.720, within a tenth 0.198 | the emptiest tenth nan | typical move 3.02 Mpc/h | r_half changes by 3.7% (scatter), -0.3% on average | depth by 0.028
+a tenth of the galaxies left out   small:   3827 voids clear, now   3478 | found again within half a smoothing length 0.688, within a tenth 0.281 | the emptiest tenth nan | typical move 1.44 Mpc/h | r_half changes by 2.7% (scatter), 0.3% on average | depth by 0.027
+
+=== robust_LRG1
+--- LRG1 SGC
+matter density 0.29                large:    611 voids clear, now    606 | found again within half a smoothing length 0.979, within a tenth 0.936 | the emptiest tenth 1.000 | typical move 0.35 Mpc/h | r_half changes by 1.6% (scatter), -1.0% on average | depth by 0.005
+matter density 0.29                small:   2583 voids clear, now   2565 | found again within half a smoothing length 0.974, within a tenth 0.935 | the emptiest tenth 0.992 | typical move 0.22 Mpc/h | r_half changes by 1.6% (scatter), -0.8% on average | depth by 0.005
+matter density 0.34                large:    611 voids clear, now    615 | found again within half a smoothing length 0.989, within a tenth 0.949 | the emptiest tenth 1.000 | typical move 0.35 Mpc/h | r_half changes by 1.3% (scatter), 0.9% on average | depth by 0.005
+matter density 0.34                small:   2583 voids clear, now   2581 | found again within half a smoothing length 0.972, within a tenth 0.928 | the emptiest tenth 0.988 | typical move 0.21 Mpc/h | r_half changes by 1.6% (scatter), 0.7% on average | depth by 0.005
+   scatter of the imaging weights of LRG NGC: 0.022
+   scatter of the imaging weights of LRG SGC: 0.027
+no weights for uneven imaging      large:    611 voids clear, now    605 | found again within half a smoothing length 0.987, within a tenth 0.969 | the emptiest tenth 0.984 | typical move 0.27 Mpc/h | r_half changes by 0.7% (scatter), -0.0% on average | depth by 0.007
+no weights for uneven imaging      small:   2583 voids clear, now   2581 | found again within half a smoothing length 0.990, within a tenth 0.987 | the emptiest tenth 1.000 | typical move 0.09 Mpc/h | r_half changes by 0.4% (scatter), -0.0% on average | depth by 0.005
+no weights at all                  large:    611 voids clear, now    613 | found again within half a smoothing length 0.756, within a tenth 0.121 | the emptiest tenth 0.934 | typical move 3.27 Mpc/h | r_half changes by 4.9% (scatter), 1.5% on average | depth by 0.030
+no weights at all                  small:   2583 voids clear, now   2613 | found again within half a smoothing length 0.783, within a tenth 0.131 | the emptiest tenth 0.954 | typical move 1.89 Mpc/h | r_half changes by 4.5% (scatter), 2.0% on average | depth by 0.028
+a tenth of the galaxies left out   large:    611 voids clear, now    527 | found again within half a smoothing length 0.722, within a tenth 0.146 | the emptiest tenth 0.869 | typical move 2.83 Mpc/h | r_half changes by 3.4% (scatter), -0.5% on average | depth by 0.026
+a tenth of the galaxies left out   small:   2583 voids clear, now   2278 | found again within half a smoothing length 0.698, within a tenth 0.256 | the emptiest tenth 0.807 | typical move 1.31 Mpc/h | r_half changes by 3.0% (scatter), 0.2% on average | depth by 0.026
+
+=== robust_LRG2
+--- LRG2 SGC
+matter density 0.29                large:   1119 voids clear, now   1124 | found again within half a smoothing length 0.971, within a tenth 0.916 | the emptiest tenth 0.982 | typical move 0.40 Mpc/h | r_half changes by 1.8% (scatter), -1.6% on average | depth by 0.008
+matter density 0.29                small:   4758 voids clear, now   4749 | found again within half a smoothing length 0.971, within a tenth 0.926 | the emptiest tenth 0.992 | typical move 0.23 Mpc/h | r_half changes by 2.0% (scatter), -1.4% on average | depth by 0.006
+matter density 0.34                large:   1119 voids clear, now   1111 | found again within half a smoothing length 0.973, within a tenth 0.928 | the emptiest tenth 0.982 | typical move 0.37 Mpc/h | r_half changes by 1.8% (scatter), 1.5% on average | depth by 0.008
+matter density 0.34                small:   4758 voids clear, now   4784 | found again within half a smoothing length 0.978, within a tenth 0.930 | the emptiest tenth 1.000 | typical move 0.23 Mpc/h | r_half changes by 2.0% (scatter), 1.2% on average | depth by 0.006
+   scatter of the imaging weights of LRG NGC: 0.022
+   scatter of the imaging weights of LRG SGC: 0.027
+no weights for uneven imaging      large:   1119 voids clear, now   1113 | found again within half a smoothing length 0.983, within a tenth 0.954 | the emptiest tenth 0.991 | typical move 0.28 Mpc/h | r_half changes by 0.8% (scatter), 0.1% on average | depth by 0.011
+no weights for uneven imaging      small:   4758 voids clear, now   4754 | found again within half a smoothing length 0.992, within a tenth 0.989 | the emptiest tenth 0.998 | typical move 0.10 Mpc/h | r_half changes by 0.5% (scatter), 0.1% on average | depth by 0.007
+no weights at all                  large:   1119 voids clear, now   1116 | found again within half a smoothing length 0.747, within a tenth 0.094 | the emptiest tenth 0.929 | typical move 3.33 Mpc/h | r_half changes by 4.7% (scatter), 2.0% on average | depth by 0.035
+no weights at all                  small:   4758 voids clear, now   4885 | found again within half a smoothing length 0.786, within a tenth 0.115 | the emptiest tenth 0.929 | typical move 1.92 Mpc/h | r_half changes by 4.9% (scatter), 2.0% on average | depth by 0.028
+a tenth of the galaxies left out   large:   1119 voids clear, now    980 | found again within half a smoothing length 0.735, within a tenth 0.199 | the emptiest tenth 0.866 | typical move 2.54 Mpc/h | r_half changes by 3.2% (scatter), -0.0% on average | depth by 0.025
+a tenth of the galaxies left out   small:   4758 voids clear, now   4307 | found again within half a smoothing length 0.703, within a tenth 0.278 | the emptiest tenth 0.830 | typical move 1.23 Mpc/h | r_half changes by 2.9% (scatter), 0.2% on average | depth by 0.026
+random points: files 0 to 8        large:   1119 voids clear, now   1118 | found again within half a smoothing length 0.979, within a tenth 0.956 | the emptiest tenth 0.991 | typical move 0.22 Mpc/h | r_half changes by 0.4% (scatter), -0.0% on average | depth by 0.003
+random points: files 0 to 8        small:   4758 voids clear, now   4768 | found again within half a smoothing length 0.979, within a tenth 0.959 | the emptiest tenth 0.996 | typical move 0.14 Mpc/h | r_half changes by 0.3% (scatter), -0.0% on average | depth by 0.004
+random points: files 9 to 17       large:   1119 voids clear, now   1114 | found again within half a smoothing length 0.987, within a tenth 0.979 | the emptiest tenth 1.000 | typical move 0.15 Mpc/h | r_half changes by 0.2% (scatter), -0.0% on average | depth by 0.002
+random points: files 9 to 17       small:   4758 voids clear, now   4740 | found again within half a smoothing length 0.988, within a tenth 0.984 | the emptiest tenth 0.998 | typical move 0.07 Mpc/h | r_half changes by 0.1% (scatter), 0.0% on average | depth by 0.002
+
+=== robust_LRG+ELG
+--- LRG+ELG SGC
+matter density 0.29                large:   3341 voids clear, now   3334 | found again within half a smoothing length 0.972, within a tenth 0.905 | the emptiest tenth 0.997 | typical move 0.44 Mpc/h | r_half changes by 2.6% (scatter), -1.1% on average | depth by 0.018
+matter density 0.29                small:  14505 voids clear, now  14490 | found again within half a smoothing length 0.973, within a tenth 0.917 | the emptiest tenth 0.986 | typical move 0.25 Mpc/h | r_half changes by 2.5% (scatter), -1.0% on average | depth by 0.012
+matter density 0.34                large:   3341 voids clear, now   3366 | found again within half a smoothing length 0.975, within a tenth 0.916 | the emptiest tenth 0.997 | typical move 0.41 Mpc/h | r_half changes by 2.6% (scatter), 1.0% on average | depth by 0.018
+matter density 0.34                small:  14505 voids clear, now  14595 | found again within half a smoothing length 0.976, within a tenth 0.925 | the emptiest tenth 0.989 | typical move 0.24 Mpc/h | r_half changes by 2.5% (scatter), 0.9% on average | depth by 0.011
+   scatter of the imaging weights of LRG NGC: 0.022
+   scatter of the imaging weights of LRG SGC: 0.027
+   scatter of the imaging weights of ELG NGC: 0.099
+   scatter of the imaging weights of ELG SGC: 0.139
+no weights for uneven imaging      large:   3341 voids clear, now   3341 | found again within half a smoothing length 0.948, within a tenth 0.682 | the emptiest tenth 0.988 | typical move 1.02 Mpc/h | r_half changes by 3.1% (scatter), -0.1% on average | depth by 0.035
+no weights for uneven imaging      small:  14505 voids clear, now  14519 | found again within half a smoothing length 0.962, within a tenth 0.796 | the emptiest tenth 0.988 | typical move 0.45 Mpc/h | r_half changes by 2.0% (scatter), -0.1% on average | depth by 0.021
+no weights at all                  large:   3341 voids clear, now   3444 | found again within half a smoothing length 0.609, within a tenth 0.037 | the emptiest tenth 0.796 | typical move 4.01 Mpc/h | r_half changes by 7.0% (scatter), 2.3% on average | depth by 0.053
+no weights at all                  small:  14505 voids clear, now  14645 | found again within half a smoothing length 0.661, within a tenth 0.046 | the emptiest tenth 0.868 | typical move 2.33 Mpc/h | r_half changes by 6.1% (scatter), 2.2% on average | depth by 0.041
+a tenth of the galaxies left out   large:   3341 voids clear, now   3015 | found again within half a smoothing length 0.689, within a tenth 0.145 | the emptiest tenth 0.823 | typical move 2.75 Mpc/h | r_half changes by 4.2% (scatter), 0.2% on average | depth by 0.031
+a tenth of the galaxies left out   small:  14505 voids clear, now  13034 | found again within half a smoothing length 0.658, within a tenth 0.259 | the emptiest tenth 0.760 | typical move 1.18 Mpc/h | r_half changes by 3.0% (scatter), 0.5% on average | depth by 0.030

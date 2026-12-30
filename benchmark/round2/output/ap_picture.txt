@@ -1,0 +1,4 @@
+72 stacks from 24 universes. Contour at half the average density
+right  length 25.4 width 25.5 Mpc/h, ratio 0.999 (0.001)
+moved  length 28.8 width 24.0 Mpc/h, ratio 1.201 (0.002)
+again  length 25.8 width 25.2 Mpc/h, ratio 1.024 (0.002)

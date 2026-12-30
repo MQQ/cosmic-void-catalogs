@@ -1,0 +1,71 @@
+24 runs from 24 universes
+reconstruction: correlation with the true displacements 0.54; rms displacement 4.08 Mpc/h, 3.43 after it; satellites 0.120
+
+SHAPE OF THE STACK, along over across the line of sight, within 0.7 of each void's own radius, all voids. Columns: where the voids were found, where the galaxies are
+                                 real, real       real, redshift       redshift, real   redshift, redshift       undone, undone      redshift + sat.
+VIDE, cuts of 2016            0.998 (0.006)        1.006 (0.006)        0.888 (0.006)        0.903 (0.006)        0.947 (0.006)        0.912 (0.005)
+VIDE                          1.000 (0.002)        1.000 (0.003)        0.905 (0.003)        0.909 (0.003)        0.953 (0.003)        0.917 (0.002)
+VIDE, emptiest point          0.998 (0.003)        1.021 (0.004)        0.904 (0.003)        0.909 (0.003)        0.950 (0.003)        0.917 (0.003)
+REVOLVER grid                 0.997 (0.002)        1.043 (0.002)        0.920 (0.002)        0.972 (0.002)        0.976 (0.002)        0.973 (0.002)
+ours, large                   1.001 (0.003)        1.059 (0.003)        0.912 (0.002)        0.978 (0.003)        0.984 (0.003)        0.980 (0.003)
+ours, small                   1.000 (0.001)        1.036 (0.001)        0.898 (0.001)        0.998 (0.001)        0.998 (0.001)        0.996 (0.001)
+spheres (exodus)                nan (0.000)          nan (0.000)        1.158 (0.025)        1.614 (0.007)          nan (0.000)        1.604 (0.009)
+
+SHAPE OF THE STACK, along over across the line of sight, within 0.7 of each void's own radius, 2,000 largest. Columns: where the voids were found, where the galaxies are
+                                 real, real       real, redshift       redshift, real   redshift, redshift       undone, undone      redshift + sat.
+VIDE, cuts of 2016            0.998 (0.006)        1.006 (0.006)        0.888 (0.006)        0.903 (0.006)        0.947 (0.006)        0.912 (0.005)
+VIDE                          0.998 (0.003)        1.001 (0.003)        0.900 (0.003)        0.906 (0.003)        0.950 (0.003)        0.914 (0.003)
+VIDE, emptiest point          0.997 (0.004)        1.013 (0.004)        0.897 (0.003)        0.901 (0.003)        0.945 (0.003)        0.910 (0.004)
+REVOLVER grid                 0.996 (0.002)        1.043 (0.002)        0.916 (0.002)        0.968 (0.003)        0.973 (0.002)        0.969 (0.002)
+ours, large                   1.000 (0.003)        1.060 (0.003)        0.911 (0.002)        0.977 (0.003)        0.983 (0.003)        0.979 (0.003)
+ours, small                   1.001 (0.002)        1.068 (0.003)        0.902 (0.001)        0.997 (0.001)        0.998 (0.001)        0.995 (0.002)
+spheres (exodus)              0.954 (0.037)        0.961 (0.056)        0.938 (0.029)        0.969 (0.023)        1.023 (0.044)        0.950 (0.035)
+
+SHAPE OF THE STACK, along over across the line of sight, within 20 Mpc/h, all voids. Columns: where the voids were found, where the galaxies are
+                                 real, real       real, redshift       redshift, real   redshift, redshift       undone, undone      redshift + sat.
+VIDE, cuts of 2016            0.986 (0.034)        1.023 (0.019)        0.915 (0.020)        0.978 (0.026)        1.011 (0.020)        0.972 (0.015)
+VIDE                          1.006 (0.004)        1.001 (0.005)        0.947 (0.005)        0.937 (0.006)        0.975 (0.005)        0.950 (0.005)
+VIDE, emptiest point          1.005 (0.005)        1.102 (0.004)        0.963 (0.003)        0.995 (0.003)        0.997 (0.003)        0.998 (0.003)
+REVOLVER grid                 1.003 (0.004)        1.042 (0.004)        0.949 (0.003)        0.997 (0.004)        0.992 (0.004)        0.993 (0.004)
+ours, large                   1.005 (0.007)        1.053 (0.007)        0.923 (0.005)        1.000 (0.006)        1.001 (0.005)        0.996 (0.006)
+ours, small                   1.000 (0.001)        1.035 (0.001)        0.938 (0.001)        0.990 (0.001)        0.990 (0.001)        0.989 (0.001)
+spheres (exodus)              0.999 (0.002)        1.042 (0.002)        1.007 (0.002)        0.985 (0.001)        0.995 (0.001)        0.998 (0.001)
+
+SHAPE OF THE STACK, along over across the line of sight, within 20 Mpc/h, 2,000 largest. Columns: where the voids were found, where the galaxies are
+                                 real, real       real, redshift       redshift, real   redshift, redshift       undone, undone      redshift + sat.
+VIDE, cuts of 2016            0.986 (0.034)        1.023 (0.019)        0.915 (0.020)        0.978 (0.026)        1.011 (0.020)        0.972 (0.015)
+VIDE                          0.988 (0.006)        1.021 (0.009)        0.902 (0.008)        0.936 (0.008)        0.966 (0.009)        0.940 (0.008)
+VIDE, emptiest point          1.005 (0.003)        1.107 (0.004)        0.941 (0.003)        1.000 (0.003)        1.003 (0.002)        1.000 (0.003)
+REVOLVER grid                 0.998 (0.009)        1.062 (0.009)        0.910 (0.007)        1.000 (0.006)        1.003 (0.008)        1.001 (0.009)
+ours, large                   0.998 (0.006)        1.057 (0.008)        0.913 (0.006)        0.997 (0.007)        0.995 (0.008)        0.995 (0.006)
+ours, small                   0.997 (0.002)        1.020 (0.003)        0.874 (0.002)        0.998 (0.003)        1.002 (0.002)        0.997 (0.003)
+spheres (exodus)              1.409 (0.011)          nan (0.000)        1.024 (0.061)          nan (0.002)        1.341 (0.395)          nan (0.000)
+
+QUADRUPOLE of the void-galaxy correlation for voids found in redshift space and galaxies at their true places, all voids. Above 0 means squashed
+distance, Mpc/h                    4            12            20            28            36            44            52            60
+VIDE, cuts of 2016      0.017 (0.014)  0.004 (0.005)  0.028 (0.004)  0.085 (0.006)  0.080 (0.006)  0.069 (0.004)  0.050 (0.004)  0.040 (0.005)
+VIDE                    0.006 (0.005)  0.019 (0.003)  0.032 (0.003)  0.065 (0.003)  0.049 (0.003)  0.035 (0.002)  0.018 (0.001)  0.007 (0.001)
+VIDE, emptiest point    0.001 (0.000)  0.040 (0.002)  0.020 (0.002)  0.065 (0.003)  0.055 (0.003)  0.040 (0.002)  0.027 (0.002)  0.013 (0.002)
+REVOLVER grid           0.000 (0.002)  0.009 (0.001)  0.022 (0.002)  0.040 (0.001)  0.027 (0.002)  0.029 (0.002)  0.028 (0.002)  0.019 (0.002)
+ours, large             0.004 (0.002)  0.013 (0.001)  0.030 (0.002)  0.057 (0.002)  0.045 (0.002)  0.036 (0.002)  0.035 (0.002)  0.022 (0.002)
+ours, small             0.000 (0.000)  0.031 (0.001)  0.048 (0.001)  0.041 (0.002)  0.035 (0.001)  0.027 (0.001)  0.018 (0.001)  0.012 (0.001)
+spheres (exodus)        0.000 (0.002)  0.040 (0.001)  0.005 (0.002)  0.066 (0.002)  0.024 (0.001)  0.011 (0.001)  0.006 (0.001)  0.004 (0.001)
+
+THE SAME GALAXIES IN TWO SPACES: share of the 1,000 largest voids of the first that lie within 15 Mpc/h of one of the 2,000 largest of the second, and number of voids
+                        redshift in real  real in redshift    undone in real    real in undone  sat. in redshift   voids: real, redshift, undone
+VIDE, cuts of 2016         0.534 (0.005)     0.541 (0.006)     0.576 (0.005)     0.610 (0.007)     0.826 (0.004)   396 401 420
+VIDE                       0.650 (0.004)     0.653 (0.004)     0.699 (0.003)     0.696 (0.003)     0.887 (0.002)   3643 3290 3519
+VIDE, emptiest point       0.683 (0.003)     0.678 (0.003)     0.724 (0.002)     0.719 (0.002)     0.890 (0.002)   3643 3290 3519
+REVOLVER grid              0.967 (0.001)     0.968 (0.001)     0.978 (0.001)     0.975 (0.001)     0.993 (0.001)   7069 6863 7128
+ours, large                0.965 (0.001)     0.965 (0.001)     0.978 (0.001)     0.979 (0.001)     0.993 (0.000)   2667 2568 2682
+ours, small                0.932 (0.002)     0.940 (0.001)     0.949 (0.001)     0.951 (0.001)     0.986 (0.001)   11407 10750 11135
+spheres (exodus)           0.792 (0.003)     0.795 (0.003)     0.840 (0.002)     0.842 (0.002)     0.926 (0.002)   9091 8616 8884
+
+TRULY EMPTY, 1,000 largest, voids found in real space, redshift space, after undoing
+VIDE, cuts of 2016         0.684 (0.003)     0.697 (0.004)     0.706 (0.004)
+VIDE                       0.593 (0.003)     0.597 (0.003)     0.614 (0.003)
+VIDE, emptiest point       0.731 (0.003)     0.748 (0.003)     0.757 (0.003)
+REVOLVER grid              0.832 (0.002)     0.854 (0.002)     0.857 (0.002)
+ours, large                0.834 (0.002)     0.858 (0.002)     0.861 (0.002)
+ours, small                0.878 (0.002)     0.892 (0.002)     0.901 (0.002)
+spheres (exodus)           0.808 (0.002)     0.810 (0.002)     0.829 (0.002)

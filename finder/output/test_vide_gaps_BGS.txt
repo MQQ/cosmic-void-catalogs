@@ -1,0 +1,5 @@
+hidden below 0.0 spacings (0.00 deg), area + 0.0% |  2038 voids | clean by VIDE   175 (9%), truly empty 0.246, their larger half 0.414, flagged 0.165 | clean and clear by our rule   175, truly empty 0.246
+hidden below 1.0 spacings (1.01 deg), area + 6.5% |  2138 voids | clean by VIDE   260 (12%), truly empty 0.269, their larger half 0.400, flagged 0.185 | clean and clear by our rule   250, truly empty 0.280
+hidden below 1.5 spacings (1.52 deg), area + 9.6% |  2230 voids | clean by VIDE   359 (16%), truly empty 0.273, their larger half 0.430, flagged 0.191 | clean and clear by our rule   322, truly empty 0.289
+hidden below 2.5 spacings (2.53 deg), area +14.5% |  2256 voids | clean by VIDE   446 (20%), truly empty 0.278, their larger half 0.426, flagged 0.206 | clean and clear by our rule   377, truly empty 0.302
+hidden below 4.0 spacings (4.05 deg), area +21.6% |  2204 voids | clean by VIDE   507 (23%), truly empty 0.278, their larger half 0.431, flagged 0.197 | clean and clear by our rule   413, truly empty 0.305

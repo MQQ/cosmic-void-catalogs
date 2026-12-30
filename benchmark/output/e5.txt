@@ -1,0 +1,18 @@
+n=2.50e-04 mps=15.9 gauss1.0   sig=15.9 used=7530 A=0.11+-0.09 S/N=1.1 | ideal 1.01+-0.09 S/N=11.3
+n=2.50e-04 mps=15.9 gauss1.5   sig=23.8 used=3404 A=0.11+-0.16 S/N=0.7 | ideal 1.00+-0.15 S/N=6.5
+n=5.00e-04 mps=12.6 gauss1.0   sig=12.6 used=7561 A=0.30+-0.07 S/N=4.0 | ideal 1.09+-0.08 S/N=13.7
+n=5.00e-04 mps=12.6 gauss1.5   sig=18.9 used=5989 A=0.20+-0.11 S/N=1.9 | ideal 1.03+-0.11 S/N=9.4
+n=5.00e-04 mps=12.6 gfix8.0   sig= 8.0 used=7643 A=0.00+-0.00 S/N=1.8 | ideal 0.00+-0.00 S/N=15.8
+n=5.00e-04 mps=12.6 gfix12.6  sig=12.6 used=7560 A=0.30+-0.09 S/N=3.4 | ideal 1.09+-0.08 S/N=14.2
+n=1.00e-03 mps=10.0 gauss1.0   sig=10.0 used=7573 A=0.34+-0.07 S/N=4.7 | ideal 1.08+-0.08 S/N=14.4
+n=1.00e-03 mps=10.0 gauss1.5   sig=15.0 used=7554 A=0.31+-0.09 S/N=3.5 | ideal 1.07+-0.09 S/N=12.2
+n=1.00e-03 mps=10.0 gfix8.0   sig= 8.0 used=7613 A=0.22+-0.06 S/N=3.8 | ideal 0.96+-0.07 S/N=13.9
+n=1.00e-03 mps=10.0 gfix12.6  sig=12.6 used=7587 A=0.32+-0.07 S/N=4.5 | ideal 1.07+-0.08 S/N=12.9
+n=2.00e-03 mps= 7.9 gauss1.0   sig= 7.9 used=7627 A=0.35+-0.07 S/N=4.9 | ideal 1.04+-0.07 S/N=15.3
+n=2.00e-03 mps= 7.9 gauss1.5   sig=11.9 used=7594 A=0.36+-0.08 S/N=4.6 | ideal 1.06+-0.07 S/N=14.3
+n=2.00e-03 mps= 7.9 gfix8.0   sig= 8.0 used=7628 A=0.36+-0.07 S/N=5.5 | ideal 1.04+-0.07 S/N=14.2
+n=2.00e-03 mps= 7.9 gfix12.6  sig=12.6 used=7593 A=0.39+-0.08 S/N=5.2 | ideal 1.05+-0.08 S/N=13.0
+n=4.00e-03 mps= 6.3 gauss1.0   sig= 6.3 used=3827 A=0.43+-0.09 S/N=5.0 | ideal 1.00+-0.08 S/N=11.8
+n=4.00e-03 mps= 6.3 gauss1.5   sig= 9.4 used=3788 A=0.34+-0.09 S/N=3.6 | ideal 0.96+-0.10 S/N=9.4
+n=4.00e-03 mps= 6.3 gfix8.0   sig= 8.0 used=3806 A=0.41+-0.09 S/N=4.8 | ideal 1.02+-0.09 S/N=11.0
+n=4.00e-03 mps= 6.3 gfix12.6  sig=12.6 used=3800 A=0.40+-0.12 S/N=3.4 | ideal 1.03+-0.12 S/N=8.5

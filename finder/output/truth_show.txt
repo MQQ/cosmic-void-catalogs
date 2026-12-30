@@ -1,0 +1,24 @@
+SDSS     large:   21612 voids, 0.691 truly empty | clear   20155, 0.704 | the larger half of these 0.927 | not clear 0.509 | in the emptiest third: clear 0.969
+SDSS     small:   89542 voids, 0.426 truly empty | clear   83544, 0.434 | the larger half of these 0.750 | not clear 0.318 | in the emptiest third: clear 0.786
+SDSS     vide :   24920 voids, 0.218 truly empty | clear    8642, 0.253 | the larger half of these 0.558 | not clear 0.199 | in the emptiest third: clear 0.600
+BGS20    large:  178232 voids, 0.664 truly empty | clear  103032, 0.717 | the larger half of these 0.917 | not clear 0.591 | in the emptiest third: clear 0.976
+BGS20    small:  696860 voids, 0.459 truly empty | clear  426788, 0.489 | the larger half of these 0.798 | not clear 0.411 | in the emptiest third: clear 0.847
+BGS20    vide :  267177 voids, 0.164 truly empty | clear   38427, 0.238 | the larger half of these 0.505 | not clear 0.151 | in the emptiest third: clear 0.613
+BGS      large:   17216 voids, 0.666 truly empty | clear    8516, 0.747 | the larger half of these 0.889 | not clear 0.586 | in the emptiest third: clear 0.973
+BGS      small:   67625 voids, 0.512 truly empty | clear   35818, 0.571 | the larger half of these 0.845 | not clear 0.445 | in the emptiest third: clear 0.889
+BGS      vide :   29568 voids, 0.215 truly empty | clear    4130, 0.289 | the larger half of these 0.546 | not clear 0.202 | in the emptiest third: clear 0.683
+LRG1     large:   32564 voids, 0.637 truly empty | clear   18587, 0.716 | the larger half of these 0.850 | not clear 0.532 | in the emptiest third: clear 0.966
+LRG1     small:  125843 voids, 0.482 truly empty | clear   78036, 0.531 | the larger half of these 0.792 | not clear 0.401 | in the emptiest third: clear 0.874
+LRG1     vide :   48858 voids, 0.236 truly empty | clear   14881, 0.333 | the larger half of these 0.600 | not clear 0.194 | in the emptiest third: clear 0.716
+LRG2     large:   51486 voids, 0.635 truly empty | clear   33083, 0.697 | the larger half of these 0.830 | not clear 0.524 | in the emptiest third: clear 0.963
+LRG2     small:  199408 voids, 0.483 truly empty | clear  139357, 0.520 | the larger half of these 0.772 | not clear 0.396 | in the emptiest third: clear 0.865
+LRG2     vide :   76332 voids, 0.241 truly empty | clear   28165, 0.327 | the larger half of these 0.583 | not clear 0.191 | in the emptiest third: clear 0.718
+LRG+ELG  large:  128500 voids, 0.559 truly empty | clear   91331, 0.610 | the larger half of these 0.730 | not clear 0.434 | in the emptiest third: clear 0.908
+LRG+ELG  small:  517241 voids, 0.386 truly empty | clear  394144, 0.408 | the larger half of these 0.620 | not clear 0.314 | in the emptiest third: clear 0.770
+LRG+ELG  vide :  181370 voids, 0.255 truly empty | clear   91175, 0.310 | the larger half of these 0.571 | not clear 0.199 | in the emptiest third: clear 0.672
+BOSS1    large:  167185 voids, 0.719 truly empty | clear  151812, 0.728 | the larger half of these 0.873 | not clear 0.626 | in the emptiest third: clear 0.976
+BOSS1    small:  661829 voids, 0.538 truly empty | clear  604964, 0.544 | the larger half of these 0.818 | not clear 0.469 | in the emptiest third: clear 0.884
+BOSS1    vide :  197676 voids, 0.319 truly empty | clear  124860, 0.338 | the larger half of these 0.576 | not clear 0.286 | in the emptiest third: clear 0.745
+BOSS2    large:  169287 voids, 0.574 truly empty | clear  153710, 0.584 | the larger half of these 0.654 | not clear 0.479 | in the emptiest third: clear 0.896
+BOSS2    small:  679449 voids, 0.482 truly empty | clear  621570, 0.489 | the larger half of these 0.615 | not clear 0.401 | in the emptiest third: clear 0.837
+BOSS2    vide :  213167 voids, 0.296 truly empty | clear  136299, 0.330 | the larger half of these 0.541 | not clear 0.235 | in the emptiest third: clear 0.736

@@ -1,0 +1,1 @@
+VIDE on LRG+ELG NGC: 1310539 galaxies, 555 s with 4 threads, 760 CPU seconds, largest process 0.8 GB | 15695 voids, 5781 clear of the edges by its own flag (0.37)

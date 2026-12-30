@@ -1,0 +1,25 @@
+6 universes
+plain edges
+  our layer, all           usable  1989 of  2240 | right 0.87 (big 0.97) | recovered 0.78 +- 0.003 (big 0.84, far from edges 0.85) | 14 s
+  our layer, >80% inside   usable  1986 of  2240 | right 0.87 (big 0.97) | recovered 0.78 +- 0.003 (big 0.84, far from edges 0.85) | 14 s
+  REVOLVER grid            usable  4251 of  5885 | right 0.88 (big 0.98) | recovered 0.69 +- 0.006 (big 0.71, far from edges 0.75) | 9 s
+  VIDE 2.0, all            usable  3168 of  3067 | right 0.79 (big 0.91) | recovered 0.81 +- 0.004 (big 0.77, far from edges 0.90) | 62 s
+  VIDE 2.0, clean          usable  1806 of  3067 | right 1.00 (big 1.00) | recovered 0.59 +- 0.003 (big 0.50, far from edges 0.65) | 62 s
+  VIDE 2.0, central        usable  1674 of  3067 | right 1.00 (big 1.00) | recovered 0.54 +- 0.004 (big 0.44, far from edges 0.60) | 62 s
+  REVOLVER ZOBOV           usable  3040 of  3071 | right 0.79 (big 0.91) | recovered 0.78 +- 0.003 (big 0.76, far from edges 0.86) | 78 s
+DR1-like footprint
+  our layer, all           usable  1250 of  1498 | right 0.86 (big 0.96) | recovered 0.72 +- 0.003 (big 0.79, far from edges 0.82) | 13 s
+  our layer, >80% inside   usable  1249 of  1498 | right 0.86 (big 0.96) | recovered 0.72 +- 0.003 (big 0.79, far from edges 0.82) | 13 s
+  REVOLVER grid            usable  2432 of  3950 | right 0.88 (big 0.98) | recovered 0.60 +- 0.005 (big 0.62, far from edges 0.69) | 8 s
+  VIDE 2.0, all            usable  2168 of  2061 | right 0.68 (big 0.84) | recovered 0.71 +- 0.004 (big 0.65, far from edges 0.83) | 46 s
+  VIDE 2.0, clean          usable   878 of  2061 | right 0.99 (big 0.99) | recovered 0.42 +- 0.005 (big 0.33, far from edges 0.50) | 46 s
+  VIDE 2.0, central        usable   779 of  2061 | right 0.99 (big 0.99) | recovered 0.37 +- 0.004 (big 0.27, far from edges 0.44) | 46 s
+  REVOLVER ZOBOV           usable  2021 of  2067 | right 0.69 (big 0.87) | recovered 0.68 +- 0.004 (big 0.65, far from edges 0.79) | 60 s
+DR1-like footprint and completeness
+  our layer, all           usable  1252 of  1498 | right 0.76 (big 0.90) | recovered 0.63 +- 0.003 (big 0.73, far from edges 0.73) | 12 s
+  our layer, >80% inside   usable  1251 of  1498 | right 0.76 (big 0.90) | recovered 0.63 +- 0.003 (big 0.73, far from edges 0.73) | 12 s
+  REVOLVER grid            usable  1973 of  3950 | right 0.81 (big 0.93) | recovered 0.45 +- 0.002 (big 0.53, far from edges 0.52) | 6 s
+  VIDE 2.0, all            usable  1878 of  2061 | right 0.42 (big 0.51) | recovered 0.38 +- 0.006 (big 0.38, far from edges 0.45) | 33 s
+  VIDE 2.0, clean          usable   769 of  2061 | right 0.58 (big 0.61) | recovered 0.22 +- 0.003 (big 0.19, far from edges 0.26) | 33 s
+  VIDE 2.0, central        usable   682 of  2061 | right 0.58 (big 0.62) | recovered 0.19 +- 0.002 (big 0.16, far from edges 0.23) | 33 s
+  REVOLVER ZOBOV           usable  1738 of  2067 | right 0.44 (big 0.56) | recovered 0.37 +- 0.003 (big 0.43, far from edges 0.43) | 50 s

@@ -1,0 +1,5 @@
+n=1.0e-04 voids 726 top363: found again 0.16 (chance 0.01), truly empty 0.54, matter -0.35; deepest 1000 true voids found by the deepest 1000: 0.07
+n=2.5e-04 voids 1573 top786: found again 0.35 (chance 0.02), truly empty 0.74, matter -0.42; deepest 1000 true voids found by the deepest 1000: 0.19
+n=5.0e-04 voids 2910 top1000: found again 0.47 (chance 0.03), truly empty 0.89, matter -0.46; deepest 1000 true voids found by the deepest 1000: 0.36
+n=1.0e-03 voids 5387 top1000: found again 0.56 (chance 0.03), truly empty 0.96, matter -0.51; deepest 1000 true voids found by the deepest 1000: 0.51
+n=2.0e-03 voids 10003 top1000: found again 0.60 (chance 0.03), truly empty 0.99, matter -0.53; deepest 1000 true voids found by the deepest 1000: 0.56

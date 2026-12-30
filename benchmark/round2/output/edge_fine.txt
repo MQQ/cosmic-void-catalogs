@@ -1,0 +1,4 @@
+U101 plain edges                          usable  8796 of  9476 | right within 10 Mpc/h 0.88, largest third 0.97, edge-free 0.90 | recovered 0.82, largest third 0.88, edge-free 0.91 | 59 s
+U101 DR1-like footprint                   usable  5607 of  6333 | right within 10 Mpc/h 0.88, largest third 0.97, edge-free 0.90 | recovered 0.78, largest third 0.84, edge-free 0.91 | 50 s
+U101 DR1-like footprint and completeness  usable  5624 of  6333 | right within 10 Mpc/h 0.72, largest third 0.82, edge-free 0.74 | recovered 0.64, largest third 0.73, edge-free 0.75 | 51 s
+         13904805888  maximum resident set size

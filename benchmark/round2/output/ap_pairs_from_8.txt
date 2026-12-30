@@ -1,0 +1,18 @@
+72 runs from 24 universes
+per cent errors for one box of 1.07 (Gpc/h)^3 seen along one direction, on the stretch / on growth
+galaxy pairs alone, 8-120 Mpc/h                  stretch  2.72 (0.04) scatter 2.49 growth   4.3, stretch if growth known 2.71
+
+VOIDS FOUND IN REDSHIFT SPACE
+VIDE                       all                | stretch  5.13 (0.40) scatter  5.48 growth  26.4 (2.3) | growth known 3.50 | with pairs: stretch 1.74 (0.02) growth  3.3 (0.0) | kept 0.31, if all kept 1.50
+VIDE                       3 size bins        | stretch  3.73 (0.17) scatter  4.06 growth  13.6 (0.5) | growth known 2.96 | with pairs: stretch 1.64 (0.02) growth  3.0 (0.0) | kept 0.27, if all kept 1.14
+VIDE, emptiest point       all                | stretch  4.53 (0.23) scatter  4.85 growth  20.0 (1.0) | growth known 3.29 | with pairs: stretch 1.71 (0.02) growth  3.3 (0.0) | kept 0.15, if all kept 0.87
+VIDE, emptiest point       3 size bins        | stretch  3.57 (0.15) scatter  4.11 growth  13.1 (0.4) | growth known 2.85 | with pairs: stretch 1.60 (0.01) growth  3.1 (0.0) | kept 0.16, if all kept 0.75
+REVOLVER grid              all                | stretch  4.84 (0.22) scatter  5.17 growth  22.1 (1.0) | growth known 2.76 | with pairs: stretch 1.57 (0.01) growth  3.0 (0.0) | kept 0.23, if all kept 0.86
+REVOLVER grid              3 size bins        | stretch  3.85 (0.19) scatter  4.58 growth  16.4 (0.7) | growth known 2.36 | with pairs: stretch 1.45 (0.01) growth  2.9 (0.0) | kept 0.22, if all kept 0.71
+our watershed              all                | stretch  5.01 (0.24) scatter  5.23 growth  22.2 (0.8) | growth known 2.84 | with pairs: stretch 1.59 (0.02) growth  3.1 (0.0) | kept 0.22, if all kept 0.85
+our watershed              3 size bins        | stretch  3.66 (0.16) scatter  4.59 growth  14.1 (0.6) | growth known 2.60 | with pairs: stretch 1.51 (0.01) growth  2.9 (0.0) | kept 0.22, if all kept 0.75
+ours, less smoothing       all                | stretch  1.82 (0.02) scatter  1.82 growth   7.5 (0.1) | growth known 1.75 | with pairs: stretch 1.33 (0.01) growth  2.7 (0.0) | kept 0.14, if all kept 0.39
+ours, less smoothing       3 size bins        | stretch  1.64 (0.02) scatter  1.57 growth   7.1 (0.1) | growth known 1.55 | with pairs: stretch 1.22 (0.01) growth  2.6 (0.0) | kept 0.14, if all kept 0.35
+spheres (exodus)           all                | stretch  1.99 (0.04) scatter  2.06 growth   7.5 (0.1) | growth known 1.97 | with pairs: stretch 1.52 (0.02) growth  3.0 (0.0) | kept 0.21, if all kept 0.70
+spheres (exodus)           3 size bins        | stretch  1.59 (0.03) scatter  1.70 growth   4.9 (0.1) | growth known 1.59 | with pairs: stretch 1.32 (0.02) growth  2.6 (0.0) | kept 0.15, if all kept 0.41
+density split              all fifths         | stretch  4.74 (0.12) scatter  5.37 growth  16.2 (0.3) | growth known 2.73 | with pairs: stretch 1.56 (0.01) growth  3.0 (0.0) | kept 0.31, if all kept 1.03

@@ -1,0 +1,6 @@
+386662 galaxies
+VIDE 2.0, against lib.vide: 3637 against 3640 voids. Centres within 0.01 / 0.5 / 3 Mpc/h: 0.9995 / 0.9995 / 1.0000. Radius ratio of the matches: median 1.00000, spread 0.00000
+seconds: VIDE 2.0 12.5 on 4 cores, lib.vide 12.0 on one
+REVOLVER grid route, against lib.gridws: 6968 against 6969 voids. Centres within 0.01 / 0.5 / 3 Mpc/h: 0.9990 / 0.9990 / 0.9990. Radius ratio of the matches: median 1.00000, spread 0.00914
+seconds: REVOLVER 3.6, lib.gridws 0.9
+ZOBOV density contrast, against lib.vide: equal within 0.1% for 0.9994 of the voids. With the cuts of arXiv:1602.06306: 379 voids by ZOBOV, 379 by lib.vide, 379 in both

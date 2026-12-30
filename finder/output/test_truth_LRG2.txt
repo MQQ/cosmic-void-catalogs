@@ -1,0 +1,7 @@
+universe 101 done
+universe 102 done
+LRG2, clear of the edges | voids per universe | truly empty: all, largest half, largest quarter, largest tenth | mean matter contrast within 20 Mpc/h: all, largest quarter | in the other list within 5 Mpc/h
+large round 3  |   2750 | 0.640 0.773 0.835 0.879 | -0.372 -0.437 | 0.865
+large new      |   3106 | 0.637 0.774 0.845 0.893 | -0.372 -0.442 | 1.000
+small round 3  |  12472 | 0.480 0.670 0.774 0.852 | -0.314 -0.418 | 0.940
+small new      |  14302 | 0.459 0.648 0.759 0.842 | -0.306 -0.412 | 1.000

@@ -1,0 +1,11 @@
+SDSS 0.100             real over ours 0.8826 ± 0.0967 (of which ours ± 0.0137) | by distance 0.95 0.94 0.97 1.05 1.13 1.30 1.47 1.60 1.75 2.18 | 40 surveys
+BGS20 0.200            real over ours 0.9891 ± 0.0295 (of which ours ± 0.0038) | by distance 0.98 0.98 0.98 0.97 0.96 0.93 0.84 0.67 0.47 0.23 | 40 surveys
+BGS 0.300              real over ours 0.9981 ± 0.0157 (of which ours ± 0.0027) | by distance 1.01 1.02 1.04 1.06 1.07 1.09 1.14 1.23 1.32 1.42 | 40 surveys
+BOSS 0.400             real over ours 1.0069 ± 0.0103 (of which ours ± 0.0016) | by distance 1.01 1.02 1.03 1.04 1.05 1.06 1.06 1.07 1.11 1.14 | 40 surveys
+BOSS 0.650             real over ours 0.9954 ± 0.0102 (of which ours ± 0.0018) | by distance 1.00 1.00 1.01 1.01 1.02 1.01 1.00 0.98 1.00 1.03 | 40 surveys
+LRG 0.500              real over ours 0.9879 ± 0.0099 (of which ours ± 0.0022) | by distance 0.99 1.00 1.01 1.02 1.01 1.01 1.03 1.02 1.02 1.03 | 40 surveys
+LRG 0.725              real over ours 0.9902 ± 0.0078 (of which ours ± 0.0018) | by distance 0.99 1.00 1.00 1.01 1.00 0.98 0.98 1.00 1.05 1.12 | 40 surveys
+LRG 0.950              real over ours 1.0187 ± 0.0084 (of which ours ± 0.0019) | by distance 1.02 1.03 1.03 1.03 1.02 0.99 0.99 1.00 1.02 1.07 | 40 surveys
+ELG 0.950              real over ours 0.9840 ± 0.0079 (of which ours ± 0.0020) | by distance 0.98 0.98 1.01 1.02 1.00 1.04 1.15 1.18 1.13 1.31 | 40 surveys
+red with emission-line real over ours 0.9702 ± 0.0095 (of which ours ± 0.0020) | by distance 0.97 0.97 0.97 1.00 1.02 1.01 0.99 1.00 0.98 0.96 | 40 surveys
+both together          real over ours 1.0056 ± 0.0064 (of which ours ± 0.0016) | by distance 1.01 1.01 1.01 1.03 1.03 1.02 1.02 1.04 1.06 1.11 | 40 surveys

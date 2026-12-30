@@ -1,0 +1,59 @@
+random in VoidFinder                                                                               33641 of    49838: 0.675
+galaxies in VoidFinder                                                                            117088 of   474402: 0.247
+VoidFinder voids                                                                                    1481
+large centres in VoidFinder                                                                          915 of      941: 0.972
+large centres in VoidFinder, chance 0.0 to 0.3                                                       118 of      144: 0.819
+large centres in VoidFinder, chance 0.3 to 0.7                                                       135 of      135: 1.000
+large centres in VoidFinder, chance 0.7 to 1.0                                                       662 of      662: 1.000
+VoidFinder spheres of 10 to 13 with a large centre inside                                            235 of     1100: 0.214
+VoidFinder spheres of 10 to 13 with a large centre inside, by chance                                  95 of     1100: 0.086
+VoidFinder spheres of 13 to 16 with a large centre inside                                            190 of      307: 0.619
+VoidFinder spheres of 13 to 16 with a large centre inside, by chance                                  51 of      307: 0.165
+VoidFinder spheres of 16 to 99 with a large centre inside                                             70 of       74: 0.946
+VoidFinder spheres of 16 to 99 with a large centre inside, by chance                                  21 of       74: 0.285
+V2 VIDE voids                                                                                        297
+V2 VIDE voids seen by large within half their radius                                                 101 of      297: 0.340
+V2 VIDE voids seen by large within half their radius, by chance                                       17 of      297: 0.058
+large voids that are the nearest partner of a V2 VIDE void within 10 Mpc/h                           103 of      941: 0.109
+large voids that are the nearest partner of a V2 VIDE void within 10 Mpc/h, by chance                 18 of      941: 0.019
+V2 REVOLVER voids                                                                                    389
+V2 REVOLVER voids seen by large within half their radius                                             126 of      389: 0.324
+V2 REVOLVER voids seen by large within half their radius, by chance                                   22 of      389: 0.056
+large voids that are the nearest partner of a V2 REVOLVER void within 10 Mpc/h                       128 of      941: 0.136
+large voids that are the nearest partner of a V2 REVOLVER void within 10 Mpc/h, by chance             26 of      941: 0.028
+small centres in VoidFinder                                                                         3257 of     3932: 0.828
+small centres in VoidFinder, chance 0.0 to 0.3                                                       858 of     1519: 0.565
+small centres in VoidFinder, chance 0.3 to 0.7                                                       628 of      639: 0.983
+small centres in VoidFinder, chance 0.7 to 1.0                                                      1771 of     1774: 0.998
+VoidFinder spheres of 10 to 13 with a small centre inside                                            757 of     1100: 0.688
+VoidFinder spheres of 10 to 13 with a small centre inside, by chance                                 333 of     1100: 0.303
+VoidFinder spheres of 13 to 16 with a small centre inside                                            282 of      307: 0.919
+VoidFinder spheres of 13 to 16 with a small centre inside, by chance                                 159 of      307: 0.517
+VoidFinder spheres of 16 to 99 with a small centre inside                                             73 of       74: 0.986
+VoidFinder spheres of 16 to 99 with a small centre inside, by chance                                  53 of       74: 0.721
+V2 VIDE voids seen by small within half their radius                                                 171 of      297: 0.576
+V2 VIDE voids seen by small within half their radius, by chance                                       56 of      297: 0.188
+small voids that are the nearest partner of a V2 VIDE void within 10 Mpc/h                           199 of     3932: 0.051
+small voids that are the nearest partner of a V2 VIDE void within 10 Mpc/h, by chance                 64 of     3932: 0.016
+V2 REVOLVER voids seen by small within half their radius                                             216 of      389: 0.555
+V2 REVOLVER voids seen by small within half their radius, by chance                                   73 of      389: 0.188
+small voids that are the nearest partner of a V2 REVOLVER void within 10 Mpc/h                       257 of     3932: 0.065
+small voids that are the nearest partner of a V2 REVOLVER void within 10 Mpc/h, by chance             81 of     3932: 0.021
+vide centres in VoidFinder                                                                           469 of      626: 0.749
+vide centres in VoidFinder, chance 0.0 to 0.3                                                        274 of      430: 0.637
+vide centres in VoidFinder, chance 0.3 to 0.7                                                         83 of       84: 0.988
+vide centres in VoidFinder, chance 0.7 to 1.0                                                        112 of      112: 1.000
+VoidFinder spheres of 10 to 13 with a vide centre inside                                             171 of     1100: 0.155
+VoidFinder spheres of 10 to 13 with a vide centre inside, by chance                                   66 of     1100: 0.060
+VoidFinder spheres of 13 to 16 with a vide centre inside                                              77 of      307: 0.251
+VoidFinder spheres of 13 to 16 with a vide centre inside, by chance                                   35 of      307: 0.115
+VoidFinder spheres of 16 to 99 with a vide centre inside                                              32 of       74: 0.432
+VoidFinder spheres of 16 to 99 with a vide centre inside, by chance                                   15 of       74: 0.197
+V2 VIDE voids seen by vide within half their radius                                                  168 of      297: 0.566
+V2 VIDE voids seen by vide within half their radius, by chance                                        12 of      297: 0.039
+vide voids that are the nearest partner of a V2 VIDE void within 10 Mpc/h                            168 of      626: 0.268
+vide voids that are the nearest partner of a V2 VIDE void within 10 Mpc/h, by chance                  18 of      626: 0.029
+V2 REVOLVER voids seen by vide within half their radius                                              219 of      389: 0.563
+V2 REVOLVER voids seen by vide within half their radius, by chance                                    15 of      389: 0.038
+vide voids that are the nearest partner of a V2 REVOLVER void within 10 Mpc/h                        221 of      626: 0.353
+vide voids that are the nearest partner of a V2 REVOLVER void within 10 Mpc/h, by chance              14 of      626: 0.022

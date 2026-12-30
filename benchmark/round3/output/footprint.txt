@@ -1,0 +1,3 @@
+BOSS outline: north 7282, south 2936 deg^2 (the real survey has 7,429 and 2,823 with its holes, arXiv:1509.06529)
+DR1 dark   time: 9376 deg^2, north 5899, south 3477 | seen at least twice 5281, three times 3106 | inside the BOSS outline 6379
+DR1 bright time: 9584 deg^2, north 6666, south 2918 | seen at least twice 5138, three times 2727 | inside the BOSS outline 6337

@@ -1,0 +1,12 @@
+mock 0 LRG: matter contrast at its galaxies  phase 0: +0.259  phase 1: -0.001  phase 2: +0.000  phase 3: -0.002
+mock 0 ELG: matter contrast at its galaxies  phase 0: +0.138  phase 1: -0.001  phase 2: +0.001  phase 3: -0.003
+mock 0 BGS: matter contrast at its galaxies  phase 0: +0.248  phase 1: +0.004  phase 2: -0.002  phase 3: -0.000
+mock 1 LRG: matter contrast at its galaxies  phase 0: -0.002  phase 1: +0.259  phase 2: -0.000  phase 3: -0.000
+mock 1 ELG: matter contrast at its galaxies  phase 0: -0.001  phase 1: +0.136  phase 2: +0.001  phase 3: -0.002
+mock 1 BGS: matter contrast at its galaxies  phase 0: -0.002  phase 1: +0.255  phase 2: +0.001  phase 3: +0.001
+mock 2 LRG: matter contrast at its galaxies  phase 0: -0.002  phase 1: -0.001  phase 2: +0.262  phase 3: -0.001
+mock 2 ELG: matter contrast at its galaxies  phase 0: -0.002  phase 1: -0.001  phase 2: +0.139  phase 3: -0.002
+mock 2 BGS: matter contrast at its galaxies  phase 0: -0.004  phase 1: +0.002  phase 2: +0.255  phase 3: -0.000
+mock 3 LRG: matter contrast at its galaxies  phase 0: -0.004  phase 1: -0.001  phase 2: -0.001  phase 3: +0.261
+mock 3 ELG: matter contrast at its galaxies  phase 0: -0.002  phase 1: -0.002  phase 2: +0.000  phase 3: +0.135
+mock 3 BGS: matter contrast at its galaxies  phase 0: -0.004  phase 1: +0.001  phase 2: +0.000  phase 3: +0.253

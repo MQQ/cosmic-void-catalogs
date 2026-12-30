@@ -1,0 +1,9 @@
+universe 102 NGC: 2366910 and 1311238 galaxies, area without gaps 10601, tiles 5900 deg^2, spacing 15.1, 189 s
+universe 102 SGC: 970774 and 587101 galaxies, area without gaps 5757, tiles 3477 deg^2, spacing 16.5, 90 s
+LRG+ELG, only voids on the tiles. Voids per universe | clear of an edge: share, found, truly empty, size | near an edge: found, truly empty, size | voids of the sky without gaps that are found: all, clear ones only, largest quarter, clear ones only
+large  no gaps     13026 | 0.97 1.00 0.60 1.00 | 1.00 0.41 1.00 | 1.00 0.97 1.00 0.98
+large  gaps only   11681 | 0.72 0.93 0.60 1.00 | 0.64 0.51 1.00 | 0.77 0.61 0.82 0.64
+large  DR1         11279 | 0.72 0.66 0.60 1.00 | 0.43 0.45 0.99 | 0.52 0.41 0.61 0.48
+small  no gaps     58775 | 0.97 1.00 0.39 1.00 | 1.00 0.29 1.00 | 1.00 0.97 1.00 0.98
+small  gaps only   52043 | 0.76 0.94 0.38 1.00 | 0.77 0.33 0.99 | 0.80 0.64 0.86 0.68
+small  DR1         50096 | 0.77 0.70 0.39 0.99 | 0.55 0.31 0.98 | 0.57 0.46 0.69 0.56

@@ -1,0 +1,68 @@
+SDSS, planck, large          A = 0.97 ± 8.54
+SDSS, planck, small          A = -2.81 ± 8.42
+SDSS, act, small             A = -1.94 ± 11.58
+BGS20, planck, large         A = 0.09 ± 1.18
+BGS20, planck, small         A = 3.24 ± 1.26
+BGS20, planck, vide          A = -2.18 ± 2.54
+BGS20, act, large            A = 2.28 ± 1.56
+BGS20, act, small            A = 4.83 ± 2.29
+BGS20, act, vide             A = 2.04 ± 3.57
+BGS, planck, large           A = 0.84 ± 0.76
+BGS, planck, small           A = 0.30 ± 0.47
+BGS, planck, vide            A = 1.04 ± 1.74
+BGS, act, large              A = 2.04 ± 1.11
+BGS, act, small              A = 0.19 ± 0.76
+BGS, act, vide               A = -1.29 ± 2.50
+BOSS1, planck, large         A = 0.92 ± 0.24
+BOSS1, planck, small         A = 1.02 ± 0.18
+BOSS1, planck, vide          A = 1.03 ± 0.44
+BOSS1, act, large            A = 0.54 ± 0.34
+BOSS1, act, small            A = 0.89 ± 0.30
+BOSS1, act, vide             A = 1.49 ± 0.56
+BOSS2, planck, large         A = 0.83 ± 0.20
+BOSS2, planck, small         A = 0.73 ± 0.14
+BOSS2, planck, vide          A = 1.31 ± 0.33
+BOSS2, act, large            A = 1.00 ± 0.24
+BOSS2, act, small            A = 0.21 ± 0.19
+BOSS2, act, vide             A = 0.79 ± 0.39
+LRG1, planck, large          A = 1.08 ± 0.35
+LRG1, planck, small          A = 1.24 ± 0.26
+LRG1, planck, vide           A = 0.80 ± 0.75
+LRG1, act, large             A = 0.84 ± 0.39
+LRG1, act, small             A = 0.79 ± 0.28
+LRG1, act, vide              A = 0.89 ± 0.79
+LRG2, planck, large          A = 0.65 ± 0.30
+LRG2, planck, small          A = 0.58 ± 0.22
+LRG2, planck, vide           A = 0.44 ± 0.46
+LRG2, act, large             A = 0.86 ± 0.30
+LRG2, act, small             A = 0.84 ± 0.24
+LRG2, act, vide              A = 0.87 ± 0.51
+LRG+ELG, planck, large       A = 0.99 ± 0.24
+LRG+ELG, planck, small       A = 1.02 ± 0.19
+LRG+ELG, planck, vide        A = 0.34 ± 0.27
+LRG+ELG, act, large          A = 1.05 ± 0.24
+LRG+ELG, act, small          A = 1.04 ± 0.21
+LRG+ELG, act, vide           A = 0.77 ± 0.32
+large and small voids, all maps. The parts of the error: chance, from the power of the maps at the places of the real voids (in brackets, from the mocks), the noise of what we expect, and the recipes for the galaxies
+SDSS                         A = -1.03 ± 3.08 | 3.064 (5.895), 0.334, 0.000
+BGS20                        A = 2.59 ± 1.21 | 1.195 (0.905), 0.177, 0.000
+BGS                          A = 0.48 ± 0.53 | 0.529 (0.441), 0.050, 0.000
+BOSS1                        A = 0.95 ± 0.19 | 0.188 (0.157), 0.014, 0.000
+BOSS2                        A = 0.66 ± 0.14 | 0.141 (0.126), 0.011, 0.000
+LRG1                         A = 1.01 ± 0.25 | 0.248 (0.218), 0.017, 0.000
+LRG2                         A = 0.72 ± 0.19 | 0.189 (0.180), 0.021, 0.000
+LRG+ELG                      A = 1.03 ± 0.16 | 0.163 (0.157), 0.011, 0.000
+correlations:
+ [[ 1.    0.    0.01  0.03 -0.03  0.03 -0.01 -0.  ]
+ [ 0.    1.    0.08  0.   -0.03 -0.03 -0.05 -0.  ]
+ [ 0.01  0.08  1.    0.13 -0.01 -0.02  0.02  0.02]
+ [ 0.03  0.    0.13  1.   -0.04  0.07 -0.   -0.02]
+ [-0.03 -0.03 -0.01 -0.04  1.    0.15  0.14 -0.01]
+ [ 0.03 -0.03 -0.02  0.07  0.15  1.   -0.01 -0.03]
+ [-0.01 -0.05  0.02 -0.    0.14 -0.01  1.   -0.06]
+ [-0.   -0.    0.02 -0.02 -0.01 -0.03 -0.06  1.  ]]
+all                          A = 0.861 ± 0.080 (chi2 7.3 for 7) | the parts of the error: chance 0.080, the noise of what we expect 0.007, recipes 0.000
+DESI                         A = 0.922 ± 0.104 (chi2 4.3 for 4) | the parts of the error: chance 0.104, the noise of what we expect 0.011, recipes 0.000
+BOSS                         A = 0.770 ± 0.111 (chi2 1.4 for 1) | the parts of the error: chance 0.110, the noise of what we expect 0.009, recipes 0.000
+z < 0.4                      A = 0.736 ± 0.494 (chi2 3.1 for 2) | the parts of the error: chance 0.490, the noise of what we expect 0.057, recipes 0.000
+z > 0.4                      A = 0.855 ± 0.081 (chi2 4.1 for 4) | the parts of the error: chance 0.081, the noise of what we expect 0.008, recipes 0.000

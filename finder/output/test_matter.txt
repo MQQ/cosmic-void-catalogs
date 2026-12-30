@@ -1,0 +1,22 @@
+phase 0, z0.200 over z0.200_fine: growth 1.000 (linear theory 1.000), in 33 slices 1.000 to 1.000, correlation 1.0000
+phase 0, z0.200_fine over z0.500: growth 1.166 (linear theory 1.169), in 33 slices 1.163 to 1.170, correlation 0.9897
+phase 0, z0.500 over z0.800: growth 1.156 (linear theory 1.158), in 33 slices 1.153 to 1.159, correlation 0.9934
+phase 1, z0.200_fine over z0.500: growth 1.166 (linear theory 1.169), in 33 slices 1.159 to 1.171, correlation 0.9896
+phase 1, z0.500 over z0.800: growth 1.156 (linear theory 1.158), in 33 slices 1.151 to 1.160, correlation 0.9933
+phase 2, z0.200_fine over z0.500: growth 1.166 (linear theory 1.169), in 33 slices 1.159 to 1.169, correlation 0.9897
+phase 2, z0.500 over z0.800: growth 1.156 (linear theory 1.158), in 33 slices 1.152 to 1.159, correlation 0.9934
+phase 3, z0.200_fine over z0.500: growth 1.167 (linear theory 1.169), in 33 slices 1.161 to 1.169, correlation 0.9895
+phase 3, z0.500 over z0.800: growth 1.156 (linear theory 1.158), in 33 slices 1.154 to 1.159, correlation 0.9934
+phase 4, z0.200_fine over z0.500: growth 1.166 (linear theory 1.169), in 33 slices 1.161 to 1.170, correlation 0.9897
+phase 4, z0.500 over z0.800: growth 1.156 (linear theory 1.158), in 33 slices 1.154 to 1.160, correlation 0.9934
+phase 5, z0.200_fine over z0.500: growth 1.166 (linear theory 1.169), in 33 slices 1.160 to 1.171, correlation 0.9895
+phase 5, z0.500 over z0.800: growth 1.157 (linear theory 1.158), in 33 slices 1.152 to 1.159, correlation 0.9933
+phase 6, z0.200_fine over z0.500: growth 1.166 (linear theory 1.169), in 33 slices 1.162 to 1.169, correlation 0.9900
+phase 6, z0.500 over z0.800: growth 1.156 (linear theory 1.158), in 33 slices 1.153 to 1.160, correlation 0.9935
+phase 7, z0.200_fine over z0.500: growth 1.165 (linear theory 1.169), in 33 slices 1.162 to 1.171, correlation 0.9897
+phase 7, z0.500 over z0.800: growth 1.156 (linear theory 1.158), in 33 slices 1.152 to 1.160, correlation 0.9933
+phase 8, z0.200_fine over z0.500: growth 1.166 (linear theory 1.169), in 33 slices 1.161 to 1.170, correlation 0.9898
+phase 8, z0.500 over z0.800: growth 1.156 (linear theory 1.158), in 33 slices 1.153 to 1.160, correlation 0.9934
+phase 9, z0.200_fine over z0.500: growth 1.165 (linear theory 1.169), in 33 slices 1.162 to 1.169, correlation 0.9898
+phase 9, z0.500 over z0.800: growth 1.156 (linear theory 1.158), in 33 slices 1.153 to 1.159, correlation 0.9934
+largest deviation of a slice from the others: 0.6%

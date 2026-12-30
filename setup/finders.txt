@@ -1,0 +1,16 @@
+# name  repository  version tested or read on 24 December 2026  use here (run, pip = installed from PyPI, read = source read, not run)
+Revolver https://github.com/seshnadathur/Revolver.git d05be870d18c0c7763c6136a3a570fbfb347db43 run
+VAST https://github.com/DESI-UR/VAST.git 24e66e197bc88c924b42c338ac82f5b538d66dd3 run
+VERSUS https://github.com/ntbfin00/VERSUS.git 4eef44ddfafa394026d181ede23b6a9286e4f21d run
+AVISM https://github.com/oscarmonllor99/AVISM.git dbd659d0aa89358f3cfb5c2013a30d0e7e93b711 run
+DIVE https://github.com/cheng-zhao/DIVE.git 5a816271db0a13e143baeb238b1957b963f932b8 run
+bitvf https://github.com/SimoSartori/bitvf.git 4461c1583d1536acc14c7ce150cbab5335ffbae8 pip
+sif https://github.com/lucapalmi/sif.git 9c129901de1676825e8c2498029fa0fb45cddc44 pip
+pyVIDE https://github.com/nicosmo/pyVIDE.git 0ac83d54adf3cfec92b0cf555faf121b4cd01603 pip
+Pylians3 https://github.com/franciscovillaescusa/Pylians3.git 3b00f2c454e1c1d6254336b5172c4f2f30c593e7 read
+cvoidfinder https://github.com/arielcorte/cvoidfinder.git ae15b86604b76c3f12030197eb7cf5d284036f4a read
+deepvoid https://github.com/skumagai3/deepvoid 243012aba3aab767efae9526fa02dcdfc13067b1 read
+deepvoid_misc https://github.com/skumagai3/deepvoid_misc bbcfffe0d6f3f1208c7b6cfc0d9dd280ecd7b70e read
+voidFinderProject https://github.com/FeD7791/voidFinderProject.git d82970d6cdb57edbbfa2e32e4332482689bbd5d8 read
+tunnel_finder https://github.com/chrisdavies234/tunnel_finder 2f84c750151de9615ee698f15160c904130826db read
+vide_public https://bitbucket.org/cosmicvoids/vide_public.git ab9740a9669332d38b72c46cb7f8b50f36904b3b run

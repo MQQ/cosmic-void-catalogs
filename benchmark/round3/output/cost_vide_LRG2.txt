@@ -1,0 +1,1 @@
+VIDE on LRG2 NGC: 515137 galaxies, 188 s with 4 threads, 258 CPU seconds, largest process 0.3 GB | 6190 voids, 1168 clear of the edges by its own flag (0.19)

@@ -1,0 +1,35 @@
+--- BGS20, z = 0.181, 24 surveys of c000 with galaxies placed by our recipe
+  read with DESI's own mocks: b 1.027 ± 0.028, e +0.0138 ± 0.0054, w -0.0017 ± 0.0012, a +0.0225 ± 0.0035, h +0.15 ± 0.07
+  the real survey, read with DESI's own mocks: b 1.302 ± 0.116, e +0.0193 ± 0.0242, w -0.0017 ± 0.0071, a +0.0164 ± 0.0151, h -0.49 ± 0.24 | what is left 44
+  the real survey, read with these surveys:    b 1.276 ± 0.116, e +0.0055 ± 0.0242, w -0.0000 ± 0.0071, a -0.0061 ± 0.0151, h -0.64 ± 0.24 | what is left 66
+  the real galaxies cluster (power) 0.992 ± 0.030 as much as those of 24 of these surveys, by distance 0.99 0.99 0.99 0.98 0.96 0.93 0.84 0.68 0.49 0.24 | beta 0.427 | f sigma8 0.565 ± 0.044, over the standard model 1.223 ± 0.095
+  voids, number, radius, galaxies inside, large then small: real 2609.000 20.200 0.559 10620.000 15.209 0.841 | over DESI's mocks 0.984 1.041 0.943 0.966 1.050 0.983 | over these 1.017 0.993 1.022 0.997 1.003 1.014
+--- BGS20, z = 0.181, 24 surveys of c000s with galaxies placed by our recipe
+  read with DESI's own mocks: b 0.991 ± 0.012, e +0.0019 ± 0.0044, w -0.0029 ± 0.0017, a +0.0163 ± 0.0028, h +0.20 ± 0.04
+  the real survey, read with DESI's own mocks: b 1.302 ± 0.116, e +0.0193 ± 0.0242, w -0.0017 ± 0.0071, a +0.0164 ± 0.0151, h -0.49 ± 0.24 | what is left 44
+  the real survey, read with these surveys:    b 1.312 ± 0.116, e +0.0174 ± 0.0242, w +0.0012 ± 0.0071, a +0.0001 ± 0.0151, h -0.69 ± 0.24 | what is left 51
+  voids, number, radius, galaxies inside, large then small: real 2609.000 20.200 0.559 10620.000 15.209 0.841 | over DESI's mocks 0.984 1.041 0.943 0.966 1.050 0.983 | over these 1.005 1.014 0.986 0.988 1.025 0.999
+--- BOSS1, z = 0.385, 24 surveys of c000 with galaxies placed by our recipe
+  read with the stand-in: b 0.700 ± 0.025, e -0.0459 ± 0.0073, w -0.0301 ± 0.0014, a +0.0519 ± 0.0037, h +1.14 ± 0.08
+  the real survey, read with the stand-in: b 0.736 ± 0.125, e -0.0564 ± 0.0366, w -0.0137 ± 0.0093, a +0.0618 ± 0.0177, h +0.94 ± 0.50 | what is left 38
+  the real survey, read with these surveys:    b 1.035 ± 0.125, e -0.0106 ± 0.0366, w +0.0164 ± 0.0093, a +0.0099 ± 0.0177, h -0.20 ± 0.50 | what is left 26
+  the real galaxies cluster (power) 0.989 ± 0.010 as much as those of 24 of these surveys, by distance 0.99 1.00 1.02 1.03 1.04 1.06 1.06 1.07 1.10 1.13 | beta 0.336 | f sigma8 0.486 ± 0.052, over the standard model 1.024 ± 0.110
+  voids, number, radius, galaxies inside, large then small: real 3814.000 38.066 0.112 15242.000 28.774 0.133 | over BOSS's own mocks 1.026 0.991 1.131 1.032 0.984 1.111 | over these 1.008 1.008 1.075 1.013 1.001 1.021
+--- BOSS2, z = 0.627, 24 surveys of c000 with galaxies placed by our recipe
+  read with the stand-in: b 0.917 ± 0.023, e +0.0370 ± 0.0102, w -0.0487 ± 0.0016, a -0.0020 ± 0.0042, h +0.04 ± 0.10
+  the real survey, read with the stand-in: b 0.717 ± 0.184, e -0.0123 ± 0.0772, w -0.0329 ± 0.0068, a +0.0257 ± 0.0324, h +0.86 ± 0.84 | what is left 40
+  the real survey, read with these surveys:    b 0.800 ± 0.184, e -0.0493 ± 0.0772, w +0.0158 ± 0.0068, a +0.0277 ± 0.0324, h +0.82 ± 0.84 | what is left 37
+  the real galaxies cluster (power) 0.956 ± 0.010 as much as those of 24 of these surveys, by distance 0.96 0.97 0.98 0.98 0.99 0.99 0.98 0.96 0.97 1.00 | beta 0.340 | f sigma8 0.371 ± 0.078, over the standard model 0.797 ± 0.167
+  voids, number, radius, galaxies inside, large then small: real 3860.000 43.701 0.120 15383.000 34.115 0.089 | over BOSS's own mocks 0.985 1.003 1.057 0.975 1.004 1.078 | over these 1.005 1.004 1.023 0.994 1.005 1.091
+--- LRG1, z = 0.515, 24 surveys of c000 with galaxies placed by our recipe
+  read with DESI's own mocks: b 1.036 ± 0.031, e +0.0227 ± 0.0111, w -0.0045 ± 0.0016, a -0.0092 ± 0.0048, h +0.16 ± 0.09
+  the real survey, read with DESI's own mocks: b 1.056 ± 0.133, e +0.0091 ± 0.0350, w +0.0160 ± 0.0085, a +0.0051 ± 0.0156, h -0.13 ± 0.43 | what is left 29
+  the real survey, read with these surveys:    b 1.021 ± 0.133, e -0.0136 ± 0.0350, w +0.0205 ± 0.0085, a +0.0144 ± 0.0156, h -0.29 ± 0.43 | what is left 32
+  the real galaxies cluster (power) 0.998 ± 0.010 as much as those of 24 of these surveys, by distance 1.00 1.01 1.02 1.02 1.02 1.02 1.04 1.03 1.03 1.03 | beta 0.366 | f sigma8 0.481 ± 0.055, over the standard model 1.019 ± 0.117
+  voids, number, radius, galaxies inside, large then small: real 1861.000 37.866 0.139 7751.000 28.760 0.153 | over DESI's mocks 0.999 1.010 1.062 0.991 1.005 1.008 | over these 0.999 1.009 1.060 0.999 1.008 1.028
+--- LRG2, z = 0.707, 24 surveys of c000 with galaxies placed by our recipe
+  read with DESI's own mocks: b 1.083 ± 0.010, e +0.0059 ± 0.0052, w +0.0017 ± 0.0012, a -0.0092 ± 0.0026, h +0.21 ± 0.05
+  the real survey, read with DESI's own mocks: b 1.026 ± 0.099, e -0.0117 ± 0.0291, w +0.0256 ± 0.0067, a +0.0180 ± 0.0120, h -0.19 ± 0.38 | what is left 34
+  the real survey, read with these surveys:    b 0.943 ± 0.099, e -0.0175 ± 0.0291, w +0.0240 ± 0.0067, a +0.0272 ± 0.0120, h -0.40 ± 0.38 | what is left 61
+  the real galaxies cluster (power) 1.032 ± 0.008 as much as those of 24 of these surveys, by distance 1.03 1.04 1.04 1.05 1.05 1.02 1.03 1.05 1.09 1.16 | beta 0.363 | f sigma8 0.436 ± 0.041, over the standard model 0.949 ± 0.089
+  voids, number, radius, galaxies inside, large then small: real 3325.000 38.069 0.137 14022.000 29.021 0.146 | over DESI's mocks 1.005 1.009 1.055 1.003 1.005 1.013 | over these 1.001 1.017 1.029 1.000 1.014 0.997

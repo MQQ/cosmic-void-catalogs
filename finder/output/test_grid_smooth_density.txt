@@ -1,0 +1,8 @@
+sigma 1.0 spacings, 2085 voids, ends {1: 12486, 0: 0, -1: 165, -2: 610, -3: 3}
+   grid moved by 0.21 cells: 2084 voids, again within 1 Mpc/h 0.9976, the 300 largest 1.0000, r_core changes by 0.012 (median), 0.129 (worst tenth)
+   grid moved by 0.37 cells: 2082 voids, again within 1 Mpc/h 0.9976, the 300 largest 1.0000, r_core changes by 0.015 (median), 0.180 (worst tenth)
+   grid moved by 0.50 cells: 2085 voids, again within 1 Mpc/h 1.0000, the 300 largest 1.0000, r_core changes by 0.015 (median), 0.196 (worst tenth)
+sigma 0.6 spacings, 8211 voids, ends {1: 58354, 0: 0, -1: 1466, -2: 2632, -3: 13}
+   grid moved by 0.21 cells: 8211 voids, again within 1 Mpc/h 0.9976, the 300 largest 0.9967, r_core changes by 0.015 (median), 0.209 (worst tenth)
+   grid moved by 0.37 cells: 8207 voids, again within 1 Mpc/h 0.9970, the 300 largest 0.9967, r_core changes by 0.018 (median), 0.266 (worst tenth)
+   grid moved by 0.50 cells: 8211 voids, again within 1 Mpc/h 1.0000, the 300 largest 1.0000, r_core changes by 0.019 (median), 0.260 (worst tenth)

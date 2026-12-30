@@ -1,0 +1,788 @@
+SDSS NGC: 117436 galaxies, weights add up to 117436, expected 117436
+SDSS SGC: 11729 galaxies, weights add up to 11729, expected 11729
+BGS NGC: 214889 galaxies, weights add up to 214889, expected 214190
+BGS SGC: 81533 galaxies, weights add up to 81533, expected 82323
+BGS20 NGC: 731796 galaxies, weights add up to 731796, expected 730615
+BGS20 SGC: 270373 galaxies, weights add up to 270373, expected 271732
+BOSS NGC: 873274 galaxies, weights add up to 873274, expected 870341
+BOSS SGC: 323401 galaxies, weights add up to 323401, expected 325747
+BOSS NGC: 873274 galaxies, weights add up to 873274, expected 870341
+BOSS SGC: 323401 galaxies, weights add up to 323401, expected 325747
+LRG NGC: 1468159 galaxies, weights add up to 1468159, expected 1470260
+LRG SGC: 671097 galaxies, weights add up to 671097, expected 668795
+LRG NGC: 1468159 galaxies, weights add up to 1468159, expected 1470260
+LRG SGC: 671097 galaxies, weights add up to 671097, expected 668795
+SDSS NGC: 124794 galaxies, weights add up to 124794, expected 124794
+SDSS SGC: 13124 galaxies, weights add up to 13124, expected 13124
+LRG NGC: 1468159 galaxies, weights add up to 1468159, expected 1470260
+LRG SGC: 671097 galaxies, weights add up to 671097, expected 668795
+ELG NGC: 1004771 galaxies, weights add up to 1004771, expected 1003810
+ELG SGC: 345167 galaxies, weights add up to 345167, expected 346385
+BGS20 NGC: 715311 galaxies, weights add up to 715311, expected 718423
+BGS20 SGC: 268748 galaxies, weights add up to 268748, expected 266368
+BGS NGC: 214305 galaxies, weights add up to 214305, expected 214909
+BGS SGC: 83575 galaxies, weights add up to 83575, expected 83071
+BOSS NGC: 876200 galaxies, weights add up to 876200, expected 874575
+BOSS SGC: 323701 galaxies, weights add up to 323701, expected 324848
+BOSS NGC: 876200 galaxies, weights add up to 876200, expected 874575
+BOSS SGC: 323701 galaxies, weights add up to 323701, expected 324848
+LRG NGC: 1469526 galaxies, weights add up to 1469526, expected 1469050
+LRG SGC: 667591 galaxies, weights add up to 667591, expected 667773
+LRG NGC: 1469526 galaxies, weights add up to 1469526, expected 1469050
+LRG SGC: 667591 galaxies, weights add up to 667591, expected 667773
+SDSS NGC: 120039 galaxies, weights add up to 120039, expected 120039
+SDSS SGC: 12849 galaxies, weights add up to 12849, expected 12849
+LRG NGC: 1469526 galaxies, weights add up to 1469526, expected 1469050
+LRG SGC: 667591 galaxies, weights add up to 667591, expected 667773
+ELG NGC: 1001733 galaxies, weights add up to 1001733, expected 1001255
+ELG SGC: 344941 galaxies, weights add up to 344941, expected 345562
+BGS20 NGC: 727489 galaxies, weights add up to 727489, expected 730696
+BGS20 SGC: 275236 galaxies, weights add up to 275236, expected 271808
+BGS NGC: 215129 galaxies, weights add up to 215129, expected 214394
+BGS SGC: 82823 galaxies, weights add up to 82823, expected 83540
+BOSS NGC: 868902 galaxies, weights add up to 868902, expected 867078
+BOSS SGC: 323435 galaxies, weights add up to 323435, expected 324700
+BOSS NGC: 868902 galaxies, weights add up to 868902, expected 867078
+BOSS SGC: 323435 galaxies, weights add up to 323435, expected 324700
+LRG NGC: 1470924 galaxies, weights add up to 1470924, expected 1468831
+LRG SGC: 666045 galaxies, weights add up to 666045, expected 667769
+LRG NGC: 1470924 galaxies, weights add up to 1470924, expected 1468831
+LRG SGC: 666045 galaxies, weights add up to 666045, expected 667769
+SDSS NGC: 112043 galaxies, weights add up to 112043, expected 112043
+SDSS SGC: 10953 galaxies, weights add up to 10953, expected 10953
+ELG NGC: 998331 galaxies, weights add up to 998331, expected 999028
+ELG SGC: 345587 galaxies, weights add up to 345587, expected 345053
+LRG NGC: 1470924 galaxies, weights add up to 1470924, expected 1468831
+LRG SGC: 666045 galaxies, weights add up to 666045, expected 667769
+BGS20 NGC: 724567 galaxies, weights add up to 724567, expected 729011
+BGS20 SGC: 277496 galaxies, weights add up to 277496, expected 273490
+BGS NGC: 214210 galaxies, weights add up to 214210, expected 214685
+BGS SGC: 84115 galaxies, weights add up to 84115, expected 83603
+BOSS NGC: 869589 galaxies, weights add up to 869589, expected 867991
+BOSS SGC: 323781 galaxies, weights add up to 323781, expected 324865
+BOSS NGC: 869589 galaxies, weights add up to 869589, expected 867991
+BOSS SGC: 323781 galaxies, weights add up to 323781, expected 324865
+LRG NGC: 1469250 galaxies, weights add up to 1469250, expected 1471034
+LRG SGC: 671524 galaxies, weights add up to 671524, expected 669377
+LRG NGC: 1469250 galaxies, weights add up to 1469250, expected 1471034
+LRG SGC: 671524 galaxies, weights add up to 671524, expected 669377
+SDSS NGC: 113736 galaxies, weights add up to 113736, expected 113736
+SDSS SGC: 11610 galaxies, weights add up to 11610, expected 11610
+LRG NGC: 1469250 galaxies, weights add up to 1469250, expected 1471034
+LRG SGC: 671524 galaxies, weights add up to 671524, expected 669377
+BGS20 NGC: 738599 galaxies, weights add up to 738599, expected 739040
+BGS20 SGC: 275018 galaxies, weights add up to 275018, expected 274967
+ELG NGC: 1001802 galaxies, weights add up to 1001802, expected 1002147
+ELG SGC: 346003 galaxies, weights add up to 346003, expected 345759
+BGS NGC: 219019 galaxies, weights add up to 219019, expected 217868
+BGS SGC: 81922 galaxies, weights add up to 81922, expected 83247
+BOSS NGC: 872270 galaxies, weights add up to 872270, expected 870796
+BOSS SGC: 324539 galaxies, weights add up to 324539, expected 325488
+BOSS NGC: 872270 galaxies, weights add up to 872270, expected 870796
+BOSS SGC: 324539 galaxies, weights add up to 324539, expected 325488
+LRG NGC: 1466509 galaxies, weights add up to 1466509, expected 1467497
+LRG SGC: 668830 galaxies, weights add up to 668830, expected 667567
+LRG NGC: 1466509 galaxies, weights add up to 1466509, expected 1467497
+LRG SGC: 668830 galaxies, weights add up to 668830, expected 667567
+LRG NGC: 1466509 galaxies, weights add up to 1466509, expected 1467497
+LRG SGC: 668830 galaxies, weights add up to 668830, expected 667567
+SDSS NGC: 121324 galaxies, weights add up to 121324, expected 121324
+SDSS SGC: 13308 galaxies, weights add up to 13308, expected 13308
+ELG NGC: 1003885 galaxies, weights add up to 1003885, expected 1003523
+ELG SGC: 345361 galaxies, weights add up to 345361, expected 345955
+BGS20 NGC: 709285 galaxies, weights add up to 709285, expected 710063
+BGS20 SGC: 265291 galaxies, weights add up to 265291, expected 264434
+BGS NGC: 213803 galaxies, weights add up to 213803, expected 213604
+BGS SGC: 82160 galaxies, weights add up to 82160, expected 82394
+BOSS NGC: 867386 galaxies, weights add up to 867386, expected 869034
+BOSS NGC: 867386 galaxies, weights add up to 867386, expected 869034
+BOSS SGC: 326337 galaxies, weights add up to 326337, expected 324286
+BOSS SGC: 326337 galaxies, weights add up to 326337, expected 324286
+LRG NGC: 1469689 galaxies, weights add up to 1469689, expected 1469678
+LRG SGC: 665567 galaxies, weights add up to 665567, expected 665290
+LRG NGC: 1469689 galaxies, weights add up to 1469689, expected 1469678
+LRG SGC: 665567 galaxies, weights add up to 665567, expected 665290
+SDSS NGC: 112424 galaxies, weights add up to 112424, expected 112424
+SDSS SGC: 11404 galaxies, weights add up to 11404, expected 11404
+ELG NGC: 1001369 galaxies, weights add up to 1001369, expected 1000707
+ELG SGC: 344390 galaxies, weights add up to 344390, expected 345173
+LRG NGC: 1469689 galaxies, weights add up to 1469689, expected 1469678
+LRG SGC: 665567 galaxies, weights add up to 665567, expected 665290
+BGS20 NGC: 726023 galaxies, weights add up to 726023, expected 726658
+BGS20 SGC: 268896 galaxies, weights add up to 268896, expected 268055
+BGS NGC: 217949 galaxies, weights add up to 217949, expected 217348
+BGS SGC: 83413 galaxies, weights add up to 83413, expected 84138
+BOSS NGC: 872035 galaxies, weights add up to 872035, expected 871151
+BOSS SGC: 327055 galaxies, weights add up to 327055, expected 327353
+BOSS NGC: 872035 galaxies, weights add up to 872035, expected 871151
+BOSS SGC: 327055 galaxies, weights add up to 327055, expected 327353
+LRG NGC: 1471285 galaxies, weights add up to 1471285, expected 1471810
+LRG SGC: 670975 galaxies, weights add up to 670975, expected 670189
+LRG NGC: 1471285 galaxies, weights add up to 1471285, expected 1471810
+LRG SGC: 670975 galaxies, weights add up to 670975, expected 670189
+LRG NGC: 1471285 galaxies, weights add up to 1471285, expected 1471810
+LRG SGC: 670975 galaxies, weights add up to 670975, expected 670189
+SDSS NGC: 112759 galaxies, weights add up to 112759, expected 112759
+SDSS SGC: 12153 galaxies, weights add up to 12153, expected 12153
+ELG NGC: 1001845 galaxies, weights add up to 1001845, expected 1002436
+ELG SGC: 346693 galaxies, weights add up to 346693, expected 346202
+BGS20 NGC: 708514 galaxies, weights add up to 708514, expected 710922
+BGS20 SGC: 266524 galaxies, weights add up to 266524, expected 264014
+BGS NGC: 218050 galaxies, weights add up to 218050, expected 217471
+BGS SGC: 83827 galaxies, weights add up to 83827, expected 84439
+BOSS NGC: 869166 galaxies, weights add up to 869166, expected 870477
+BOSS SGC: 327311 galaxies, weights add up to 327311, expected 325438
+BOSS NGC: 869166 galaxies, weights add up to 869166, expected 870477
+BOSS SGC: 327311 galaxies, weights add up to 327311, expected 325438
+LRG NGC: 1466350 galaxies, weights add up to 1466350, expected 1465093
+LRG SGC: 665279 galaxies, weights add up to 665279, expected 666177
+LRG NGC: 1466350 galaxies, weights add up to 1466350, expected 1465093
+LRG SGC: 665279 galaxies, weights add up to 665279, expected 666177
+SDSS NGC: 122145 galaxies, weights add up to 122145, expected 122145
+SDSS SGC: 12997 galaxies, weights add up to 12997, expected 12997
+LRG NGC: 1466350 galaxies, weights add up to 1466350, expected 1465093
+LRG SGC: 665279 galaxies, weights add up to 665279, expected 666177
+BGS20 NGC: 712500 galaxies, weights add up to 712500, expected 716374
+BGS20 SGC: 272608 galaxies, weights add up to 272608, expected 268515
+ELG NGC: 1006563 galaxies, weights add up to 1006563, expected 1006042
+ELG SGC: 346752 galaxies, weights add up to 346752, expected 347349
+BGS NGC: 216032 galaxies, weights add up to 216032, expected 216302
+BGS SGC: 83949 galaxies, weights add up to 83949, expected 83746
+BOSS NGC: 870807 galaxies, weights add up to 870807, expected 872115
+BOSS SGC: 328037 galaxies, weights add up to 328037, expected 326233
+BOSS NGC: 870807 galaxies, weights add up to 870807, expected 872115
+BOSS SGC: 328037 galaxies, weights add up to 328037, expected 326233
+LRG NGC: 1466959 galaxies, weights add up to 1466959, expected 1470117
+LRG SGC: 670705 galaxies, weights add up to 670705, expected 667272
+SDSS NGC: 122331 galaxies, weights add up to 122331, expected 122331
+SDSS SGC: 12183 galaxies, weights add up to 12183, expected 12183
+ELG NGC: 1003518 galaxies, weights add up to 1003518, expected 1004155
+ELG SGC: 346585 galaxies, weights add up to 346585, expected 346154
+LRG NGC: 1466959 galaxies, weights add up to 1466959, expected 1470117
+LRG SGC: 670705 galaxies, weights add up to 670705, expected 667272
+BGS NGC: 215192 galaxies, weights add up to 215192, expected 215649
+BGS SGC: 83852 galaxies, weights add up to 83852, expected 83449
+BGS20 NGC: 730953 galaxies, weights add up to 730953, expected 736200
+BGS20 SGC: 274560 galaxies, weights add up to 274560, expected 270008
+LRG NGC: 1466959 galaxies, weights add up to 1466959, expected 1470117
+LRG SGC: 670705 galaxies, weights add up to 670705, expected 667272
+BOSS NGC: 866241 galaxies, weights add up to 866241, expected 865244
+BOSS SGC: 324016 galaxies, weights add up to 324016, expected 324486
+BOSS NGC: 866241 galaxies, weights add up to 866241, expected 865244
+BOSS SGC: 324016 galaxies, weights add up to 324016, expected 324486
+LRG NGC: 1477020 galaxies, weights add up to 1477020, expected 1475907
+LRG SGC: 669519 galaxies, weights add up to 669519, expected 670373
+LRG NGC: 1477020 galaxies, weights add up to 1477020, expected 1475907
+LRG SGC: 669519 galaxies, weights add up to 669519, expected 670373
+LRG NGC: 1477020 galaxies, weights add up to 1477020, expected 1475907
+LRG SGC: 669519 galaxies, weights add up to 669519, expected 670373
+ELG NGC: 1004858 galaxies, weights add up to 1004858, expected 1005365
+ELG SGC: 347387 galaxies, weights add up to 347387, expected 346867
+BGS20 NGC: 740370 galaxies, weights add up to 749601, expected 750000
+BGS NGC: 228539 galaxies, weights add up to 234318, expected 234895
+BGS20 SGC: 273343 galaxies, weights add up to 282878, expected 281978
+BGS SGC: 83322 galaxies, weights add up to 87751, expected 87241
+LRG NGC: 1487585 galaxies, weights add up to 1481999, expected 1482890
+LRG SGC: 667407 galaxies, weights add up to 672992, expected 671912
+LRG NGC: 1487585 galaxies, weights add up to 1481999, expected 1482890
+LRG SGC: 667407 galaxies, weights add up to 672992, expected 671912
+BGS NGC: 230304 galaxies, weights add up to 235692, expected 235055
+BGS SGC: 83736 galaxies, weights add up to 88122, expected 88756
+LRG NGC: 1487585 galaxies, weights add up to 1481999, expected 1482890
+LRG SGC: 667407 galaxies, weights add up to 672992, expected 671912
+BGS20 NGC: 744712 galaxies, weights add up to 753158, expected 752376
+BGS20 SGC: 273014 galaxies, weights add up to 282007, expected 283193
+ELG NGC: 996070 galaxies, weights add up to 988573, expected 988094
+ELG SGC: 326996 galaxies, weights add up to 337027, expected 337942
+LRG NGC: 1489787 galaxies, weights add up to 1484947, expected 1484464
+LRG SGC: 665388 galaxies, weights add up to 670228, expected 670474
+LRG NGC: 1489787 galaxies, weights add up to 1484947, expected 1484464
+LRG SGC: 665388 galaxies, weights add up to 670228, expected 670474
+LRG NGC: 1489787 galaxies, weights add up to 1484947, expected 1484464
+LRG SGC: 665388 galaxies, weights add up to 670228, expected 670474
+ELG NGC: 999235 galaxies, weights add up to 991538, expected 989672
+ELG SGC: 326344 galaxies, weights add up to 335771, expected 337961
+BGS20 NGC: 743528 galaxies, weights add up to 753449, expected 752446
+BGS20 SGC: 269267 galaxies, weights add up to 277780, expected 278717
+BGS NGC: 228344 galaxies, weights add up to 234318, expected 234458
+BGS SGC: 84034 galaxies, weights add up to 88021, expected 87858
+LRG NGC: 1497390 galaxies, weights add up to 1491380, expected 1489919
+LRG NGC: 1497390 galaxies, weights add up to 1491380, expected 1489919
+LRG SGC: 666123 galaxies, weights add up to 672133, expected 673317
+LRG SGC: 666123 galaxies, weights add up to 672133, expected 673317
+LRG NGC: 1497390 galaxies, weights add up to 1491380, expected 1489919
+LRG SGC: 666123 galaxies, weights add up to 672133, expected 673317
+ELG NGC: 998279 galaxies, weights add up to 992122, expected 990501
+ELG SGC: 328051 galaxies, weights add up to 336641, expected 338654
+BGS20 NGC: 727839 galaxies, weights add up to 736665, expected 738947
+BGS20 SGC: 268280 galaxies, weights add up to 277846, expected 275396
+BGS NGC: 229861 galaxies, weights add up to 235496, expected 235823
+BGS SGC: 84089 galaxies, weights add up to 88372, expected 88106
+LRG NGC: 1487176 galaxies, weights add up to 1480319, expected 1483079
+LRG SGC: 667566 galaxies, weights add up to 674423, expected 671428
+LRG NGC: 1487176 galaxies, weights add up to 1480319, expected 1483079
+LRG SGC: 667566 galaxies, weights add up to 674423, expected 671428
+LRG NGC: 1487176 galaxies, weights add up to 1480319, expected 1483079
+LRG SGC: 667566 galaxies, weights add up to 674423, expected 671428
+ELG NGC: 998158 galaxies, weights add up to 990570, expected 989823
+ELG SGC: 326889 galaxies, weights add up to 336289, expected 337325
+BGS20 NGC: 733474 galaxies, weights add up to 742589, expected 744208
+BGS20 SGC: 272768 galaxies, weights add up to 281156, expected 279600
+BGS NGC: 228677 galaxies, weights add up to 234280, expected 234024
+BGS SGC: 82507 galaxies, weights add up to 86743, expected 86967
+LRG NGC: 1495498 galaxies, weights add up to 1489791, expected 1486993
+LRG SGC: 665879 galaxies, weights add up to 671586, expected 674126
+LRG NGC: 1495498 galaxies, weights add up to 1489791, expected 1486993
+LRG SGC: 665879 galaxies, weights add up to 671586, expected 674126
+LRG NGC: 1495498 galaxies, weights add up to 1489791, expected 1486993
+LRG SGC: 665879 galaxies, weights add up to 671586, expected 674126
+ELG NGC: 996500 galaxies, weights add up to 988469, expected 986958
+ELG SGC: 327483 galaxies, weights add up to 336559, expected 338353
+BGS NGC: 229897 galaxies, weights add up to 235624, expected 235472
+BGS SGC: 83238 galaxies, weights add up to 87473, expected 87634
+BGS20 NGC: 736831 galaxies, weights add up to 745981, expected 751720
+BGS20 SGC: 281026 galaxies, weights add up to 291542, expected 285966
+LRG NGC: 1494461 galaxies, weights add up to 1488818, expected 1486844
+LRG SGC: 666974 galaxies, weights add up to 672617, expected 674447
+LRG NGC: 1494461 galaxies, weights add up to 1488818, expected 1486844
+LRG SGC: 666974 galaxies, weights add up to 672617, expected 674447
+BGS20 NGC: 746435 galaxies, weights add up to 755183, expected 754466
+BGS20 SGC: 271742 galaxies, weights add up to 281238, expected 282241
+LRG NGC: 1494461 galaxies, weights add up to 1488818, expected 1486844
+LRG SGC: 666974 galaxies, weights add up to 672617, expected 674447
+BGS NGC: 228052 galaxies, weights add up to 234289, expected 233875
+BGS SGC: 82751 galaxies, weights add up to 86664, expected 87011
+ELG NGC: 996212 galaxies, weights add up to 988446, expected 987389
+ELG SGC: 326891 galaxies, weights add up to 336570, expected 337874
+LRG NGC: 1497286 galaxies, weights add up to 1491515, expected 1488978
+LRG SGC: 666899 galaxies, weights add up to 672670, expected 674966
+LRG NGC: 1497286 galaxies, weights add up to 1491515, expected 1488978
+LRG SGC: 666899 galaxies, weights add up to 672670, expected 674966
+LRG NGC: 1497286 galaxies, weights add up to 1491515, expected 1488978
+LRG SGC: 666899 galaxies, weights add up to 672670, expected 674966
+ELG NGC: 995022 galaxies, weights add up to 987573, expected 986372
+ELG SGC: 327126 galaxies, weights add up to 335817, expected 337352
+BGS20 NGC: 741039 galaxies, weights add up to 749600, expected 748139
+BGS20 SGC: 271176 galaxies, weights add up to 281244, expected 282437
+BGS NGC: 228123 galaxies, weights add up to 233726, expected 233801
+BGS SGC: 83495 galaxies, weights add up to 87778, expected 87585
+LRG NGC: 1496540 galaxies, weights add up to 1490576, expected 1488530
+LRG SGC: 666674 galaxies, weights add up to 672639, expected 674401
+LRG NGC: 1496540 galaxies, weights add up to 1490576, expected 1488530
+LRG SGC: 666674 galaxies, weights add up to 672639, expected 674401
+LRG NGC: 1496540 galaxies, weights add up to 1490576, expected 1488530
+LRG SGC: 666674 galaxies, weights add up to 672639, expected 674401
+ELG NGC: 995124 galaxies, weights add up to 987015, expected 985885
+ELG SGC: 326529 galaxies, weights add up to 336083, expected 337541
+BGS20 NGC: 748326 galaxies, weights add up to 759896, expected 756751
+BGS20 SGC: 270609 galaxies, weights add up to 279423, expected 282506
+BGS NGC: 229870 galaxies, weights add up to 235888, expected 235360
+BGS SGC: 83842 galaxies, weights add up to 87566, expected 88081
+LRG NGC: 1491207 galaxies, weights add up to 1485746, expected 1483621
+LRG SGC: 665819 galaxies, weights add up to 671280, expected 673124
+LRG NGC: 1491207 galaxies, weights add up to 1485746, expected 1483621
+LRG SGC: 665819 galaxies, weights add up to 671280, expected 673124
+LRG NGC: 1491207 galaxies, weights add up to 1485746, expected 1483621
+LRG SGC: 665819 galaxies, weights add up to 671280, expected 673124
+BGS20 NGC: 745024 galaxies, weights add up to 756319, expected 750582
+BGS20 SGC: 266078 galaxies, weights add up to 273387, expected 279584
+ELG NGC: 996834 galaxies, weights add up to 990274, expected 988883
+ELG SGC: 326751 galaxies, weights add up to 336593, expected 338209
+BGS NGC: 229216 galaxies, weights add up to 235155, expected 233684
+BGS SGC: 82216 galaxies, weights add up to 85857, expected 87366
+LRG NGC: 1496025 galaxies, weights add up to 1489942, expected 1489922
+LRG SGC: 668991 galaxies, weights add up to 675074, expected 674925
+LRG NGC: 1496025 galaxies, weights add up to 1489942, expected 1489922
+LRG SGC: 668991 galaxies, weights add up to 675074, expected 674925
+LRG NGC: 1496025 galaxies, weights add up to 1489942, expected 1489922
+LRG SGC: 668991 galaxies, weights add up to 675074, expected 674925
+ELG NGC: 992245 galaxies, weights add up to 984552, expected 983475
+ELG SGC: 325759 galaxies, weights add up to 335330, expected 336631
+whole 0 BGS20 NGC: 742269 galaxies, in the mock's own list 740370; for 0.0045 of them there are too few
+whole 0 BGS20 SGC: 281435 galaxies, in the mock's own list 273343; for 0.0019 of them there are too few
+whole 0 BGS NGC: 223434 galaxies, in the mock's own list 228539; for 0.0142 of them there are too few
+whole 0 BGS SGC: 84919 galaxies, in the mock's own list 83322; for 0.0071 of them there are too few
+BGS NGC: 223434 galaxies, weights add up to 223434, expected 224862
+BGS SGC: 84919 galaxies, weights add up to 84919, expected 83605
+BGS20 NGC: 742269 galaxies, weights add up to 742269, expected 742720
+BGS20 SGC: 281435 galaxies, weights add up to 281435, expected 280432
+whole 0 LRG NGC: 1456317 galaxies, in the mock's own list 1487585; for 0.0114 of them there are too few
+whole 0 LRG SGC: 670390 galaxies, in the mock's own list 667407; for 0.0019 of them there are too few
+LRG NGC: 1456317 galaxies, weights add up to 1456317, expected 1462466
+LRG SGC: 670390 galaxies, weights add up to 670390, expected 664063
+whole 0 LRG NGC: 1456317 galaxies, in the mock's own list 1487585; for 0.0114 of them there are too few
+whole 0 LRG SGC: 670390 galaxies, in the mock's own list 667407; for 0.0019 of them there are too few
+LRG NGC: 1456317 galaxies, weights add up to 1456317, expected 1462466
+LRG SGC: 670390 galaxies, weights add up to 670390, expected 664063
+whole 0 LRG NGC: 1456317 galaxies, in the mock's own list 1487585; for 0.0114 of them there are too few
+whole 0 LRG SGC: 670390 galaxies, in the mock's own list 667407; for 0.0019 of them there are too few
+LRG NGC: 1456317 galaxies, weights add up to 1456317, expected 1462466
+LRG SGC: 670390 galaxies, weights add up to 670390, expected 664063
+whole 1 BGS20 NGC: 750209 galaxies, in the mock's own list 744712; for 0.0047 of them there are too few
+whole 1 BGS20 SGC: 283092 galaxies, in the mock's own list 273014; for 0.0021 of them there are too few
+BGS20 NGC: 750209 galaxies, weights add up to 750209, expected 749930
+BGS20 SGC: 283092 galaxies, weights add up to 283092, expected 283759
+whole 1 BGS NGC: 224958 galaxies, in the mock's own list 230304; for 0.0140 of them there are too few
+whole 1 BGS SGC: 85181 galaxies, in the mock's own list 83736; for 0.0074 of them there are too few
+BGS NGC: 224958 galaxies, weights add up to 224958, expected 224856
+BGS SGC: 85181 galaxies, weights add up to 85181, expected 85315
+whole 0 ELG NGC: 978815 galaxies, in the mock's own list 996070; for 0.0000 of them there are too few
+whole 0 ELG SGC: 339771 galaxies, in the mock's own list 326996; for 0.0000 of them there are too few
+ELG NGC: 978815 galaxies, weights add up to 978815, expected 979825
+ELG SGC: 339771 galaxies, weights add up to 339771, expected 339213
+whole 1 LRG NGC: 1460232 galaxies, in the mock's own list 1489787; for 0.0116 of them there are too few
+whole 1 LRG SGC: 668704 galaxies, in the mock's own list 665388; for 0.0020 of them there are too few
+LRG NGC: 1460232 galaxies, weights add up to 1460232, expected 1466292
+LRG SGC: 668704 galaxies, weights add up to 668704, expected 662416
+whole 1 LRG NGC: 1460232 galaxies, in the mock's own list 1489787; for 0.0116 of them there are too few
+whole 1 LRG SGC: 668704 galaxies, in the mock's own list 665388; for 0.0020 of them there are too few
+LRG NGC: 1460232 galaxies, weights add up to 1460232, expected 1466292
+LRG SGC: 668704 galaxies, weights add up to 668704, expected 662416
+whole 1 ELG NGC: 980739 galaxies, in the mock's own list 999235; for 0.0000 of them there are too few
+whole 1 ELG SGC: 340126 galaxies, in the mock's own list 326344; for 0.0000 of them there are too few
+ELG NGC: 980739 galaxies, weights add up to 980739, expected 981906
+ELG SGC: 340126 galaxies, weights add up to 340126, expected 339344
+whole 2 BGS20 NGC: 746244 galaxies, in the mock's own list 743528; for 0.0043 of them there are too few
+whole 2 BGS20 SGC: 275454 galaxies, in the mock's own list 269267; for 0.0019 of them there are too few
+BGS20 NGC: 746244 galaxies, weights add up to 746244, expected 745584
+BGS20 SGC: 275454 galaxies, weights add up to 275454, expected 276151
+whole 2 BGS NGC: 223183 galaxies, in the mock's own list 228344; for 0.0144 of them there are too few
+whole 2 BGS SGC: 85376 galaxies, in the mock's own list 84034; for 0.0080 of them there are too few
+whole 1 LRG NGC: 1460232 galaxies, in the mock's own list 1489787; for 0.0116 of them there are too few
+BGS NGC: 223183 galaxies, weights add up to 223183, expected 224375
+BGS SGC: 85376 galaxies, weights add up to 85376, expected 84208
+whole 1 LRG SGC: 668704 galaxies, in the mock's own list 665388; for 0.0020 of them there are too few
+LRG NGC: 1460232 galaxies, weights add up to 1460232, expected 1466292
+LRG SGC: 668704 galaxies, weights add up to 668704, expected 662416
+whole 2 LRG NGC: 1469414 galaxies, in the mock's own list 1497390; for 0.0118 of them there are too few
+whole 2 LRG SGC: 672219 galaxies, in the mock's own list 666123; for 0.0020 of them there are too few
+LRG NGC: 1469414 galaxies, weights add up to 1469414, expected 1474491
+LRG SGC: 672219 galaxies, weights add up to 672219, expected 666881
+whole 2 LRG NGC: 1469414 galaxies, in the mock's own list 1497390; for 0.0118 of them there are too few
+whole 2 LRG SGC: 672219 galaxies, in the mock's own list 666123; for 0.0020 of them there are too few
+whole 3 BGS20 NGC: 729629 galaxies, in the mock's own list 727839; for 0.0045 of them there are too few
+whole 3 BGS20 SGC: 275088 galaxies, in the mock's own list 268280; for 0.0019 of them there are too few
+whole 2 LRG NGC: 1469414 galaxies, in the mock's own list 1497390; for 0.0118 of them there are too few
+BGS20 NGC: 729629 galaxies, weights add up to 729629, expected 731597
+BGS20 SGC: 275088 galaxies, weights add up to 275088, expected 272883
+whole 2 LRG SGC: 672219 galaxies, in the mock's own list 666123; for 0.0020 of them there are too few
+LRG NGC: 1469414 galaxies, weights add up to 1469414, expected 1474491
+LRG SGC: 672219 galaxies, weights add up to 672219, expected 666881
+LRG NGC: 1469414 galaxies, weights add up to 1469414, expected 1474491
+LRG SGC: 672219 galaxies, weights add up to 672219, expected 666881
+whole 3 BGS NGC: 224705 galaxies, in the mock's own list 229861; for 0.0145 of them there are too few
+whole 3 BGS SGC: 85284 galaxies, in the mock's own list 84089; for 0.0075 of them there are too few
+whole 2 ELG NGC: 981548 galaxies, in the mock's own list 998279; for 0.0000 of them there are too few
+whole 2 ELG SGC: 339999 galaxies, in the mock's own list 328051; for 0.0000 of them there are too few
+BGS NGC: 224705 galaxies, weights add up to 224705, expected 225717
+BGS SGC: 85284 galaxies, weights add up to 85284, expected 84363
+ELG NGC: 981548 galaxies, weights add up to 981548, expected 981859
+ELG SGC: 339999 galaxies, weights add up to 339999, expected 340117
+whole 3 LRG NGC: 1455568 galaxies, in the mock's own list 1487176; for 0.0114 of them there are too few
+whole 3 LRG NGC: 1455568 galaxies, in the mock's own list 1487176; for 0.0114 of them there are too few
+whole 3 LRG SGC: 672360 galaxies, in the mock's own list 667566; for 0.0019 of them there are too few
+whole 3 LRG SGC: 672360 galaxies, in the mock's own list 667566; for 0.0019 of them there are too few
+LRG NGC: 1455568 galaxies, weights add up to 1455568, expected 1464357
+LRG NGC: 1455568 galaxies, weights add up to 1455568, expected 1464357
+LRG SGC: 672360 galaxies, weights add up to 672360, expected 663374
+LRG SGC: 672360 galaxies, weights add up to 672360, expected 663374
+whole 3 LRG NGC: 1455568 galaxies, in the mock's own list 1487176; for 0.0114 of them there are too few
+whole 3 LRG SGC: 672360 galaxies, in the mock's own list 667566; for 0.0019 of them there are too few
+whole 4 BGS20 NGC: 738788 galaxies, in the mock's own list 733474; for 0.0045 of them there are too few
+whole 4 BGS20 SGC: 280661 galaxies, in the mock's own list 272768; for 0.0021 of them there are too few
+BGS20 NGC: 738788 galaxies, weights add up to 738788, expected 740708
+BGS20 SGC: 280661 galaxies, weights add up to 280661, expected 278822
+LRG NGC: 1455568 galaxies, weights add up to 1455568, expected 1464357
+LRG SGC: 672360 galaxies, weights add up to 672360, expected 663374
+whole 3 ELG NGC: 978043 galaxies, in the mock's own list 998158; for 0.0000 of them there are too few
+whole 4 BGS NGC: 224097 galaxies, in the mock's own list 228677; for 0.0141 of them there are too few
+whole 4 BGS SGC: 83249 galaxies, in the mock's own list 82507; for 0.0069 of them there are too few
+whole 3 ELG SGC: 339381 galaxies, in the mock's own list 326889; for 0.0000 of them there are too few
+BGS NGC: 224097 galaxies, weights add up to 224097, expected 224167
+BGS SGC: 83249 galaxies, weights add up to 83249, expected 83130
+ELG NGC: 978043 galaxies, weights add up to 978043, expected 979948
+ELG SGC: 339381 galaxies, weights add up to 339381, expected 337716
+whole 4 LRG NGC: 1465836 galaxies, in the mock's own list 1495498; for 0.0117 of them there are too few
+whole 4 LRG SGC: 671762 galaxies, in the mock's own list 665879; for 0.0021 of them there are too few
+whole 4 LRG NGC: 1465836 galaxies, in the mock's own list 1495498; for 0.0117 of them there are too few
+whole 4 LRG SGC: 671762 galaxies, in the mock's own list 665879; for 0.0021 of them there are too few
+LRG NGC: 1465836 galaxies, weights add up to 1465836, expected 1469494
+LRG SGC: 671762 galaxies, weights add up to 671762, expected 667843
+LRG NGC: 1465836 galaxies, weights add up to 1465836, expected 1469494
+LRG SGC: 671762 galaxies, weights add up to 671762, expected 667843
+whole 5 BGS20 NGC: 738944 galaxies, in the mock's own list 736831; for 0.0044 of them there are too few
+whole 5 BGS20 SGC: 290200 galaxies, in the mock's own list 281026; for 0.0019 of them there are too few
+whole 4 LRG NGC: 1465836 galaxies, in the mock's own list 1495498; for 0.0117 of them there are too few
+whole 4 LRG SGC: 671762 galaxies, in the mock's own list 665879; for 0.0021 of them there are too few
+BGS20 NGC: 738944 galaxies, weights add up to 738944, expected 744462
+BGS20 SGC: 290200 galaxies, weights add up to 290200, expected 284755
+whole 5 BGS NGC: 224710 galaxies, in the mock's own list 229897; for 0.0141 of them there are too few
+whole 5 BGS SGC: 84493 galaxies, in the mock's own list 83238; for 0.0071 of them there are too few
+BGS NGC: 224710 galaxies, weights add up to 224710, expected 225291
+BGS SGC: 84493 galaxies, weights add up to 84493, expected 83968
+LRG NGC: 1465836 galaxies, weights add up to 1465836, expected 1469494
+LRG SGC: 671762 galaxies, weights add up to 671762, expected 667843
+whole 5 LRG NGC: 1461976 galaxies, in the mock's own list 1494461; for 0.0117 of them there are too few
+whole 5 LRG SGC: 673250 galaxies, in the mock's own list 666974; for 0.0020 of them there are too few
+whole 4 ELG NGC: 977920 galaxies, in the mock's own list 996500; for 0.0000 of them there are too few
+LRG NGC: 1461976 galaxies, weights add up to 1461976, expected 1467035
+LRG SGC: 673250 galaxies, weights add up to 673250, expected 668030
+whole 4 ELG SGC: 339391 galaxies, in the mock's own list 327483; for 0.0000 of them there are too few
+ELG NGC: 977920 galaxies, weights add up to 977920, expected 978294
+ELG SGC: 339391 galaxies, weights add up to 339391, expected 339324
+whole 5 LRG NGC: 1461976 galaxies, in the mock's own list 1494461; for 0.0117 of them there are too few
+whole 5 LRG SGC: 673250 galaxies, in the mock's own list 666974; for 0.0020 of them there are too few
+whole 5 LRG NGC: 1461976 galaxies, in the mock's own list 1494461; for 0.0117 of them there are too few
+whole 5 LRG SGC: 673250 galaxies, in the mock's own list 666974; for 0.0020 of them there are too few
+LRG NGC: 1461976 galaxies, weights add up to 1461976, expected 1467035
+LRG SGC: 673250 galaxies, weights add up to 673250, expected 668030
+LRG NGC: 1461976 galaxies, weights add up to 1461976, expected 1467035
+LRG SGC: 673250 galaxies, weights add up to 673250, expected 668030
+whole 6 BGS20 NGC: 750470 galaxies, in the mock's own list 746435; for 0.0044 of them there are too few
+whole 6 BGS20 SGC: 280032 galaxies, in the mock's own list 271742; for 0.0020 of them there are too few
+BGS20 NGC: 750470 galaxies, weights add up to 750470, expected 749357
+BGS20 SGC: 280032 galaxies, weights add up to 280032, expected 281406
+whole 5 ELG NGC: 979361 galaxies, in the mock's own list 996212; for 0.0000 of them there are too few
+whole 5 ELG SGC: 339521 galaxies, in the mock's own list 326891; for 0.0000 of them there are too few
+whole 6 BGS NGC: 223441 galaxies, in the mock's own list 228052; for 0.0143 of them there are too few
+whole 6 BGS SGC: 83780 galaxies, in the mock's own list 82751; for 0.0076 of them there are too few
+ELG NGC: 979361 galaxies, weights add up to 979361, expected 979948
+ELG SGC: 339521 galaxies, weights add up to 339521, expected 339092
+BGS NGC: 223441 galaxies, weights add up to 223441, expected 223863
+BGS SGC: 83780 galaxies, weights add up to 83780, expected 83323
+whole 6 LRG NGC: 1466547 galaxies, in the mock's own list 1497286; for 0.0117 of them there are too few
+whole 6 LRG SGC: 673226 galaxies, in the mock's own list 666899; for 0.0019 of them there are too few
+whole 6 LRG NGC: 1466547 galaxies, in the mock's own list 1497286; for 0.0117 of them there are too few
+whole 6 LRG SGC: 673226 galaxies, in the mock's own list 666899; for 0.0019 of them there are too few
+LRG NGC: 1466547 galaxies, weights add up to 1466547, expected 1471367
+LRG SGC: 673226 galaxies, weights add up to 673226, expected 668171
+LRG NGC: 1466547 galaxies, weights add up to 1466547, expected 1471367
+LRG SGC: 673226 galaxies, weights add up to 673226, expected 668171
+whole 6 LRG NGC: 1466547 galaxies, in the mock's own list 1497286; for 0.0117 of them there are too few
+whole 6 LRG SGC: 673226 galaxies, in the mock's own list 666899; for 0.0019 of them there are too few
+LRG NGC: 1466547 galaxies, weights add up to 1466547, expected 1471367
+LRG SGC: 673226 galaxies, weights add up to 673226, expected 668171
+whole 7 BGS20 NGC: 744555 galaxies, in the mock's own list 741039; for 0.0047 of them there are too few
+whole 7 BGS20 SGC: 281966 galaxies, in the mock's own list 271176; for 0.0021 of them there are too few
+BGS20 NGC: 744555 galaxies, weights add up to 744555, expected 743129
+BGS20 SGC: 281966 galaxies, weights add up to 281966, expected 283097
+whole 7 BGS NGC: 223044 galaxies, in the mock's own list 228123; for 0.0138 of them there are too few
+whole 7 BGS SGC: 84399 galaxies, in the mock's own list 83495; for 0.0072 of them there are too few
+BGS NGC: 223044 galaxies, weights add up to 223044, expected 223646
+BGS SGC: 84399 galaxies, weights add up to 84399, expected 83743
+whole 6 ELG NGC: 977099 galaxies, in the mock's own list 995022; for 0.0000 of them there are too few
+whole 6 ELG SGC: 338516 galaxies, in the mock's own list 327126; for 0.0000 of them there are too few
+ELG NGC: 977099 galaxies, weights add up to 977099, expected 977703
+ELG SGC: 338516 galaxies, weights add up to 338516, expected 338152
+whole 7 LRG NGC: 1465188 galaxies, in the mock's own list 1496540; for 0.0117 of them there are too few
+whole 7 LRG NGC: 1465188 galaxies, in the mock's own list 1496540; for 0.0117 of them there are too few
+whole 7 LRG SGC: 673535 galaxies, in the mock's own list 666674; for 0.0019 of them there are too few
+whole 7 LRG SGC: 673535 galaxies, in the mock's own list 666674; for 0.0019 of them there are too few
+LRG NGC: 1465188 galaxies, weights add up to 1465188, expected 1470441
+LRG SGC: 673535 galaxies, weights add up to 673535, expected 667982
+LRG NGC: 1465188 galaxies, weights add up to 1465188, expected 1470441
+LRG SGC: 673535 galaxies, weights add up to 673535, expected 667982
+whole 7 ELG NGC: 978146 galaxies, in the mock's own list 995124; for 0.0000 of them there are too few
+whole 7 ELG SGC: 338819 galaxies, in the mock's own list 326529; for 0.0000 of them there are too few
+ELG NGC: 978146 galaxies, weights add up to 978146, expected 978422
+ELG SGC: 338819 galaxies, weights add up to 338819, expected 338925
+whole 8 BGS20 NGC: 752870 galaxies, in the mock's own list 748326; for 0.0043 of them there are too few
+whole 8 BGS20 SGC: 276574 galaxies, in the mock's own list 270609; for 0.0019 of them there are too few
+BGS20 NGC: 752870 galaxies, weights add up to 752870, expected 749378
+BGS20 SGC: 276574 galaxies, weights add up to 276574, expected 279986
+whole 8 BGS NGC: 224679 galaxies, in the mock's own list 229870; for 0.0142 of them there are too few
+whole 8 BGS SGC: 84944 galaxies, in the mock's own list 83842; for 0.0073 of them there are too few
+whole 7 LRG NGC: 1465188 galaxies, in the mock's own list 1496540; for 0.0117 of them there are too few
+BGS NGC: 224679 galaxies, weights add up to 224679, expected 224974
+BGS SGC: 84944 galaxies, weights add up to 84944, expected 84671
+whole 7 LRG SGC: 673535 galaxies, in the mock's own list 666674; for 0.0019 of them there are too few
+LRG NGC: 1465188 galaxies, weights add up to 1465188, expected 1470441
+LRG SGC: 673535 galaxies, weights add up to 673535, expected 667982
+whole 8 LRG NGC: 1459222 galaxies, in the mock's own list 1491207; for 0.0117 of them there are too few
+whole 8 LRG SGC: 670792 galaxies, in the mock's own list 665819; for 0.0020 of them there are too few
+LRG NGC: 1459222 galaxies, weights add up to 1459222, expected 1464010
+LRG SGC: 670792 galaxies, weights add up to 670792, expected 665767
+whole 8 LRG NGC: 1459222 galaxies, in the mock's own list 1491207; for 0.0117 of them there are too few
+whole 8 LRG SGC: 670792 galaxies, in the mock's own list 665819; for 0.0020 of them there are too few
+LRG NGC: 1459222 galaxies, weights add up to 1459222, expected 1464010
+LRG SGC: 670792 galaxies, weights add up to 670792, expected 665767
+whole 8 ELG NGC: 979284 galaxies, in the mock's own list 996834; for 0.0000 of them there are too few
+whole 8 ELG SGC: 339128 galaxies, in the mock's own list 326751; for 0.0000 of them there are too few
+ELG NGC: 979284 galaxies, weights add up to 979284, expected 979966
+ELG SGC: 339128 galaxies, weights add up to 339128, expected 338586
+whole 8 LRG NGC: 1459222 galaxies, in the mock's own list 1491207; for 0.0117 of them there are too few
+whole 8 LRG SGC: 670792 galaxies, in the mock's own list 665819; for 0.0020 of them there are too few
+LRG NGC: 1459222 galaxies, weights add up to 1459222, expected 1464010
+LRG SGC: 670792 galaxies, weights add up to 670792, expected 665767
+whole 9 BGS20 NGC: 748777 galaxies, in the mock's own list 745024; for 0.0046 of them there are too few
+whole 9 BGS20 SGC: 272531 galaxies, in the mock's own list 266078; for 0.0021 of them there are too few
+whole 9 BGS NGC: 224964 galaxies, in the mock's own list 229216; for 0.0143 of them there are too few
+whole 9 BGS SGC: 82677 galaxies, in the mock's own list 82216; for 0.0073 of them there are too few
+BGS20 NGC: 748777 galaxies, weights add up to 748777, expected 744061
+BGS20 SGC: 272531 galaxies, weights add up to 272531, expected 277758
+BGS NGC: 224964 galaxies, weights add up to 224964, expected 223989
+BGS SGC: 82677 galaxies, weights add up to 82677, expected 83712
+whole 9 LRG NGC: 1467437 galaxies, in the mock's own list 1496025; for 0.0117 of them there are too few
+whole 9 LRG SGC: 673609 galaxies, in the mock's own list 668991; for 0.0021 of them there are too few
+whole 9 LRG NGC: 1467437 galaxies, in the mock's own list 1496025; for 0.0117 of them there are too few
+whole 9 LRG SGC: 673609 galaxies, in the mock's own list 668991; for 0.0021 of them there are too few
+LRG NGC: 1467437 galaxies, weights add up to 1467437, expected 1473148
+LRG SGC: 673609 galaxies, weights add up to 673609, expected 667731
+LRG NGC: 1467437 galaxies, weights add up to 1467437, expected 1473148
+LRG SGC: 673609 galaxies, weights add up to 673609, expected 667731
+whole 9 LRG NGC: 1467437 galaxies, in the mock's own list 1496025; for 0.0117 of them there are too few
+whole 9 LRG SGC: 673609 galaxies, in the mock's own list 668991; for 0.0021 of them there are too few
+LRG NGC: 1467437 galaxies, weights add up to 1467437, expected 1473148
+LRG SGC: 673609 galaxies, weights add up to 673609, expected 667731
+whole 0 BGS NGC: 222913 galaxies, in the mock's own list 228539; for 0.0142 of them there are too few
+whole 0 BGS SGC: 84502 galaxies, in the mock's own list 83322; for 0.0071 of them there are too few
+whole 0 BGS20 NGC: 741734 galaxies, in the mock's own list 740370; for 0.0045 of them there are too few
+whole 9 ELG NGC: 974317 galaxies, in the mock's own list 992245; for 0.0000 of them there are too few
+whole 0 BGS20 SGC: 281823 galaxies, in the mock's own list 273343; for 0.0019 of them there are too few
+BGS NGC: 222913 galaxies, weights add up to 222913, expected 224198
+BGS SGC: 84502 galaxies, weights add up to 84502, expected 83348
+whole 9 ELG SGC: 338614 galaxies, in the mock's own list 325759; for 0.0000 of them there are too few
+BGS20 NGC: 741734 galaxies, weights add up to 741734, expected 742762
+BGS20 SGC: 281823 galaxies, weights add up to 281823, expected 280281
+ELG NGC: 974317 galaxies, weights add up to 974317, expected 975495
+ELG SGC: 338614 galaxies, weights add up to 338614, expected 337669
+whole 0 LRG NGC: 1456091 galaxies, in the mock's own list 1487585; for 0.0114 of them there are too few
+whole 0 LRG SGC: 670751 galaxies, in the mock's own list 667407; for 0.0019 of them there are too few
+whole 0 LRG NGC: 1456091 galaxies, in the mock's own list 1487585; for 0.0114 of them there are too few
+whole 0 LRG SGC: 670751 galaxies, in the mock's own list 667407; for 0.0019 of them there are too few
+LRG NGC: 1456091 galaxies, weights add up to 1456091, expected 1462650
+LRG SGC: 670751 galaxies, weights add up to 670751, expected 663988
+whole 0 LRG NGC: 1456091 galaxies, in the mock's own list 1487585; for 0.0114 of them there are too few
+whole 0 LRG SGC: 670751 galaxies, in the mock's own list 667407; for 0.0019 of them there are too few
+LRG NGC: 1456091 galaxies, weights add up to 1456091, expected 1462650
+LRG SGC: 670751 galaxies, weights add up to 670751, expected 663988
+LRG NGC: 1456091 galaxies, weights add up to 1456091, expected 1462650
+LRG SGC: 670751 galaxies, weights add up to 670751, expected 663988
+whole 1 BGS20 NGC: 749656 galaxies, in the mock's own list 744712; for 0.0047 of them there are too few
+whole 1 BGS20 SGC: 283326 galaxies, in the mock's own list 273014; for 0.0021 of them there are too few
+whole 0 ELG NGC: 978943 galaxies, in the mock's own list 996070; for 0.0000 of them there are too few
+BGS20 NGC: 749656 galaxies, weights add up to 749656, expected 749760
+BGS20 SGC: 283326 galaxies, weights add up to 283326, expected 283626
+whole 0 ELG SGC: 339841 galaxies, in the mock's own list 326996; for 0.0000 of them there are too few
+whole 1 BGS NGC: 225318 galaxies, in the mock's own list 230304; for 0.0140 of them there are too few
+whole 1 BGS SGC: 85236 galaxies, in the mock's own list 83736; for 0.0074 of them there are too few
+BGS NGC: 225318 galaxies, weights add up to 225318, expected 225107
+BGS SGC: 85236 galaxies, weights add up to 85236, expected 85468
+ELG NGC: 978943 galaxies, weights add up to 978943, expected 979892
+ELG SGC: 339841 galaxies, weights add up to 339841, expected 339317
+whole 1 LRG NGC: 1461019 galaxies, in the mock's own list 1489787; for 0.0116 of them there are too few
+whole 1 LRG SGC: 669869 galaxies, in the mock's own list 665388; for 0.0020 of them there are too few
+whole 1 LRG NGC: 1461019 galaxies, in the mock's own list 1489787; for 0.0116 of them there are too few
+LRG NGC: 1461019 galaxies, weights add up to 1461019, expected 1467412
+LRG SGC: 669869 galaxies, weights add up to 669869, expected 663204
+whole 1 LRG SGC: 669869 galaxies, in the mock's own list 665388; for 0.0020 of them there are too few
+LRG NGC: 1461019 galaxies, weights add up to 1461019, expected 1467412
+LRG SGC: 669869 galaxies, weights add up to 669869, expected 663204
+whole 1 LRG NGC: 1461019 galaxies, in the mock's own list 1489787; for 0.0116 of them there are too few
+whole 1 LRG SGC: 669869 galaxies, in the mock's own list 665388; for 0.0020 of them there are too few
+LRG NGC: 1461019 galaxies, weights add up to 1461019, expected 1467412
+LRG SGC: 669869 galaxies, weights add up to 669869, expected 663204
+whole 2 BGS20 NGC: 746178 galaxies, in the mock's own list 743528; for 0.0043 of them there are too few
+whole 2 BGS20 SGC: 275811 galaxies, in the mock's own list 269267; for 0.0019 of them there are too few
+BGS20 NGC: 746178 galaxies, weights add up to 746178, expected 745857
+BGS20 SGC: 275811 galaxies, weights add up to 275811, expected 276107
+whole 1 ELG NGC: 981719 galaxies, in the mock's own list 999235; for 0.0000 of them there are too few
+whole 1 ELG SGC: 338503 galaxies, in the mock's own list 326344; for 0.0000 of them there are too few
+ELG NGC: 981719 galaxies, weights add up to 981719, expected 981574
+ELG SGC: 338503 galaxies, weights add up to 338503, expected 339057
+whole 2 BGS NGC: 223240 galaxies, in the mock's own list 228344; for 0.0144 of them there are too few
+whole 2 BGS SGC: 85338 galaxies, in the mock's own list 84034; for 0.0080 of them there are too few
+BGS NGC: 223240 galaxies, weights add up to 223240, expected 224491
+BGS SGC: 85338 galaxies, weights add up to 85338, expected 84105
+whole 2 LRG NGC: 1468135 galaxies, in the mock's own list 1497390; for 0.0118 of them there are too few
+whole 2 LRG SGC: 672008 galaxies, in the mock's own list 666123; for 0.0020 of them there are too few
+whole 2 LRG NGC: 1468135 galaxies, in the mock's own list 1497390; for 0.0118 of them there are too few
+whole 2 LRG SGC: 672008 galaxies, in the mock's own list 666123; for 0.0020 of them there are too few
+LRG NGC: 1468135 galaxies, weights add up to 1468135, expected 1473481
+LRG SGC: 672008 galaxies, weights add up to 672008, expected 666390
+LRG NGC: 1468135 galaxies, weights add up to 1468135, expected 1473481
+LRG SGC: 672008 galaxies, weights add up to 672008, expected 666390
+whole 2 ELG NGC: 981346 galaxies, in the mock's own list 998279; for 0.0000 of them there are too few
+whole 2 ELG SGC: 340002 galaxies, in the mock's own list 328051; for 0.0000 of them there are too few
+whole 3 BGS20 NGC: 729977 galaxies, in the mock's own list 727839; for 0.0045 of them there are too few
+whole 3 BGS20 SGC: 275328 galaxies, in the mock's own list 268280; for 0.0019 of them there are too few
+BGS20 NGC: 729977 galaxies, weights add up to 729977, expected 732164
+ELG NGC: 981346 galaxies, weights add up to 981346, expected 981987
+BGS20 SGC: 275328 galaxies, weights add up to 275328, expected 272863
+ELG SGC: 340002 galaxies, weights add up to 340002, expected 339757
+whole 2 LRG NGC: 1468135 galaxies, in the mock's own list 1497390; for 0.0118 of them there are too few
+whole 2 LRG SGC: 672008 galaxies, in the mock's own list 666123; for 0.0020 of them there are too few
+LRG NGC: 1468135 galaxies, weights add up to 1468135, expected 1473481
+LRG SGC: 672008 galaxies, weights add up to 672008, expected 666390
+whole 3 BGS NGC: 224957 galaxies, in the mock's own list 229861; for 0.0145 of them there are too few
+whole 3 BGS SGC: 85090 galaxies, in the mock's own list 84089; for 0.0075 of them there are too few
+BGS NGC: 224957 galaxies, weights add up to 224957, expected 225754
+BGS SGC: 85090 galaxies, weights add up to 85090, expected 84373
+whole 3 LRG NGC: 1455250 galaxies, in the mock's own list 1487176; for 0.0114 of them there are too few
+whole 3 LRG SGC: 672425 galaxies, in the mock's own list 667566; for 0.0019 of them there are too few
+LRG NGC: 1455250 galaxies, weights add up to 1455250, expected 1463956
+LRG SGC: 672425 galaxies, weights add up to 672425, expected 663508
+whole 3 LRG NGC: 1455250 galaxies, in the mock's own list 1487176; for 0.0114 of them there are too few
+whole 3 LRG SGC: 672425 galaxies, in the mock's own list 667566; for 0.0019 of them there are too few
+whole 4 BGS20 NGC: 739103 galaxies, in the mock's own list 733474; for 0.0045 of them there are too few
+whole 3 LRG NGC: 1455250 galaxies, in the mock's own list 1487176; for 0.0114 of them there are too few
+whole 4 BGS20 SGC: 280545 galaxies, in the mock's own list 272768; for 0.0021 of them there are too few
+whole 3 LRG SGC: 672425 galaxies, in the mock's own list 667566; for 0.0019 of them there are too few
+BGS20 NGC: 739103 galaxies, weights add up to 739103, expected 740972
+BGS20 SGC: 280545 galaxies, weights add up to 280545, expected 278708
+LRG NGC: 1455250 galaxies, weights add up to 1455250, expected 1463956
+LRG SGC: 672425 galaxies, weights add up to 672425, expected 663508
+LRG NGC: 1455250 galaxies, weights add up to 1455250, expected 1463956
+LRG SGC: 672425 galaxies, weights add up to 672425, expected 663508
+whole 3 ELG NGC: 978218 galaxies, in the mock's own list 998158; for 0.0000 of them there are too few
+whole 3 ELG SGC: 338212 galaxies, in the mock's own list 326889; for 0.0000 of them there are too few
+ELG NGC: 978218 galaxies, weights add up to 978218, expected 979368
+ELG SGC: 338212 galaxies, weights add up to 338212, expected 337340
+whole 4 BGS NGC: 224188 galaxies, in the mock's own list 228677; for 0.0141 of them there are too few
+whole 4 BGS SGC: 83259 galaxies, in the mock's own list 82507; for 0.0069 of them there are too few
+BGS NGC: 224188 galaxies, weights add up to 224188, expected 224271
+BGS SGC: 83259 galaxies, weights add up to 83259, expected 83143
+whole 4 LRG NGC: 1464446 galaxies, in the mock's own list 1495498; for 0.0117 of them there are too few
+whole 4 LRG SGC: 671516 galaxies, in the mock's own list 665879; for 0.0021 of them there are too few
+whole 4 LRG NGC: 1464446 galaxies, in the mock's own list 1495498; for 0.0117 of them there are too few
+whole 4 LRG SGC: 671516 galaxies, in the mock's own list 665879; for 0.0021 of them there are too few
+LRG NGC: 1464446 galaxies, weights add up to 1464446, expected 1468151
+LRG SGC: 671516 galaxies, weights add up to 671516, expected 667548
+LRG NGC: 1464446 galaxies, weights add up to 1464446, expected 1468151
+LRG SGC: 671516 galaxies, weights add up to 671516, expected 667548
+whole 4 LRG NGC: 1464446 galaxies, in the mock's own list 1495498; for 0.0117 of them there are too few
+whole 4 LRG SGC: 671516 galaxies, in the mock's own list 665879; for 0.0021 of them there are too few
+LRG NGC: 1464446 galaxies, weights add up to 1464446, expected 1468151
+LRG SGC: 671516 galaxies, weights add up to 671516, expected 667548
+whole 5 BGS20 NGC: 739286 galaxies, in the mock's own list 736831; for 0.0044 of them there are too few
+whole 5 BGS20 SGC: 290270 galaxies, in the mock's own list 281026; for 0.0019 of them there are too few
+whole 5 BGS NGC: 224887 galaxies, in the mock's own list 229897; for 0.0141 of them there are too few
+whole 5 BGS SGC: 84725 galaxies, in the mock's own list 83238; for 0.0071 of them there are too few
+BGS20 NGC: 739286 galaxies, weights add up to 739286, expected 744871
+BGS20 SGC: 290270 galaxies, weights add up to 290270, expected 284764
+BGS NGC: 224887 galaxies, weights add up to 224887, expected 225534
+BGS SGC: 84725 galaxies, weights add up to 84725, expected 84140
+whole 4 ELG NGC: 978151 galaxies, in the mock's own list 996500; for 0.0000 of them there are too few
+whole 4 ELG SGC: 339344 galaxies, in the mock's own list 327483; for 0.0000 of them there are too few
+ELG NGC: 978151 galaxies, weights add up to 978151, expected 978594
+ELG SGC: 339344 galaxies, weights add up to 339344, expected 339287
+whole 5 LRG NGC: 1462324 galaxies, in the mock's own list 1494461; for 0.0117 of them there are too few
+whole 5 LRG SGC: 673383 galaxies, in the mock's own list 666974; for 0.0020 of them there are too few
+LRG NGC: 1462324 galaxies, weights add up to 1462324, expected 1467519
+LRG SGC: 673383 galaxies, weights add up to 673383, expected 668051
+whole 5 LRG NGC: 1462324 galaxies, in the mock's own list 1494461; for 0.0117 of them there are too few
+whole 5 LRG SGC: 673383 galaxies, in the mock's own list 666974; for 0.0020 of them there are too few
+LRG NGC: 1462324 galaxies, weights add up to 1462324, expected 1467519
+LRG SGC: 673383 galaxies, weights add up to 673383, expected 668051
+whole 6 BGS20 NGC: 749956 galaxies, in the mock's own list 746435; for 0.0044 of them there are too few
+whole 6 BGS20 SGC: 279803 galaxies, in the mock's own list 271742; for 0.0020 of them there are too few
+whole 6 BGS NGC: 223048 galaxies, in the mock's own list 228052; for 0.0143 of them there are too few
+whole 6 BGS SGC: 83635 galaxies, in the mock's own list 82751; for 0.0076 of them there are too few
+whole 5 LRG NGC: 1462324 galaxies, in the mock's own list 1494461; for 0.0117 of them there are too few
+whole 5 LRG SGC: 673383 galaxies, in the mock's own list 666974; for 0.0020 of them there are too few
+BGS NGC: 223048 galaxies, weights add up to 223048, expected 223434
+BGS SGC: 83635 galaxies, weights add up to 83635, expected 83203
+BGS20 NGC: 749956 galaxies, weights add up to 749956, expected 748554
+BGS20 SGC: 279803 galaxies, weights add up to 279803, expected 281441
+LRG NGC: 1462324 galaxies, weights add up to 1462324, expected 1467519
+LRG SGC: 673383 galaxies, weights add up to 673383, expected 668051
+whole 6 LRG NGC: 1464700 galaxies, in the mock's own list 1497286; for 0.0117 of them there are too few
+whole 6 LRG SGC: 673123 galaxies, in the mock's own list 666899; for 0.0019 of them there are too few
+whole 5 ELG NGC: 980073 galaxies, in the mock's own list 996212; for 0.0000 of them there are too few
+whole 5 ELG SGC: 339241 galaxies, in the mock's own list 326891; for 0.0000 of them there are too few
+ELG NGC: 980073 galaxies, weights add up to 980073, expected 980309
+ELG SGC: 339241 galaxies, weights add up to 339241, expected 339243
+LRG NGC: 1464700 galaxies, weights add up to 1464700, expected 1469697
+LRG SGC: 673123 galaxies, weights add up to 673123, expected 667913
+whole 6 LRG NGC: 1464700 galaxies, in the mock's own list 1497286; for 0.0117 of them there are too few
+whole 6 LRG SGC: 673123 galaxies, in the mock's own list 666899; for 0.0019 of them there are too few
+LRG NGC: 1464700 galaxies, weights add up to 1464700, expected 1469697
+LRG SGC: 673123 galaxies, weights add up to 673123, expected 667913
+whole 7 BGS20 NGC: 744108 galaxies, in the mock's own list 741039; for 0.0047 of them there are too few
+whole 7 BGS20 SGC: 282254 galaxies, in the mock's own list 271176; for 0.0021 of them there are too few
+whole 6 ELG NGC: 978570 galaxies, in the mock's own list 995022; for 0.0000 of them there are too few
+whole 6 ELG SGC: 338324 galaxies, in the mock's own list 327126; for 0.0000 of them there are too few
+BGS20 NGC: 744108 galaxies, weights add up to 744108, expected 743289
+BGS20 SGC: 282254 galaxies, weights add up to 282254, expected 282814
+ELG NGC: 978570 galaxies, weights add up to 978570, expected 978786
+ELG SGC: 338324 galaxies, weights add up to 338324, expected 338504
+whole 6 LRG NGC: 1464700 galaxies, in the mock's own list 1497286; for 0.0117 of them there are too few
+whole 6 LRG SGC: 673123 galaxies, in the mock's own list 666899; for 0.0019 of them there are too few
+whole 7 BGS NGC: 222695 galaxies, in the mock's own list 228123; for 0.0138 of them there are too few
+whole 7 BGS SGC: 84457 galaxies, in the mock's own list 83495; for 0.0072 of them there are too few
+BGS NGC: 222695 galaxies, weights add up to 222695, expected 223440
+BGS SGC: 84457 galaxies, weights add up to 84457, expected 83661
+LRG NGC: 1464700 galaxies, weights add up to 1464700, expected 1469697
+LRG SGC: 673123 galaxies, weights add up to 673123, expected 667913
+whole 7 LRG NGC: 1465623 galaxies, in the mock's own list 1496540; for 0.0117 of them there are too few
+whole 7 LRG NGC: 1465623 galaxies, in the mock's own list 1496540; for 0.0117 of them there are too few
+whole 7 LRG SGC: 673028 galaxies, in the mock's own list 666674; for 0.0019 of them there are too few
+whole 7 LRG SGC: 673028 galaxies, in the mock's own list 666674; for 0.0019 of them there are too few
+LRG NGC: 1465623 galaxies, weights add up to 1465623, expected 1470560
+LRG SGC: 673028 galaxies, weights add up to 673028, expected 667798
+LRG NGC: 1465623 galaxies, weights add up to 1465623, expected 1470560
+LRG SGC: 673028 galaxies, weights add up to 673028, expected 667798
+whole 8 BGS20 NGC: 752852 galaxies, in the mock's own list 748326; for 0.0043 of them there are too few
+whole 8 BGS20 SGC: 276343 galaxies, in the mock's own list 270609; for 0.0019 of them there are too few
+whole 7 LRG NGC: 1465623 galaxies, in the mock's own list 1496540; for 0.0117 of them there are too few
+whole 7 LRG SGC: 673028 galaxies, in the mock's own list 666674; for 0.0019 of them there are too few
+BGS20 NGC: 752852 galaxies, weights add up to 752852, expected 749189
+whole 8 BGS NGC: 225035 galaxies, in the mock's own list 229870; for 0.0142 of them there are too few
+BGS20 SGC: 276343 galaxies, weights add up to 276343, expected 279888
+whole 8 BGS SGC: 84984 galaxies, in the mock's own list 83842; for 0.0073 of them there are too few
+BGS NGC: 225035 galaxies, weights add up to 225035, expected 225272
+BGS SGC: 84984 galaxies, weights add up to 84984, expected 84753
+LRG NGC: 1465623 galaxies, weights add up to 1465623, expected 1470560
+LRG SGC: 673028 galaxies, weights add up to 673028, expected 667798
+whole 8 LRG NGC: 1457874 galaxies, in the mock's own list 1491207; for 0.0117 of them there are too few
+whole 8 LRG SGC: 671510 galaxies, in the mock's own list 665819; for 0.0020 of them there are too few
+whole 7 ELG NGC: 978551 galaxies, in the mock's own list 995124; for 0.0000 of them there are too few
+whole 7 ELG SGC: 338750 galaxies, in the mock's own list 326529; for 0.0000 of them there are too few
+LRG NGC: 1457874 galaxies, weights add up to 1457874, expected 1463265
+ELG NGC: 978551 galaxies, weights add up to 978551, expected 978786
+ELG SGC: 338750 galaxies, weights add up to 338750, expected 338811
+LRG SGC: 671510 galaxies, weights add up to 671510, expected 665879
+whole 8 LRG NGC: 1457874 galaxies, in the mock's own list 1491207; for 0.0117 of them there are too few
+whole 8 LRG SGC: 671510 galaxies, in the mock's own list 665819; for 0.0020 of them there are too few
+LRG NGC: 1457874 galaxies, weights add up to 1457874, expected 1463265
+LRG SGC: 671510 galaxies, weights add up to 671510, expected 665879
+whole 8 LRG NGC: 1457874 galaxies, in the mock's own list 1491207; for 0.0117 of them there are too few
+whole 8 LRG SGC: 671510 galaxies, in the mock's own list 665819; for 0.0020 of them there are too few
+LRG NGC: 1457874 galaxies, weights add up to 1457874, expected 1463265
+LRG SGC: 671510 galaxies, weights add up to 671510, expected 665879
+whole 9 BGS NGC: 224572 galaxies, in the mock's own list 229216; for 0.0143 of them there are too few
+whole 9 BGS SGC: 82922 galaxies, in the mock's own list 82216; for 0.0073 of them there are too few
+whole 9 BGS20 NGC: 749967 galaxies, in the mock's own list 745024; for 0.0046 of them there are too few
+whole 9 BGS20 SGC: 271946 galaxies, in the mock's own list 266078; for 0.0021 of them there are too few
+BGS NGC: 224572 galaxies, weights add up to 224572, expected 223826
+BGS SGC: 82922 galaxies, weights add up to 82922, expected 83729
+BGS20 NGC: 749967 galaxies, weights add up to 749967, expected 744690
+BGS20 SGC: 271946 galaxies, weights add up to 271946, expected 277701
+whole 8 ELG NGC: 980139 galaxies, in the mock's own list 996834; for 0.0000 of them there are too few
+whole 8 ELG SGC: 338293 galaxies, in the mock's own list 326751; for 0.0000 of them there are too few
+ELG NGC: 980139 galaxies, weights add up to 980139, expected 979775
+ELG SGC: 338293 galaxies, weights add up to 338293, expected 338770
+whole 9 LRG NGC: 1465891 galaxies, in the mock's own list 1496025; for 0.0117 of them there are too few
+whole 9 LRG SGC: 675120 galaxies, in the mock's own list 668991; for 0.0021 of them there are too few
+LRG NGC: 1465891 galaxies, weights add up to 1465891, expected 1472699
+whole 9 LRG NGC: 1465891 galaxies, in the mock's own list 1496025; for 0.0117 of them there are too few
+LRG SGC: 675120 galaxies, weights add up to 675120, expected 668146
+whole 9 LRG SGC: 675120 galaxies, in the mock's own list 668991; for 0.0021 of them there are too few
+whole 9 LRG NGC: 1465891 galaxies, in the mock's own list 1496025; for 0.0117 of them there are too few
+LRG NGC: 1465891 galaxies, weights add up to 1465891, expected 1472699
+LRG SGC: 675120 galaxies, weights add up to 675120, expected 668146
+whole 9 LRG SGC: 675120 galaxies, in the mock's own list 668991; for 0.0021 of them there are too few
+LRG NGC: 1465891 galaxies, weights add up to 1465891, expected 1472699
+LRG SGC: 675120 galaxies, weights add up to 675120, expected 668146
+whole 9 ELG NGC: 971779 galaxies, in the mock's own list 992245; for 0.0000 of them there are too few
+whole 9 ELG SGC: 337885 galaxies, in the mock's own list 325759; for 0.0000 of them there are too few
+ELG NGC: 971779 galaxies, weights add up to 971779, expected 973101
+ELG SGC: 337885 galaxies, weights add up to 337885, expected 336788
+SDSS     lensing at the galaxies over the simulations: planck 0.432 ± 0.737, l 40-100 0.44, l 100-200 0.53, l 200-400 -4.03, act 1.250 ± 1.314, l 40-100 1.52, l 100-200 0.83, l 200-400 0.56 | both, as if independent, 0.628 ± 0.643; noise of the simulations 0.082
+BGS20    lensing at the galaxies over the simulations: planck 1.347 ± 0.187, l 40-100 1.60, l 100-200 1.13, l 200-400 0.58, act 1.293 ± 0.286, l 40-100 1.72, l 100-200 1.06, l 200-400 0.83 | both, as if independent, 1.331 ± 0.157; noise of the simulations 0.024
+BGS      lensing at the galaxies over the simulations: planck 1.027 ± 0.119, l 40-100 1.09, l 100-200 0.92, l 200-400 0.94, act 0.982 ± 0.168, l 40-100 1.01, l 100-200 0.80, l 200-400 1.36 | both, as if independent, 1.012 ± 0.097; noise of the simulations 0.013
+BOSS1    lensing at the galaxies over the simulations: planck 0.864 ± 0.077, l 40-100 0.60, l 100-200 0.88, l 200-400 1.24, act 0.964 ± 0.100, l 40-100 0.78, l 100-200 1.00, l 200-400 1.18 | both, as if independent, 0.901 ± 0.061; noise of the simulations 0.005
+BOSS2    lensing at the galaxies over the simulations: planck 0.999 ± 0.077, l 40-100 0.78, l 100-200 1.08, l 200-400 1.07, act 0.777 ± 0.103, l 40-100 0.55, l 100-200 0.80, l 200-400 0.96 | both, as if independent, 0.920 ± 0.061; noise of the simulations 0.006
+LRG1     lensing at the galaxies over the simulations: planck 0.973 ± 0.089, l 40-100 0.69, l 100-200 1.03, l 200-400 1.20, act 0.856 ± 0.108, l 40-100 0.52, l 100-200 1.14, l 200-400 0.90 | both, as if independent, 0.926 ± 0.068; noise of the simulations 0.008
+LRG2     lensing at the galaxies over the simulations: planck 0.880 ± 0.076, l 40-100 0.95, l 100-200 0.63, l 200-400 1.11, act 1.051 ± 0.092, l 40-100 0.93, l 100-200 0.76, l 200-400 1.53 | both, as if independent, 0.949 ± 0.059; noise of the simulations 0.006
+LRG+ELG  lensing at the galaxies over the simulations: planck 0.992 ± 0.076, l 40-100 1.02, l 100-200 1.03, l 200-400 0.87, act 1.086 ± 0.093, l 40-100 0.89, l 100-200 1.34, l 200-400 0.94 | both, as if independent, 1.030 ± 0.059; noise of the simulations 0.006

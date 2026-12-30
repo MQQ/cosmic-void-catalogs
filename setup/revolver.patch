@@ -1,0 +1,31 @@
+--- a/Makefile
++++ b/Makefile
+@@ -11,7 +11,7 @@
+ 	make -C qhull/src
+ 
+ voboz:
+-	make -C src all
++	make -C src all_nompi
+ 
+ fastmodules:
+ 	python python_tools/setup.py build_ext --inplace
+--- a/python_tools/voxelvoids.py
++++ b/python_tools/voxelvoids.py
+@@ -253,7 +253,7 @@
+         zonefile = raw_dir + self.handle + ".zone"
+         with open(zonefile, 'r') as F:
+             hierarchy = F.readlines()
+-        hierarchy = np.asarray(hierarchy, dtype=str)
++        hierarchy = np.asarray(hierarchy, dtype=object)
+ 
+         # remove voids that: a) don't meet minimum density cut, b) are edge voids, or c) lie in a masked voxel
+         select = np.zeros(rawdata.shape[0], dtype='int')
+@@ -379,7 +379,7 @@
+         zonefile = raw_dir + self.handle + "c.zone"
+         with open(zonefile, 'r') as F:
+             hierarchy = F.readlines()
+-        hierarchy = np.asarray(hierarchy, dtype=str)
++        hierarchy = np.asarray(hierarchy, dtype=object)
+ 
+         nvox = self.nbins ** 3
+         # masked_vox = np.arange(nvox)[self.mask_cut]

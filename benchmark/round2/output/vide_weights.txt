@@ -1,0 +1,5 @@
+reference 2152 voids; completeness from 0.5 to 0.9921875
+no weights                                    1859 voids, right within 15 Mpc/h 0.622; where completeness is below 0.8:   526 voids, right 0.420; void density there / elsewhere 1.03
+volume x completeness (weight file = 1/w)     1904 voids, right within 15 Mpc/h 0.595; where completeness is below 0.8:   544 voids, right 0.447; void density there / elsewhere 1.04
+volume / completeness (weight file = w)       1915 voids, right within 15 Mpc/h 0.549; where completeness is below 0.8:   603 voids, right 0.347; void density there / elsewhere 1.20
+reference: void density where completeness is below 0.8, per kept galaxy, against elsewhere 1.42

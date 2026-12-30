@@ -1,0 +1,64 @@
+SDSS NGC: 72593 galaxies, weights add up to 79788, expected 79787
+SDSS SGC: 7912 galaxies, weights add up to 8604, expected 8604
+BGS20 NGC: 740370 galaxies, weights add up to 749601, expected 750000
+BGS20 SGC: 273343 galaxies, weights add up to 282878, expected 281978
+BGS NGC: 228539 galaxies, weights add up to 234318, expected 234895
+BGS SGC: 83322 galaxies, weights add up to 87751, expected 87241
+LRG NGC: 1487585 galaxies, weights add up to 1481999, expected 1482890
+LRG SGC: 667407 galaxies, weights add up to 672992, expected 671912
+ELG NGC: 996070 galaxies, weights add up to 988573, expected 988094
+ELG SGC: 326996 galaxies, weights add up to 337027, expected 337942
+SDSS NGC: 75895 galaxies, weights add up to 83407, expected 83407
+SDSS SGC: 8618 galaxies, weights add up to 9325, expected 9325
+BGS20 NGC: 744712 galaxies, weights add up to 753158, expected 752376
+BGS20 SGC: 273014 galaxies, weights add up to 282007, expected 283193
+BGS NGC: 230304 galaxies, weights add up to 235692, expected 235055
+BGS SGC: 83736 galaxies, weights add up to 88122, expected 88756
+LRG NGC: 1489787 galaxies, weights add up to 1484947, expected 1484464
+LRG SGC: 665388 galaxies, weights add up to 670228, expected 670474
+ELG NGC: 999235 galaxies, weights add up to 991538, expected 989672
+ELG SGC: 326344 galaxies, weights add up to 335771, expected 337961
+SDSS NGC: 76057 galaxies, weights add up to 83651, expected 83650
+SDSS SGC: 8411 galaxies, weights add up to 9111, expected 9111
+BGS20 NGC: 743528 galaxies, weights add up to 753449, expected 752446
+BGS20 SGC: 269267 galaxies, weights add up to 277780, expected 278717
+BGS NGC: 228344 galaxies, weights add up to 234318, expected 234458
+BGS SGC: 84034 galaxies, weights add up to 88021, expected 87858
+LRG NGC: 1497390 galaxies, weights add up to 1491380, expected 1489919
+LRG SGC: 666123 galaxies, weights add up to 672133, expected 673317
+ELG NGC: 998279 galaxies, weights add up to 992122, expected 990501
+ELG SGC: 328051 galaxies, weights add up to 336641, expected 338654
+SDSS NGC: 73011 galaxies, weights add up to 80226, expected 80226
+SDSS SGC: 9233 galaxies, weights add up to 10035, expected 10035
+BGS20 NGC: 727839 galaxies, weights add up to 736665, expected 738947
+BGS20 SGC: 268280 galaxies, weights add up to 277846, expected 275396
+BGS NGC: 229861 galaxies, weights add up to 235496, expected 235823
+BGS SGC: 84089 galaxies, weights add up to 88372, expected 88106
+LRG NGC: 1487176 galaxies, weights add up to 1480319, expected 1483079
+LRG SGC: 667566 galaxies, weights add up to 674423, expected 671428
+ELG NGC: 998158 galaxies, weights add up to 990570, expected 989823
+ELG SGC: 326889 galaxies, weights add up to 336289, expected 337325
+SDSS     large smoothed over 5.6 Mpc/h:    628 low points of the matter,    536 voids | found, by depth of the matter, from the deepest: 0%-1%:   -  1%-5%:   -  5%-10%: 0.59 10%-25%: 0.60 25%-50%: 0.59 50%-100%: 0.58 | by chance 0.00
+                our voids with a low point of the matter within one smoothing length: 0.627 (by chance 0.000), within half: 0.377 (0.000); with a chance of being empty above .8: 0.709, below .4: 0.465 | distance of these, median 0.42 smoothing lengths = 2.4 Mpc/h, 90% within 0.81
+SDSS     small smoothed over 3.4 Mpc/h:   2165 low points of the matter,   2280 voids | found, by depth of the matter, from the deepest: 0%-1%:   -  1%-5%: 0.23 5%-10%: 0.28 10%-25%: 0.31 25%-50%: 0.34 50%-100%: 0.37 | by chance 0.00
+                our voids with a low point of the matter within one smoothing length: 0.329 (by chance 0.002), within half: 0.093 (0.000); with a chance of being empty above .8: 0.241, below .4: 0.365 | distance of these, median 0.65 smoothing lengths = 2.2 Mpc/h, 90% within 0.93
+BGS20    large smoothed over 6.6 Mpc/h:  11943 low points of the matter,  10688 voids | found, by depth of the matter, from the deepest: 0%-1%: 0.67 1%-5%: 0.69 5%-10%: 0.68 10%-25%: 0.67 25%-50%: 0.64 50%-100%: 0.57 | by chance 0.01
+                our voids with a low point of the matter within one smoothing length: 0.648 (by chance 0.012), within half: 0.379 (0.002); with a chance of being empty above .8: 0.730, below .4: 0.478 | distance of these, median 0.44 smoothing lengths = 2.9 Mpc/h, 90% within 0.81
+BGS20    small smoothed over 3.9 Mpc/h:  43399 low points of the matter,  44327 voids | found, by depth of the matter, from the deepest: 0%-1%: 0.33 1%-5%: 0.34 5%-10%: 0.36 10%-25%: 0.37 25%-50%: 0.38 50%-100%: 0.39 | by chance 0.01
+                our voids with a low point of the matter within one smoothing length: 0.367 (by chance 0.011), within half: 0.128 (0.002); with a chance of being empty above .8: 0.342, below .4: 0.377 | distance of these, median 0.61 smoothing lengths = 2.4 Mpc/h, 90% within 0.91
+BGS      large smoothed over 15.4 Mpc/h:   3881 low points of the matter,   3372 voids | found, by depth of the matter, from the deepest: 0%-1%: 0.85 1%-5%: 0.73 5%-10%: 0.72 10%-25%: 0.65 25%-50%: 0.60 50%-100%: 0.51 | by chance 0.02
+                our voids with a low point of the matter within one smoothing length: 0.630 (by chance 0.021), within half: 0.360 (0.002); with a chance of being empty above .8: 0.724, below .4: 0.424 | distance of these, median 0.45 smoothing lengths = 7.0 Mpc/h, 90% within 0.81
+BGS      small smoothed over 9.2 Mpc/h:  15415 low points of the matter,  14317 voids | found, by depth of the matter, from the deepest: 0%-1%: 0.49 1%-5%: 0.47 5%-10%: 0.47 10%-25%: 0.44 25%-50%: 0.43 50%-100%: 0.37 | by chance 0.02
+                our voids with a low point of the matter within one smoothing length: 0.429 (by chance 0.020), within half: 0.161 (0.002); with a chance of being empty above .8: 0.459, below .4: 0.383 | distance of these, median 0.59 smoothing lengths = 5.4 Mpc/h, 90% within 0.90
+LRG1     large smoothed over 15.9 Mpc/h:   7683 low points of the matter,   7341 voids | found, by depth of the matter, from the deepest: 0%-1%: 0.70 1%-5%: 0.71 5%-10%: 0.65 10%-25%: 0.64 25%-50%: 0.60 50%-100%: 0.47 | by chance 0.02
+                our voids with a low point of the matter within one smoothing length: 0.580 (by chance 0.026), within half: 0.319 (0.002); with a chance of being empty above .8: 0.703, below .4: 0.343 | distance of these, median 0.47 smoothing lengths = 7.4 Mpc/h, 90% within 0.83
+LRG1     small smoothed over 9.5 Mpc/h:  28901 low points of the matter,  31081 voids | found, by depth of the matter, from the deepest: 0%-1%: 0.44 1%-5%: 0.46 5%-10%: 0.44 10%-25%: 0.42 25%-50%: 0.40 50%-100%: 0.36 | by chance 0.02
+                our voids with a low point of the matter within one smoothing length: 0.374 (by chance 0.019), within half: 0.134 (0.003); with a chance of being empty above .8: 0.430, below .4: 0.324 | distance of these, median 0.60 smoothing lengths = 5.7 Mpc/h, 90% within 0.91
+LRG2     large smoothed over 16.0 Mpc/h:  12832 low points of the matter,  13137 voids | found, by depth of the matter, from the deepest: 0%-1%: 0.70 1%-5%: 0.73 5%-10%: 0.66 10%-25%: 0.64 25%-50%: 0.59 50%-100%: 0.48 | by chance 0.02
+                our voids with a low point of the matter within one smoothing length: 0.570 (by chance 0.021), within half: 0.292 (0.003); with a chance of being empty above .8: 0.713, below .4: 0.347 | distance of these, median 0.49 smoothing lengths = 7.9 Mpc/h, 90% within 0.84
+LRG2     small smoothed over 9.6 Mpc/h:  48458 low points of the matter,  55274 voids | found, by depth of the matter, from the deepest: 0%-1%: 0.44 1%-5%: 0.45 5%-10%: 0.44 10%-25%: 0.40 25%-50%: 0.39 50%-100%: 0.33 | by chance 0.02
+                our voids with a low point of the matter within one smoothing length: 0.354 (by chance 0.019), within half: 0.120 (0.002); with a chance of being empty above .8: 0.420, below .4: 0.306 | distance of these, median 0.62 smoothing lengths = 5.9 Mpc/h, 90% within 0.92
+LRG+ELG  large smoothed over 15.2 Mpc/h:  34121 low points of the matter,  36456 voids | found, by depth of the matter, from the deepest: 0%-1%: 0.65 1%-5%: 0.59 5%-10%: 0.55 10%-25%: 0.53 25%-50%: 0.47 50%-100%: 0.38 | by chance 0.03
+                our voids with a low point of the matter within one smoothing length: 0.427 (by chance 0.024), within half: 0.179 (0.003); with a chance of being empty above .8: 0.648, below .4: 0.213 | distance of these, median 0.56 smoothing lengths = 8.5 Mpc/h, 90% within 0.89
+LRG+ELG  small smoothed over 9.1 Mpc/h: 127365 low points of the matter, 157526 voids | found, by depth of the matter, from the deepest: 0%-1%: 0.44 1%-5%: 0.37 5%-10%: 0.36 10%-25%: 0.34 25%-50%: 0.31 50%-100%: 0.26 | by chance 0.02
+                our voids with a low point of the matter within one smoothing length: 0.255 (by chance 0.019), within half: 0.074 (0.002); with a chance of being empty above .8: 0.398, below .4: 0.204 | distance of these, median 0.65 smoothing lengths = 6.0 Mpc/h, 90% within 0.93

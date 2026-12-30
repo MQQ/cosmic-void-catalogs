@@ -1,0 +1,675 @@
+--- SDSS, z = 0.08, main: b ± 0.402, e ± 0.0415, 25 fast mocks, 24 simulations
+  the simulations themselves (r00): b 1.007 ± 0.074, e -0.0009 ± 0.0124, w +0.0012 ± 0.0132, a +0.0009 ± 0.0085, h +0.04 ± 0.03 | scatter of one: 0.246, 0.0620
+  -slow   b 0.761 ± 0.015, e +0.0045 ± 0.0012, w +0.0033 ± 0.0015, a +0.0003 ± 0.0020, h +0.01 ± 0.01 (should be b 0.80, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.765, e +0.0039
+  -fast   b 1.161 ± 0.013, e +0.0045 ± 0.0013, w +0.0033 ± 0.0033, a +0.0003 ± 0.0024, h +0.01 ± 0.01 (should be b 1.20, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.164, e +0.0044
+  -weak   b 1.000 ± 0.046, e -0.0000 ± 0.0033, w +0.1000 ± 0.0089, a +0.0000 ± 0.0072, h +0.00 ± 0.02 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.988, e +0.0015
+  -hot    b 1.209 ± 0.019, e +0.0112 ± 0.0018, w -0.0059 ± 0.0044, a -0.0185 ± 0.0051, h +0.48 ± 0.02 (should be b 1.21, e +0.0112, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.209, e +0.0116
+  +flat   b 1.003 ± 0.017, e -0.0532 ± 0.0007, w +0.0022 ± 0.0025, a +0.0037 ± 0.0024, h -0.01 ± 0.01 (should be b 1.00, e -0.0500, a -0.0109)   against the same 24 simulations unchanged. With bent answers: b 1.003, e -0.0528
+  +tall   b 1.003 ± 0.010, e +0.0468 ± 0.0013, w +0.0022 ± 0.0014, a +0.0037 ± 0.0021, h -0.01 ± 0.01 (should be b 1.00, e +0.0500, a +0.0111)   against the same 24 simulations unchanged. With bent answers: b 1.004, e +0.0475
+  +near   b 1.004 ± 0.005, e +0.0006 ± 0.0007, w +0.0035 ± 0.0010, a -0.0280 ± 0.0007, h -0.02 ± 0.01 (should be b 1.00, e +0.0000, a -0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.002, e +0.0009
+  +wide   b 1.004 ± 0.012, e +0.0006 ± 0.0009, w +0.0035 ± 0.0025, a +0.0320 ± 0.0018, h -0.02 ± 0.01 (should be b 1.00, e +0.0000, a +0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.003, e +0.0006
+  +low    b 1.000 ± 0.007, e +0.0032 ± 0.0006, w +0.0015 ± 0.0010, a +0.0029 ± 0.0007, h -0.01 ± 0.00 (should be b 1.00, e +0.0027, a +0.0027)   against the same 24 simulations unchanged. With bent answers: b 0.999, e +0.0033
+  +high   b 1.001 ± 0.003, e -0.0044 ± 0.0003, w -0.0011 ± 0.0006, a -0.0026 ± 0.0003, h -0.00 ± 0.00 (should be b 1.00, e -0.0032, a -0.0032)   against the same 24 simulations unchanged. With bent answers: b 0.998, e -0.0042
+  the recipe r01 read with r00: b 0.987 ± 0.024, e -0.0032 ± 0.0021, w -0.0084 ± 0.0038, a -0.0001 ± 0.0038, h +0.01 ± 0.02, what is left 0.1
+  the recipe r02 read with r00: b 0.995 ± 0.040, e -0.0043 ± 0.0024, w +0.0240 ± 0.0055, a +0.0038 ± 0.0055, h +0.00 ± 0.03, what is left 0.1
+  the recipe r03 read with r00: b 1.004 ± 0.042, e -0.0003 ± 0.0010, w -0.0067 ± 0.0042, a +0.0058 ± 0.0053, h +0.04 ± 0.02, what is left 0.1
+  the recipe r04 read with r00: b 0.988 ± 0.026, e +0.0006 ± 0.0022, w +0.0073 ± 0.0040, a -0.0038 ± 0.0034, h -0.04 ± 0.01, what is left 0.1
+  the recipe r05 read with r00: b 1.018 ± 0.041, e -0.0028 ± 0.0015, w -0.0132 ± 0.0057, a +0.0075 ± 0.0062, h +0.08 ± 0.02, what is left 0.1
+  the recipe r06 read with r00: b 0.954 ± 0.013, e +0.0003 ± 0.0015, w +0.0112 ± 0.0044, a -0.0030 ± 0.0041, h -0.04 ± 0.01, what is left 0.0
+  the recipe r07 read with r00: b 0.968 ± 0.023, e -0.0023 ± 0.0013, w -0.0097 ± 0.0019, a -0.0050 ± 0.0020, h -0.06 ± 0.01, what is left 0.1
+  the recipe r08 read with r00: b 1.008 ± 0.021, e +0.0019 ± 0.0010, w +0.0124 ± 0.0029, a +0.0062 ± 0.0027, h +0.06 ± 0.01, what is left 0.1
+  the recipe r09 read with r00: b 1.011 ± 0.016, e +0.0017 ± 0.0006, w +0.0003 ± 0.0016, a -0.0008 ± 0.0012, h -0.03 ± 0.01, what is left 0.0
+  the recipe r10 read with r00: b 1.013 ± 0.012, e -0.0007 ± 0.0006, w +0.0016 ± 0.0022, a +0.0011 ± 0.0015, h +0.03 ± 0.00, what is left 0.0
+  the recipe r11 read with r00: b 1.050 ± 0.029, e -0.0004 ± 0.0012, w +0.0006 ± 0.0044, a +0.0018 ± 0.0041, h -0.08 ± 0.01, what is left 0.1
+  the recipe r12 read with r00: b 0.950 ± 0.033, e -0.0051 ± 0.0008, w -0.0052 ± 0.0040, a -0.0003 ± 0.0041, h +0.11 ± 0.01, what is left 0.1
+  the recipe r13 read with r00: b 0.993 ± 0.007, e +0.0001 ± 0.0004, w +0.0015 ± 0.0006, a +0.0008 ± 0.0004, h -0.00 ± 0.00, what is left 0.0
+  the recipe r14 read with r00: b 1.002 ± 0.007, e +0.0004 ± 0.0004, w -0.0001 ± 0.0009, a -0.0006 ± 0.0006, h -0.02 ± 0.00, what is left 0.0
+  DESI's own mocks (abacus), without the fibres' effect, read with our surveys: b 0.447 ± 0.042, e -0.0554 ± 0.0044, w +0.0197 ± 0.0052, a +0.0396 ± 0.0055, h -0.10 ± 0.04, what is left 6.9 | twice the errors for our surveys, the fibres and the recipes: 0.152 and 0.0177
+--- SDSS, z = 0.08, motions known: b ± 0.349, e ± 0.0427, 25 fast mocks, 24 simulations
+  the simulations themselves (r00): b 1.022 ± 0.074, e -0.0002 ± 0.0119, w +0.0008 ± 0.0134, a -0.0004 ± 0.0085 | scatter of one: 0.238, 0.0602
+  -slow   b 0.764 ± 0.017, e +0.0047 ± 0.0011, w +0.0032 ± 0.0015, a +0.0000 ± 0.0019 (should be b 0.80, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.772, e +0.0036
+  -fast   b 1.164 ± 0.013, e +0.0047 ± 0.0013, w +0.0032 ± 0.0033, a +0.0000 ± 0.0026 (should be b 1.20, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.172, e +0.0040
+  -weak   b 1.000 ± 0.050, e -0.0000 ± 0.0030, w +0.1000 ± 0.0090, a +0.0000 ± 0.0076 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.992, e +0.0012
+  -hot    b 1.400 ± 0.021, e +0.0214 ± 0.0017, w -0.0113 ± 0.0044, a -0.0354 ± 0.0050 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.416, e +0.0199
+  +flat   b 0.998 ± 0.016, e -0.0535 ± 0.0007, w +0.0023 ± 0.0025, a +0.0041 ± 0.0023 (should be b 1.00, e -0.0500, a -0.0109)   against the same 24 simulations unchanged. With bent answers: b 0.998, e -0.0530
+  +tall   b 0.998 ± 0.012, e +0.0465 ± 0.0011, w +0.0023 ± 0.0014, a +0.0041 ± 0.0019 (should be b 1.00, e +0.0500, a +0.0111)   against the same 24 simulations unchanged. With bent answers: b 1.000, e +0.0473
+  +near   b 0.998 ± 0.004, e +0.0003 ± 0.0007, w +0.0037 ± 0.0010, a -0.0274 ± 0.0008 (should be b 1.00, e +0.0000, a -0.0300)   against the same 24 simulations unchanged. With bent answers: b 0.996, e +0.0006
+  +wide   b 0.998 ± 0.012, e +0.0003 ± 0.0009, w +0.0037 ± 0.0024, a +0.0326 ± 0.0017 (should be b 1.00, e +0.0000, a +0.0300)   against the same 24 simulations unchanged. With bent answers: b 0.998, e +0.0002
+  +low    b 0.994 ± 0.007, e +0.0029 ± 0.0006, w +0.0017 ± 0.0010, a +0.0034 ± 0.0008 (should be b 1.00, e +0.0027, a +0.0027)   against the same 24 simulations unchanged. With bent answers: b 0.994, e +0.0030
+  +high   b 0.999 ± 0.004, e -0.0045 ± 0.0003, w -0.0011 ± 0.0006, a -0.0024 ± 0.0003 (should be b 1.00, e -0.0032, a -0.0032)   against the same 24 simulations unchanged. With bent answers: b 0.997, e -0.0043
+  the recipe r01 read with r00: b 0.990 ± 0.024, e -0.0031 ± 0.0020, w -0.0085 ± 0.0039, a -0.0003 ± 0.0041, what is left 0.1
+  the recipe r02 read with r00: b 0.995 ± 0.035, e -0.0043 ± 0.0025, w +0.0240 ± 0.0056, a +0.0037 ± 0.0057, what is left 0.1
+  the recipe r03 read with r00: b 1.019 ± 0.039, e +0.0005 ± 0.0012, w -0.0071 ± 0.0041, a +0.0045 ± 0.0052, what is left 0.1
+  the recipe r04 read with r00: b 0.973 ± 0.026, e -0.0002 ± 0.0022, w +0.0077 ± 0.0040, a -0.0025 ± 0.0035, what is left 0.1
+  the recipe r05 read with r00: b 1.049 ± 0.041, e -0.0012 ± 0.0016, w -0.0140 ± 0.0055, a +0.0049 ± 0.0057, what is left 0.2
+  the recipe r06 read with r00: b 0.940 ± 0.017, e -0.0005 ± 0.0014, w +0.0116 ± 0.0044, a -0.0017 ± 0.0042, what is left 0.1
+  the recipe r07 read with r00: b 0.943 ± 0.022, e -0.0036 ± 0.0012, w -0.0090 ± 0.0018, a -0.0028 ± 0.0018, what is left 0.1
+  the recipe r08 read with r00: b 1.031 ± 0.021, e +0.0031 ± 0.0010, w +0.0118 ± 0.0030, a +0.0042 ± 0.0028, what is left 0.2
+  the recipe r09 read with r00: b 0.999 ± 0.015, e +0.0011 ± 0.0006, w +0.0007 ± 0.0016, a +0.0002 ± 0.0011, what is left 0.0
+  the recipe r10 read with r00: b 1.023 ± 0.012, e -0.0001 ± 0.0006, w +0.0014 ± 0.0022, a +0.0002 ± 0.0015, what is left 0.0
+  the recipe r11 read with r00: b 1.017 ± 0.028, e -0.0022 ± 0.0011, w +0.0015 ± 0.0044, a +0.0047 ± 0.0041, what is left 0.2
+  the recipe r12 read with r00: b 0.992 ± 0.034, e -0.0028 ± 0.0007, w -0.0064 ± 0.0040, a -0.0040 ± 0.0040, what is left 0.3
+  the recipe r13 read with r00: b 0.992 ± 0.007, e +0.0000 ± 0.0005, w +0.0015 ± 0.0006, a +0.0009 ± 0.0004, what is left 0.0
+  the recipe r14 read with r00: b 0.995 ± 0.007, e +0.0000 ± 0.0004, w +0.0001 ± 0.0009, a -0.0001 ± 0.0006, what is left 0.0
+  DESI's own mocks (abacus), without the fibres' effect, read with our surveys: b 0.406 ± 0.037, e -0.0576 ± 0.0046, w +0.0209 ± 0.0052, a +0.0432 ± 0.0056, what is left 7.0 | twice the errors for our surveys, the fibres and the recipes: 0.171 and 0.0168
+--- SDSS, z = 0.08, motions free: b ± 0.465, e ± 0.0410, 25 fast mocks, 24 simulations
+  the simulations themselves (r00): b 0.992 ± 0.077, e -0.0018 ± 0.0131, w +0.0016 ± 0.0129, a +0.0023 ± 0.0086, h +0.07 ± 0.07 | scatter of one: 0.271, 0.0642
+  -slow   b 0.757 ± 0.014, e +0.0043 ± 0.0013, w +0.0034 ± 0.0015, a +0.0006 ± 0.0021, h +0.02 ± 0.02 (should be b 0.80, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.756, e +0.0045
+  -fast   b 1.157 ± 0.014, e +0.0043 ± 0.0012, w +0.0034 ± 0.0032, a +0.0006 ± 0.0022, h +0.02 ± 0.02 (should be b 1.20, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.154, e +0.0048
+  -weak   b 1.000 ± 0.043, e -0.0000 ± 0.0036, w +0.1000 ± 0.0087, a +0.0000 ± 0.0069, h +0.00 ± 0.04 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.984, e +0.0016
+  -hot    b 1.000 ± 0.019, e +0.0000 ± 0.0020, w +0.0000 ± 0.0044, a +0.0000 ± 0.0053, h +1.00 ± 0.04 (should be b 1.00, e -0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.995, e +0.0006
+  +flat   b 1.009 ± 0.017, e -0.0529 ± 0.0007, w +0.0020 ± 0.0025, a +0.0032 ± 0.0025, h -0.03 ± 0.01 (should be b 1.00, e -0.0500, a -0.0109)   against the same 24 simulations unchanged. With bent answers: b 1.007, e -0.0525
+  +tall   b 1.009 ± 0.009, e +0.0471 ± 0.0015, w +0.0020 ± 0.0015, a +0.0032 ± 0.0024, h -0.03 ± 0.02 (should be b 1.00, e +0.0500, a +0.0111)   against the same 24 simulations unchanged. With bent answers: b 1.008, e +0.0479
+  +near   b 1.011 ± 0.008, e +0.0010 ± 0.0007, w +0.0033 ± 0.0010, a -0.0286 ± 0.0008, h -0.03 ± 0.02 (should be b 1.00, e +0.0000, a -0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.008, e +0.0014
+  +wide   b 1.011 ± 0.012, e +0.0010 ± 0.0010, w +0.0033 ± 0.0025, a +0.0314 ± 0.0019, h -0.03 ± 0.01 (should be b 1.00, e +0.0000, a +0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.009, e +0.0010
+  +low    b 1.005 ± 0.006, e +0.0035 ± 0.0007, w +0.0014 ± 0.0010, a +0.0024 ± 0.0006, h -0.03 ± 0.01 (should be b 1.00, e +0.0027, a +0.0027)   against the same 24 simulations unchanged. With bent answers: b 1.004, e +0.0036
+  +high   b 1.002 ± 0.004, e -0.0043 ± 0.0003, w -0.0012 ± 0.0006, a -0.0028 ± 0.0002, h -0.01 ± 0.01 (should be b 1.00, e -0.0032, a -0.0032)   against the same 24 simulations unchanged. With bent answers: b 1.000, e -0.0042
+  the recipe r01 read with r00: b 0.984 ± 0.025, e -0.0034 ± 0.0023, w -0.0083 ± 0.0037, a +0.0001 ± 0.0035, h +0.01 ± 0.03, what is left 0.1
+  the recipe r02 read with r00: b 0.994 ± 0.049, e -0.0044 ± 0.0025, w +0.0240 ± 0.0054, a +0.0039 ± 0.0055, h +0.00 ± 0.07, what is left 0.1
+  the recipe r03 read with r00: b 0.988 ± 0.047, e -0.0011 ± 0.0011, w -0.0063 ± 0.0042, a +0.0073 ± 0.0056, h +0.08 ± 0.05, what is left 0.1
+  the recipe r04 read with r00: b 1.003 ± 0.028, e +0.0014 ± 0.0022, w +0.0069 ± 0.0040, a -0.0052 ± 0.0033, h -0.08 ± 0.02, what is left 0.1
+  the recipe r05 read with r00: b 0.985 ± 0.043, e -0.0046 ± 0.0016, w -0.0122 ± 0.0059, a +0.0105 ± 0.0068, h +0.16 ± 0.05, what is left 0.1
+  the recipe r06 read with r00: b 0.970 ± 0.011, e +0.0011 ± 0.0017, w +0.0107 ± 0.0043, a -0.0044 ± 0.0041, h -0.08 ± 0.03, what is left 0.0
+  the recipe r07 read with r00: b 0.994 ± 0.024, e -0.0009 ± 0.0013, w -0.0104 ± 0.0019, a -0.0073 ± 0.0021, h -0.13 ± 0.01, what is left 0.1
+  the recipe r08 read with r00: b 0.984 ± 0.020, e +0.0006 ± 0.0010, w +0.0131 ± 0.0029, a +0.0084 ± 0.0027, h +0.12 ± 0.02, what is left 0.1
+  the recipe r09 read with r00: b 1.024 ± 0.018, e +0.0024 ± 0.0006, w -0.0000 ± 0.0016, a -0.0019 ± 0.0013, h -0.06 ± 0.01, what is left 0.0
+  the recipe r10 read with r00: b 1.001 ± 0.013, e -0.0013 ± 0.0006, w +0.0020 ± 0.0022, a +0.0021 ± 0.0016, h +0.05 ± 0.01, what is left 0.0
+  the recipe r11 read with r00: b 1.087 ± 0.031, e +0.0015 ± 0.0014, w -0.0005 ± 0.0043, a -0.0014 ± 0.0041, h -0.17 ± 0.03, what is left 0.1
+  the recipe r12 read with r00: b 0.904 ± 0.033, e -0.0076 ± 0.0009, w -0.0039 ± 0.0041, a +0.0038 ± 0.0043, h +0.22 ± 0.01, what is left 0.1
+  the recipe r13 read with r00: b 0.994 ± 0.009, e +0.0001 ± 0.0003, w +0.0015 ± 0.0006, a +0.0007 ± 0.0005, h -0.01 ± 0.01, what is left 0.0
+  the recipe r14 read with r00: b 1.009 ± 0.007, e +0.0008 ± 0.0005, w -0.0003 ± 0.0009, a -0.0013 ± 0.0006, h -0.03 ± 0.01, what is left 0.0
+  DESI's own mocks (abacus), without the fibres' effect, read with our surveys: b 0.492 ± 0.051, e -0.0530 ± 0.0044, w +0.0185 ± 0.0053, a +0.0356 ± 0.0056, h -0.22 ± 0.08, what is left 6.8 | twice the errors for our surveys, the fibres and the recipes: 0.206 and 0.0206
+--- BGS20, z = 0.18, main: b ± 0.138, e ± 0.0237, 25 fast mocks, 24 simulations
+  the simulations themselves (r00): b 0.992 ± 0.013, e +0.0016 ± 0.0028, w +0.0018 ± 0.0031, a +0.0000 ± 0.0034, h -0.03 ± 0.03 | scatter of one: 0.100, 0.0274
+  -slow   b 0.789 ± 0.009, e -0.0010 ± 0.0011, w -0.0017 ± 0.0017, a +0.0012 ± 0.0010, h +0.06 ± 0.02 (should be b 0.80, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.795, e -0.0003
+  -fast   b 1.189 ± 0.007, e -0.0010 ± 0.0012, w -0.0017 ± 0.0012, a +0.0012 ± 0.0009, h +0.06 ± 0.02 (should be b 1.20, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.193, e -0.0004
+  -weak   b 1.000 ± 0.016, e -0.0000 ± 0.0040, w +0.1000 ± 0.0017, a +0.0000 ± 0.0027, h +0.00 ± 0.02 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.999, e -0.0002
+  -hot    b 1.028 ± 0.010, e +0.0085 ± 0.0044, w +0.0069 ± 0.0023, a -0.0063 ± 0.0025, h +0.79 ± 0.03 (should be b 1.03, e +0.0085, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.028, e +0.0086
+  +flat   b 1.004 ± 0.008, e -0.0517 ± 0.0019, w +0.0020 ± 0.0012, a +0.0022 ± 0.0011, h -0.02 ± 0.03 (should be b 1.00, e -0.0500, a -0.0171)   against the same 24 simulations unchanged. With bent answers: b 1.002, e -0.0508
+  +tall   b 1.004 ± 0.009, e +0.0483 ± 0.0019, w +0.0020 ± 0.0012, a +0.0022 ± 0.0011, h -0.02 ± 0.01 (should be b 1.00, e +0.0500, a +0.0174)   against the same 24 simulations unchanged. With bent answers: b 1.003, e +0.0492
+  +near   b 0.999 ± 0.003, e -0.0008 ± 0.0011, w +0.0006 ± 0.0008, a -0.0289 ± 0.0004, h +0.01 ± 0.01 (should be b 1.00, e +0.0000, a -0.0300)   against the same 24 simulations unchanged. With bent answers: b 0.999, e -0.0004
+  +wide   b 0.999 ± 0.004, e -0.0008 ± 0.0012, w +0.0006 ± 0.0007, a +0.0311 ± 0.0009, h +0.01 ± 0.01 (should be b 1.00, e +0.0000, a +0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.000, e -0.0003
+  +low    b 0.998 ± 0.003, e +0.0070 ± 0.0011, w +0.0013 ± 0.0008, a +0.0043 ± 0.0006, h -0.01 ± 0.01 (should be b 1.00, e +0.0063, a +0.0061)   against the same 24 simulations unchanged. With bent answers: b 0.998, e +0.0070
+  +high   b 0.995 ± 0.002, e -0.0072 ± 0.0013, w -0.0001 ± 0.0009, a -0.0047 ± 0.0007, h +0.00 ± 0.01 (should be b 1.00, e -0.0073, a -0.0072)   against the same 24 simulations unchanged. With bent answers: b 0.994, e -0.0072
+  the recipe r01 read with r00: b 0.986 ± 0.019, e -0.0036 ± 0.0020, w -0.0045 ± 0.0011, a +0.0012 ± 0.0016, h +0.07 ± 0.02, what is left 0.6
+  the recipe r02 read with r00: b 0.999 ± 0.025, e -0.0070 ± 0.0034, w +0.0093 ± 0.0049, a +0.0043 ± 0.0025, h +0.05 ± 0.05, what is left 1.1
+  the recipe r03 read with r00: b 0.986 ± 0.012, e -0.0019 ± 0.0024, w -0.0087 ± 0.0019, a -0.0002 ± 0.0016, h +0.11 ± 0.02, what is left 0.5
+  the recipe r04 read with r00: b 0.989 ± 0.006, e +0.0001 ± 0.0021, w +0.0019 ± 0.0009, a -0.0012 ± 0.0013, h -0.01 ± 0.02, what is left 0.4
+  the recipe r05 read with r00: b 0.995 ± 0.007, e +0.0014 ± 0.0026, w -0.0061 ± 0.0021, a +0.0021 ± 0.0016, h +0.08 ± 0.03, what is left 0.4
+  the recipe r06 read with r00: b 0.992 ± 0.007, e +0.0003 ± 0.0017, w +0.0020 ± 0.0010, a -0.0035 ± 0.0010, h -0.02 ± 0.03, what is left 0.5
+  the recipe r07 read with r00: b 0.976 ± 0.008, e -0.0010 ± 0.0012, w +0.0005 ± 0.0006, a +0.0008 ± 0.0010, h -0.01 ± 0.00, what is left 0.7
+  the recipe r08 read with r00: b 1.015 ± 0.005, e +0.0029 ± 0.0029, w -0.0021 ± 0.0012, a -0.0020 ± 0.0014, h +0.05 ± 0.02, what is left 0.7
+  the recipe r09 read with r00: b 0.991 ± 0.003, e -0.0004 ± 0.0014, w -0.0002 ± 0.0007, a -0.0001 ± 0.0010, h -0.01 ± 0.01, what is left 0.1
+  the recipe r10 read with r00: b 1.001 ± 0.005, e +0.0007 ± 0.0021, w -0.0009 ± 0.0011, a -0.0005 ± 0.0011, h +0.06 ± 0.01, what is left 0.1
+  the recipe r11 read with r00: b 1.029 ± 0.008, e +0.0006 ± 0.0023, w +0.0001 ± 0.0011, a -0.0001 ± 0.0015, h -0.02 ± 0.02, what is left 0.7
+  the recipe r12 read with r00: b 0.983 ± 0.007, e +0.0007 ± 0.0018, w +0.0002 ± 0.0019, a -0.0012 ± 0.0014, h +0.04 ± 0.02, what is left 0.8
+  the recipe r13 read with r00: b 0.999 ± 0.004, e +0.0016 ± 0.0005, w +0.0006 ± 0.0003, a -0.0008 ± 0.0003, h -0.01 ± 0.00, what is left 0.0
+  the recipe r14 read with r00: b 0.998 ± 0.002, e +0.0003 ± 0.0010, w +0.0001 ± 0.0003, a -0.0002 ± 0.0005, h +0.01 ± 0.01, what is left 0.0
+  DESI's fibres: b 0.992 ± 0.015, e -0.0004 ± 0.0030, w +0.0017 ± 0.0017, a +0.0039 ± 0.0020, h -0.07 ± 0.03
+  DESI's own mocks (abacus), without the fibres' effect, read with our surveys: b 0.971 ± 0.012, e -0.0101 ± 0.0024, w +0.0098 ± 0.0013, a -0.0219 ± 0.0016, h -0.05 ± 0.03, what is left 4.2 | twice the errors for our surveys, the fibres and the recipes: 0.078 and 0.0119
+--- BGS20, z = 0.18, motions known: b ± 0.130, e ± 0.0185, 25 fast mocks, 24 simulations
+  the simulations themselves (r00): b 0.988 ± 0.015, e +0.0003 ± 0.0021, w +0.0008 ± 0.0024, a +0.0010 ± 0.0029 | scatter of one: 0.095, 0.0218
+  -slow   b 0.796 ± 0.007, e +0.0013 ± 0.0008, w +0.0001 ± 0.0012, a -0.0006 ± 0.0008 (should be b 0.80, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.798, e +0.0006
+  -fast   b 1.196 ± 0.006, e +0.0013 ± 0.0009, w +0.0001 ± 0.0013, a -0.0006 ± 0.0005 (should be b 1.20, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.198, e +0.0008
+  -weak   b 1.000 ± 0.016, e -0.0000 ± 0.0036, w +0.1000 ± 0.0018, a +0.0000 ± 0.0023 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.000, e -0.0001
+  -hot    b 1.132 ± 0.013, e +0.0407 ± 0.0035, w +0.0328 ± 0.0029, a -0.0300 ± 0.0018 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.133, e +0.0418
+  +flat   b 1.001 ± 0.004, e -0.0526 ± 0.0017, w +0.0013 ± 0.0017, a +0.0028 ± 0.0009 (should be b 1.00, e -0.0500, a -0.0171)   against the same 24 simulations unchanged. With bent answers: b 1.001, e -0.0511
+  +tall   b 1.001 ± 0.010, e +0.0474 ± 0.0014, w +0.0013 ± 0.0015, a +0.0028 ± 0.0008 (should be b 1.00, e +0.0500, a +0.0174)   against the same 24 simulations unchanged. With bent answers: b 1.001, e +0.0488
+  +near   b 1.000 ± 0.003, e -0.0004 ± 0.0013, w +0.0009 ± 0.0008, a -0.0292 ± 0.0006 (should be b 1.00, e +0.0000, a -0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.000, e -0.0001
+  +wide   b 1.000 ± 0.004, e -0.0004 ± 0.0008, w +0.0009 ± 0.0009, a +0.0308 ± 0.0006 (should be b 1.00, e +0.0000, a +0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.000, e -0.0003
+  +low    b 0.996 ± 0.003, e +0.0065 ± 0.0008, w +0.0010 ± 0.0009, a +0.0046 ± 0.0004 (should be b 1.00, e +0.0063, a +0.0061)   against the same 24 simulations unchanged. With bent answers: b 0.996, e +0.0065
+  +high   b 0.995 ± 0.003, e -0.0071 ± 0.0010, w +0.0000 ± 0.0008, a -0.0048 ± 0.0006 (should be b 1.00, e -0.0073, a -0.0072)   against the same 24 simulations unchanged. With bent answers: b 0.995, e -0.0071
+  the recipe r01 read with r00: b 0.996 ± 0.018, e -0.0008 ± 0.0013, w -0.0022 ± 0.0013, a -0.0009 ± 0.0010, what is left 0.7
+  the recipe r02 read with r00: b 1.005 ± 0.022, e -0.0051 ± 0.0016, w +0.0108 ± 0.0040, a +0.0029 ± 0.0016, what is left 1.1
+  the recipe r03 read with r00: b 1.001 ± 0.011, e +0.0025 ± 0.0019, w -0.0051 ± 0.0017, a -0.0035 ± 0.0015, what is left 0.8
+  the recipe r04 read with r00: b 0.987 ± 0.006, e -0.0005 ± 0.0019, w +0.0014 ± 0.0008, a -0.0008 ± 0.0013, what is left 0.4
+  the recipe r05 read with r00: b 1.006 ± 0.007, e +0.0049 ± 0.0018, w -0.0033 ± 0.0019, a -0.0004 ± 0.0013, what is left 0.5
+  the recipe r06 read with r00: b 0.989 ± 0.004, e -0.0006 ± 0.0008, w +0.0013 ± 0.0006, a -0.0028 ± 0.0005, what is left 0.5
+  the recipe r07 read with r00: b 0.975 ± 0.007, e -0.0013 ± 0.0012, w +0.0003 ± 0.0006, a +0.0010 ± 0.0010, what is left 0.7
+  the recipe r08 read with r00: b 1.021 ± 0.007, e +0.0050 ± 0.0022, w -0.0005 ± 0.0011, a -0.0035 ± 0.0011, what is left 0.8
+  the recipe r09 read with r00: b 0.991 ± 0.002, e -0.0006 ± 0.0011, w -0.0004 ± 0.0008, a +0.0001 ± 0.0008, what is left 0.1
+  the recipe r10 read with r00: b 1.008 ± 0.004, e +0.0030 ± 0.0016, w +0.0010 ± 0.0008, a -0.0023 ± 0.0008, what is left 0.2
+  the recipe r11 read with r00: b 1.027 ± 0.006, e -0.0002 ± 0.0020, w -0.0005 ± 0.0010, a +0.0005 ± 0.0012, what is left 0.7
+  the recipe r12 read with r00: b 0.988 ± 0.006, e +0.0021 ± 0.0011, w +0.0013 ± 0.0016, a -0.0023 ± 0.0010, what is left 0.8
+  the recipe r13 read with r00: b 0.997 ± 0.003, e +0.0010 ± 0.0004, w +0.0001 ± 0.0004, a -0.0004 ± 0.0001, what is left 0.0
+  the recipe r14 read with r00: b 0.999 ± 0.002, e +0.0006 ± 0.0008, w +0.0004 ± 0.0003, a -0.0004 ± 0.0003, what is left 0.0
+  DESI's fibres: b 0.984 ± 0.013, e -0.0031 ± 0.0024, w -0.0005 ± 0.0015, a +0.0059 ± 0.0017
+  DESI's own mocks (abacus), without the fibres' effect, read with our surveys: b 0.964 ± 0.012, e -0.0122 ± 0.0018, w +0.0081 ± 0.0012, a -0.0204 ± 0.0013, what is left 4.3 | twice the errors for our surveys, the fibres and the recipes: 0.078 and 0.0128
+--- BGS20, z = 0.18, motions free: b ± 0.141, e ± 0.0253, 25 fast mocks, 24 simulations
+  the simulations themselves (r00): b 0.993 ± 0.013, e +0.0019 ± 0.0031, w +0.0020 ± 0.0033, a -0.0002 ± 0.0035, h -0.04 ± 0.04 | scatter of one: 0.104, 0.0293
+  -slow   b 0.787 ± 0.010, e -0.0016 ± 0.0012, w -0.0022 ± 0.0018, a +0.0016 ± 0.0011, h +0.07 ± 0.02 (should be b 0.80, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.794, e -0.0005
+  -fast   b 1.187 ± 0.007, e -0.0016 ± 0.0013, w -0.0022 ± 0.0012, a +0.0016 ± 0.0010, h +0.07 ± 0.02 (should be b 1.20, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.192, e -0.0008
+  -weak   b 1.000 ± 0.017, e -0.0000 ± 0.0041, w +0.1000 ± 0.0018, a +0.0000 ± 0.0028, h +0.00 ± 0.03 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.000, e -0.0002
+  -hot    b 1.000 ± 0.010, e +0.0000 ± 0.0047, w -0.0000 ± 0.0021, a -0.0000 ± 0.0027, h +1.00 ± 0.03 (should be b 1.00, e -0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.001, e +0.0001
+  +flat   b 1.004 ± 0.009, e -0.0515 ± 0.0022, w +0.0021 ± 0.0012, a +0.0020 ± 0.0013, h -0.03 ± 0.04 (should be b 1.00, e -0.0500, a -0.0171)   against the same 24 simulations unchanged. With bent answers: b 1.003, e -0.0507
+  +tall   b 1.004 ± 0.009, e +0.0485 ± 0.0020, w +0.0021 ± 0.0011, a +0.0020 ± 0.0012, h -0.03 ± 0.02 (should be b 1.00, e +0.0500, a +0.0174)   against the same 24 simulations unchanged. With bent answers: b 1.003, e +0.0493
+  +near   b 0.999 ± 0.003, e -0.0009 ± 0.0011, w +0.0005 ± 0.0008, a -0.0288 ± 0.0004, h +0.01 ± 0.01 (should be b 1.00, e +0.0000, a -0.0300)   against the same 24 simulations unchanged. With bent answers: b 0.999, e -0.0005
+  +wide   b 0.999 ± 0.004, e -0.0009 ± 0.0014, w +0.0005 ± 0.0007, a +0.0312 ± 0.0009, h +0.01 ± 0.02 (should be b 1.00, e +0.0000, a +0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.000, e -0.0004
+  +low    b 0.998 ± 0.003, e +0.0071 ± 0.0011, w +0.0014 ± 0.0007, a +0.0042 ± 0.0007, h -0.01 ± 0.01 (should be b 1.00, e +0.0063, a +0.0061)   against the same 24 simulations unchanged. With bent answers: b 0.998, e +0.0071
+  +high   b 0.995 ± 0.003, e -0.0073 ± 0.0014, w -0.0001 ± 0.0009, a -0.0046 ± 0.0008, h +0.00 ± 0.01 (should be b 1.00, e -0.0073, a -0.0072)   against the same 24 simulations unchanged. With bent answers: b 0.994, e -0.0073
+  the recipe r01 read with r00: b 0.984 ± 0.019, e -0.0044 ± 0.0022, w -0.0051 ± 0.0011, a +0.0018 ± 0.0018, h +0.09 ± 0.03, what is left 0.6
+  the recipe r02 read with r00: b 0.998 ± 0.026, e -0.0075 ± 0.0039, w +0.0089 ± 0.0052, a +0.0047 ± 0.0028, h +0.06 ± 0.06, what is left 1.1
+  the recipe r03 read with r00: b 0.983 ± 0.012, e -0.0031 ± 0.0025, w -0.0096 ± 0.0020, a +0.0006 ± 0.0017, h +0.14 ± 0.02, what is left 0.5
+  the recipe r04 read with r00: b 0.989 ± 0.006, e +0.0002 ± 0.0022, w +0.0020 ± 0.0009, a -0.0013 ± 0.0013, h -0.02 ± 0.02, what is left 0.4
+  the recipe r05 read with r00: b 0.992 ± 0.008, e +0.0005 ± 0.0028, w -0.0069 ± 0.0022, a +0.0028 ± 0.0017, h +0.11 ± 0.03, what is left 0.3
+  the recipe r06 read with r00: b 0.993 ± 0.007, e +0.0005 ± 0.0019, w +0.0022 ± 0.0012, a -0.0036 ± 0.0012, h -0.03 ± 0.04, what is left 0.5
+  the recipe r07 read with r00: b 0.976 ± 0.008, e -0.0009 ± 0.0012, w +0.0006 ± 0.0006, a +0.0007 ± 0.0010, h -0.01 ± 0.00, what is left 0.7
+  the recipe r08 read with r00: b 1.013 ± 0.005, e +0.0024 ± 0.0031, w -0.0025 ± 0.0013, a -0.0016 ± 0.0015, h +0.06 ± 0.03, what is left 0.7
+  the recipe r09 read with r00: b 0.992 ± 0.003, e -0.0003 ± 0.0015, w -0.0002 ± 0.0007, a -0.0002 ± 0.0011, h -0.01 ± 0.01, what is left 0.1
+  the recipe r10 read with r00: b 0.999 ± 0.005, e +0.0001 ± 0.0022, w -0.0014 ± 0.0012, a -0.0001 ± 0.0012, h +0.07 ± 0.02, what is left 0.1
+  the recipe r11 read with r00: b 1.030 ± 0.009, e +0.0008 ± 0.0024, w +0.0003 ± 0.0012, a -0.0003 ± 0.0016, h -0.03 ± 0.03, what is left 0.7
+  the recipe r12 read with r00: b 0.982 ± 0.007, e +0.0003 ± 0.0020, w -0.0001 ± 0.0020, a -0.0010 ± 0.0015, h +0.04 ± 0.02, what is left 0.8
+  the recipe r13 read with r00: b 1.000 ± 0.004, e +0.0017 ± 0.0005, w +0.0007 ± 0.0002, a -0.0009 ± 0.0003, h -0.02 ± 0.01, what is left 0.0
+  the recipe r14 read with r00: b 0.998 ± 0.002, e +0.0003 ± 0.0010, w +0.0001 ± 0.0003, a -0.0002 ± 0.0005, h +0.01 ± 0.01, what is left 0.0
+  DESI's fibres: b 0.995 ± 0.016, e +0.0003 ± 0.0033, w +0.0023 ± 0.0019, a +0.0034 ± 0.0022, h -0.08 ± 0.04
+  DESI's own mocks (abacus), without the fibres' effect, read with our surveys: b 0.973 ± 0.013, e -0.0095 ± 0.0026, w +0.0103 ± 0.0015, a -0.0224 ± 0.0018, h -0.07 ± 0.04, what is left 4.2 | twice the errors for our surveys, the fibres and the recipes: 0.080 and 0.0127
+--- BGS, z = 0.30, main: b ± 0.168, e ± 0.0425, 1000 fast mocks, 24 simulations
+  the simulations themselves (r00): b 0.987 ± 0.022, e +0.0044 ± 0.0081, w -0.0005 ± 0.0055, a -0.0031 ± 0.0053, h +0.00 ± 0.04 | scatter of one: 0.106, 0.0365
+  -slow   b 0.778 ± 0.008, e -0.0018 ± 0.0029, w +0.0000 ± 0.0022, a +0.0018 ± 0.0020, h +0.05 ± 0.02 (should be b 0.80, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.789, e +0.0000
+  -fast   b 1.178 ± 0.014, e -0.0018 ± 0.0033, w +0.0000 ± 0.0012, a +0.0018 ± 0.0021, h +0.05 ± 0.02 (should be b 1.20, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.188, e -0.0003
+  -weak   b 1.000 ± 0.030, e +0.0000 ± 0.0101, w +0.1000 ± 0.0048, a -0.0000 ± 0.0053, h -0.00 ± 0.05 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.000, e -0.0010
+  -hot    b 1.071 ± 0.020, e +0.0339 ± 0.0061, w +0.0034 ± 0.0038, a -0.0175 ± 0.0039, h +0.15 ± 0.03 (should be b 1.07, e +0.0339, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.073, e +0.0367
+  +flat   b 0.993 ± 0.011, e -0.0609 ± 0.0043, w +0.0006 ± 0.0022, a +0.0065 ± 0.0023, h +0.07 ± 0.05 (should be b 1.00, e -0.0500, a -0.0098)   against the same 24 simulations unchanged. With bent answers: b 0.993, e -0.0573
+  +tall   b 0.993 ± 0.023, e +0.0391 ± 0.0042, w +0.0006 ± 0.0026, a +0.0065 ± 0.0022, h +0.07 ± 0.05 (should be b 1.00, e +0.0500, a +0.0099)   against the same 24 simulations unchanged. With bent answers: b 0.991, e +0.0415
+  +near   b 1.024 ± 0.007, e -0.0037 ± 0.0032, w +0.0011 ± 0.0017, a -0.0283 ± 0.0019, h +0.04 ± 0.05 (should be b 1.00, e +0.0000, a -0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.019, e -0.0021
+  +wide   b 1.024 ± 0.007, e -0.0037 ± 0.0029, w +0.0011 ± 0.0014, a +0.0317 ± 0.0015, h +0.04 ± 0.04 (should be b 1.00, e +0.0000, a +0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.017, e -0.0020
+  +low    b 0.996 ± 0.008, e +0.0081 ± 0.0025, w +0.0002 ± 0.0005, a +0.0101 ± 0.0016, h +0.02 ± 0.02 (should be b 1.00, e +0.0102, a +0.0100)   against the same 24 simulations unchanged. With bent answers: b 0.994, e +0.0088
+  +high   b 0.996 ± 0.009, e -0.0162 ± 0.0022, w +0.0000 ± 0.0012, a -0.0064 ± 0.0013, h +0.04 ± 0.03 (should be b 1.00, e -0.0116, a -0.0116)   against the same 24 simulations unchanged. With bent answers: b 0.996, e -0.0145
+  the fast mocks, read with the simulations: b 1.047 ± 0.022, e +0.0551 ± 0.0081, w -0.0541 ± 0.0055, a -0.0256 ± 0.0053, h -0.14 ± 0.04
+  the recipe r01 read with r00: b 0.987 ± 0.020, e -0.0020 ± 0.0082, w -0.0060 ± 0.0025, a +0.0014 ± 0.0047, h -0.00 ± 0.07, what is left 0.8
+  the recipe r02 read with r00: b 1.050 ± 0.017, e +0.0006 ± 0.0056, w +0.0247 ± 0.0033, a +0.0016 ± 0.0027, h +0.09 ± 0.05, what is left 0.8
+  the recipe r03 read with r00: b 0.982 ± 0.026, e +0.0027 ± 0.0083, w -0.0017 ± 0.0022, a -0.0008 ± 0.0046, h +0.06 ± 0.03, what is left 0.7
+  the recipe r04 read with r00: b 0.993 ± 0.016, e -0.0055 ± 0.0054, w +0.0093 ± 0.0011, a +0.0038 ± 0.0035, h +0.07 ± 0.04, what is left 0.4
+  the recipe r05 read with r00: b 0.984 ± 0.009, e -0.0008 ± 0.0061, w -0.0049 ± 0.0012, a +0.0016 ± 0.0034, h +0.06 ± 0.03, what is left 0.5
+  the recipe r06 read with r00: b 0.984 ± 0.014, e -0.0018 ± 0.0047, w +0.0037 ± 0.0014, a +0.0006 ± 0.0031, h +0.06 ± 0.03, what is left 0.4
+  the recipe r07 read with r00: b 0.964 ± 0.007, e -0.0095 ± 0.0015, w +0.0006 ± 0.0012, a +0.0057 ± 0.0012, h -0.05 ± 0.01, what is left 0.3
+  the recipe r08 read with r00: b 1.023 ± 0.009, e +0.0141 ± 0.0029, w +0.0004 ± 0.0020, a -0.0071 ± 0.0019, h +0.07 ± 0.02, what is left 0.2
+  the recipe r09 read with r00: b 0.967 ± 0.008, e -0.0063 ± 0.0039, w -0.0003 ± 0.0009, a +0.0042 ± 0.0023, h +0.01 ± 0.01, what is left 0.2
+  the recipe r10 read with r00: b 1.021 ± 0.011, e +0.0062 ± 0.0025, w +0.0022 ± 0.0015, a -0.0027 ± 0.0015, h +0.07 ± 0.02, what is left 0.3
+  the recipe r11 read with r00: b 1.014 ± 0.013, e -0.0042 ± 0.0068, w -0.0005 ± 0.0019, a +0.0040 ± 0.0042, h +0.02 ± 0.04, what is left 0.5
+  the recipe r12 read with r00: b 0.968 ± 0.014, e +0.0021 ± 0.0042, w +0.0005 ± 0.0022, a -0.0007 ± 0.0027, h +0.10 ± 0.03, what is left 0.6
+  the recipe r13 read with r00: b 0.995 ± 0.005, e -0.0006 ± 0.0008, w +0.0001 ± 0.0010, a +0.0006 ± 0.0007, h -0.00 ± 0.01, what is left 0.0
+  the recipe r14 read with r00: b 0.997 ± 0.003, e -0.0006 ± 0.0007, w -0.0002 ± 0.0007, a +0.0004 ± 0.0005, h -0.00 ± 0.01, what is left 0.0
+  DESI's fibres: b 0.915 ± 0.021, e -0.0122 ± 0.0073, w +0.0121 ± 0.0036, a +0.0078 ± 0.0045, h +0.02 ± 0.04
+  DESI's own mocks (abacus), without the fibres' effect, read with our surveys: b 0.930 ± 0.030, e +0.0007 ± 0.0066, w -0.0431 ± 0.0037, a -0.0016 ± 0.0042, h -0.18 ± 0.05, what is left 2.4 | twice the errors for our surveys, the fibres and the recipes: 0.123 and 0.0337
+--- BGS, z = 0.30, motions known: b ± 0.160, e ± 0.0360, 1000 fast mocks, 24 simulations
+  the simulations themselves (r00): b 0.987 ± 0.022, e +0.0046 ± 0.0070, w -0.0005 ± 0.0055, a -0.0032 ± 0.0047 | scatter of one: 0.100, 0.0302
+  -slow   b 0.782 ± 0.007, e +0.0003 ± 0.0021, w +0.0002 ± 0.0022, a +0.0007 ± 0.0016 (should be b 0.80, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.790, e +0.0002
+  -fast   b 1.182 ± 0.014, e +0.0003 ± 0.0034, w +0.0002 ± 0.0012, a +0.0007 ± 0.0021 (should be b 1.20, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.189, e +0.0002
+  -weak   b 1.000 ± 0.028, e +0.0000 ± 0.0090, w +0.1000 ± 0.0046, a -0.0000 ± 0.0049 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.999, e +0.0002
+  -hot    b 1.084 ± 0.019, e +0.0400 ± 0.0051, w +0.0040 ± 0.0038, a -0.0207 ± 0.0033 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.080, e +0.0431
+  +flat   b 0.999 ± 0.010, e -0.0579 ± 0.0036, w +0.0009 ± 0.0022, a +0.0050 ± 0.0019 (should be b 1.00, e -0.0500, a -0.0098)   against the same 24 simulations unchanged. With bent answers: b 0.998, e -0.0544
+  +tall   b 0.999 ± 0.019, e +0.0421 ± 0.0031, w +0.0009 ± 0.0024, a +0.0050 ± 0.0017 (should be b 1.00, e +0.0500, a +0.0099)   against the same 24 simulations unchanged. With bent answers: b 0.996, e +0.0448
+  +near   b 1.027 ± 0.005, e -0.0020 ± 0.0016, w +0.0012 ± 0.0018, a -0.0292 ± 0.0010 (should be b 1.00, e +0.0000, a -0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.016, e -0.0010
+  +wide   b 1.027 ± 0.008, e -0.0020 ± 0.0017, w +0.0012 ± 0.0014, a +0.0308 ± 0.0012 (should be b 1.00, e +0.0000, a +0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.016, e -0.0010
+  +low    b 0.998 ± 0.008, e +0.0088 ± 0.0021, w +0.0003 ± 0.0005, a +0.0098 ± 0.0014 (should be b 1.00, e +0.0102, a +0.0100)   against the same 24 simulations unchanged. With bent answers: b 0.996, e +0.0091
+  +high   b 0.999 ± 0.009, e -0.0148 ± 0.0022, w +0.0002 ± 0.0012, a -0.0072 ± 0.0013 (should be b 1.00, e -0.0116, a -0.0116)   against the same 24 simulations unchanged. With bent answers: b 0.996, e -0.0140
+  the fast mocks, read with the simulations: b 1.035 ± 0.023, e +0.0496 ± 0.0071, w -0.0547 ± 0.0055, a -0.0227 ± 0.0047
+  the recipe r01 read with r00: b 0.987 ± 0.018, e -0.0020 ± 0.0086, w -0.0060 ± 0.0026, a +0.0014 ± 0.0048, what is left 0.8
+  the recipe r02 read with r00: b 1.057 ± 0.016, e +0.0043 ± 0.0053, w +0.0250 ± 0.0031, a -0.0003 ± 0.0026, what is left 0.8
+  the recipe r03 read with r00: b 0.988 ± 0.024, e +0.0051 ± 0.0073, w -0.0015 ± 0.0021, a -0.0021 ± 0.0041, what is left 0.8
+  the recipe r04 read with r00: b 0.999 ± 0.016, e -0.0028 ± 0.0050, w +0.0095 ± 0.0010, a +0.0024 ± 0.0034, what is left 0.5
+  the recipe r05 read with r00: b 0.989 ± 0.009, e +0.0015 ± 0.0053, w -0.0046 ± 0.0012, a +0.0004 ± 0.0029, what is left 0.5
+  the recipe r06 read with r00: b 0.990 ± 0.013, e +0.0007 ± 0.0042, w +0.0040 ± 0.0014, a -0.0007 ± 0.0028, what is left 0.4
+  the recipe r07 read with r00: b 0.960 ± 0.007, e -0.0114 ± 0.0015, w +0.0004 ± 0.0012, a +0.0066 ± 0.0012, what is left 0.3
+  the recipe r08 read with r00: b 1.030 ± 0.007, e +0.0170 ± 0.0024, w +0.0007 ± 0.0020, a -0.0086 ± 0.0017, what is left 0.2
+  the recipe r09 read with r00: b 0.968 ± 0.007, e -0.0059 ± 0.0034, w -0.0002 ± 0.0009, a +0.0040 ± 0.0020, what is left 0.2
+  the recipe r10 read with r00: b 1.027 ± 0.011, e +0.0091 ± 0.0024, w +0.0025 ± 0.0015, a -0.0042 ± 0.0015, what is left 0.3
+  the recipe r11 read with r00: b 1.016 ± 0.013, e -0.0034 ± 0.0060, w -0.0004 ± 0.0018, a +0.0035 ± 0.0039, what is left 0.5
+  the recipe r12 read with r00: b 0.977 ± 0.014, e +0.0063 ± 0.0038, w +0.0009 ± 0.0022, a -0.0029 ± 0.0026, what is left 0.7
+  the recipe r13 read with r00: b 0.995 ± 0.005, e -0.0007 ± 0.0007, w +0.0001 ± 0.0010, a +0.0006 ± 0.0006, what is left 0.0
+  the recipe r14 read with r00: b 0.997 ± 0.003, e -0.0008 ± 0.0007, w -0.0003 ± 0.0007, a +0.0005 ± 0.0005, what is left 0.0
+  DESI's fibres: b 0.917 ± 0.019, e -0.0115 ± 0.0063, w +0.0122 ± 0.0035, a +0.0074 ± 0.0040
+  DESI's own mocks (abacus), without the fibres' effect, read with our surveys: b 0.915 ± 0.029, e -0.0066 ± 0.0055, w -0.0438 ± 0.0037, a +0.0022 ± 0.0036, what is left 2.6 | twice the errors for our surveys, the fibres and the recipes: 0.131 and 0.0382
+--- BGS, z = 0.30, motions free: b ± 0.229, e ± 0.0836, 1000 fast mocks, 24 simulations
+  the simulations themselves (r00): b 0.985 ± 0.029, e +0.0034 ± 0.0160, w -0.0006 ± 0.0054, a -0.0026 ± 0.0094, h +0.03 ± 0.28 | scatter of one: 0.185, 0.0851
+  -slow   b 0.754 ± 0.019, e -0.0134 ± 0.0081, w -0.0011 ± 0.0021, a +0.0078 ± 0.0047, h +0.34 ± 0.16 (should be b 0.80, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.762, e -0.0115
+  -fast   b 1.154 ± 0.018, e -0.0134 ± 0.0060, w -0.0011 ± 0.0013, a +0.0078 ± 0.0034, h +0.34 ± 0.14 (should be b 1.20, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.164, e -0.0096
+  -weak   b 1.000 ± 0.045, e +0.0000 ± 0.0189, w +0.1000 ± 0.0057, a -0.0000 ± 0.0094, h -0.00 ± 0.33 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.981, e -0.0120
+  -hot    b 1.000 ± 0.026, e +0.0000 ± 0.0117, w +0.0000 ± 0.0037, a -0.0000 ± 0.0069, h +1.00 ± 0.18 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.001, e -0.0006
+  +flat   b 0.958 ± 0.030, e -0.0773 ± 0.0139, w -0.0010 ± 0.0024, a +0.0150 ± 0.0075, h +0.48 ± 0.33 (should be b 1.00, e -0.0500, a -0.0098)   against the same 24 simulations unchanged. With bent answers: b 0.957, e -0.0794
+  +tall   b 0.958 ± 0.044, e +0.0227 ± 0.0144, w -0.0010 ± 0.0037, a +0.0150 ± 0.0073, h +0.48 ± 0.33 (should be b 1.00, e +0.0500, a +0.0099)   against the same 24 simulations unchanged. With bent answers: b 0.963, e +0.0229
+  +near   b 1.003 ± 0.029, e -0.0134 ± 0.0147, w +0.0001 ± 0.0013, a -0.0233 ± 0.0079, h +0.28 ± 0.35 (should be b 1.00, e +0.0000, a -0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.006, e -0.0147
+  +wide   b 1.003 ± 0.018, e -0.0134 ± 0.0107, w +0.0001 ± 0.0019, a +0.0367 ± 0.0053, h +0.28 ± 0.23 (should be b 1.00, e +0.0000, a +0.0300)   against the same 24 simulations unchanged. With bent answers: b 0.995, e -0.0189
+  +low    b 0.988 ± 0.013, e +0.0044 ± 0.0054, w -0.0002 ± 0.0007, a +0.0120 ± 0.0030, h +0.11 ± 0.10 (should be b 1.00, e +0.0102, a +0.0100)   against the same 24 simulations unchanged. With bent answers: b 0.984, e +0.0020
+  +high   b 0.979 ± 0.018, e -0.0243 ± 0.0066, w -0.0008 ± 0.0014, a -0.0023 ± 0.0035, h +0.24 ± 0.17 (should be b 1.00, e -0.0116, a -0.0116)   against the same 24 simulations unchanged. With bent answers: b 0.981, e -0.0239
+  the fast mocks, read with the simulations: b 1.112 ± 0.029, e +0.0859 ± 0.0162, w -0.0511 ± 0.0055, a -0.0415 ± 0.0095, h -0.91 ± 0.28
+  the recipe r01 read with r00: b 0.987 ± 0.045, e -0.0018 ± 0.0177, w -0.0060 ± 0.0022, a +0.0014 ± 0.0095, h -0.00 ± 0.45, what is left 0.8
+  the recipe r02 read with r00: b 1.006 ± 0.034, e -0.0200 ± 0.0142, w +0.0226 ± 0.0043, a +0.0122 ± 0.0071, h +0.61 ± 0.33, what is left 0.9
+  the recipe r03 read with r00: b 0.954 ± 0.037, e -0.0108 ± 0.0145, w -0.0031 ± 0.0026, a +0.0062 ± 0.0078, h +0.40 ± 0.20, what is left 0.8
+  the recipe r04 read with r00: b 0.962 ± 0.027, e -0.0201 ± 0.0126, w +0.0078 ± 0.0019, a +0.0113 ± 0.0066, h +0.43 ± 0.28, what is left 0.5
+  the recipe r05 read with r00: b 0.957 ± 0.017, e -0.0137 ± 0.0122, w -0.0062 ± 0.0014, a +0.0083 ± 0.0065, h +0.38 ± 0.21, what is left 0.5
+  the recipe r06 read with r00: b 0.955 ± 0.023, e -0.0157 ± 0.0095, w +0.0023 ± 0.0017, a +0.0078 ± 0.0054, h +0.41 ± 0.18, what is left 0.4
+  the recipe r07 read with r00: b 0.986 ± 0.010, e +0.0010 ± 0.0027, w +0.0016 ± 0.0013, a +0.0002 ± 0.0017, h -0.31 ± 0.06, what is left 0.3
+  the recipe r08 read with r00: b 0.989 ± 0.016, e -0.0020 ± 0.0061, w -0.0012 ± 0.0021, a +0.0012 ± 0.0034, h +0.48 ± 0.11, what is left 0.2
+  the recipe r09 read with r00: b 0.962 ± 0.014, e -0.0084 ± 0.0067, w -0.0005 ± 0.0009, a +0.0053 ± 0.0038, h +0.06 ± 0.09, what is left 0.2
+  the recipe r10 read with r00: b 0.986 ± 0.018, e -0.0103 ± 0.0054, w +0.0006 ± 0.0018, a +0.0058 ± 0.0029, h +0.48 ± 0.12, what is left 0.3
+  the recipe r11 read with r00: b 1.004 ± 0.023, e -0.0087 ± 0.0136, w -0.0009 ± 0.0024, a +0.0063 ± 0.0072, h +0.13 ± 0.25, what is left 0.5
+  the recipe r12 read with r00: b 0.920 ± 0.020, e -0.0209 ± 0.0093, w -0.0018 ± 0.0022, a +0.0112 ± 0.0051, h +0.68 ± 0.19, what is left 0.7
+  the recipe r13 read with r00: b 0.996 ± 0.007, e -0.0000 ± 0.0020, w +0.0001 ± 0.0008, a +0.0003 ± 0.0014, h -0.02 ± 0.05, what is left 0.0
+  the recipe r14 read with r00: b 0.999 ± 0.004, e +0.0004 ± 0.0025, w -0.0001 ± 0.0007, a -0.0001 ± 0.0012, h -0.03 ± 0.06, what is left 0.0
+  DESI's fibres: b 0.907 ± 0.036, e -0.0162 ± 0.0146, w +0.0117 ± 0.0038, a +0.0099 ± 0.0081, h +0.12 ± 0.25
+  DESI's own mocks (abacus), without the fibres' effect, read with our surveys: b 1.016 ± 0.044, e +0.0415 ± 0.0156, w -0.0390 ± 0.0039, a -0.0227 ± 0.0087, h -1.20 ± 0.30, what is left 2.9 | twice the errors for our surveys, the fibres and the recipes: 0.121 and 0.0444
+--- BOSS1, z = 0.39, main: b ± 0.103, e ± 0.0279, 2048 fast mocks, 24 simulations
+  the simulations themselves (r00): b 0.996 ± 0.004, e +0.0004 ± 0.0041, w +0.0031 ± 0.0020, a -0.0001 ± 0.0020, h +0.03 ± 0.04 | scatter of one: 0.056, 0.0208
+  -slow   b 0.802 ± 0.004, e +0.0015 ± 0.0027, w -0.0005 ± 0.0010, a -0.0007 ± 0.0014, h +0.03 ± 0.03 (should be b 0.80, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.802, e +0.0003
+  -fast   b 1.202 ± 0.005, e +0.0015 ± 0.0023, w -0.0005 ± 0.0008, a -0.0007 ± 0.0009, h +0.03 ± 0.03 (should be b 1.20, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.201, e +0.0006
+  -weak   b 1.000 ± 0.014, e +0.0000 ± 0.0030, w +0.1000 ± 0.0020, a +0.0000 ± 0.0020, h +0.00 ± 0.03 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.001, e -0.0003
+  -hot    b 1.089 ± 0.007, e +0.0279 ± 0.0022, w +0.0026 ± 0.0004, a -0.0129 ± 0.0012, h +0.27 ± 0.03 (should be b 1.09, e +0.0279, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.085, e +0.0295
+  +flat   b 1.003 ± 0.006, e -0.0541 ± 0.0012, w -0.0011 ± 0.0007, a +0.0019 ± 0.0007, h +0.05 ± 0.03 (should be b 1.00, e -0.0500, a -0.0053)   against the same 24 simulations unchanged. With bent answers: b 1.003, e -0.0510
+  +tall   b 1.003 ± 0.008, e +0.0459 ± 0.0032, w -0.0011 ± 0.0006, a +0.0019 ± 0.0016, h +0.05 ± 0.04 (should be b 1.00, e +0.0500, a +0.0053)   against the same 24 simulations unchanged. With bent answers: b 1.002, e +0.0485
+  +near   b 1.025 ± 0.008, e -0.0017 ± 0.0023, w -0.0002 ± 0.0012, a -0.0293 ± 0.0012, h +0.10 ± 0.03 (should be b 1.00, e +0.0000, a -0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.009, e -0.0004
+  +wide   b 1.025 ± 0.008, e -0.0017 ± 0.0021, w -0.0002 ± 0.0011, a +0.0307 ± 0.0011, h +0.10 ± 0.04 (should be b 1.00, e +0.0000, a +0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.009, e -0.0004
+  +low    b 1.004 ± 0.007, e +0.0111 ± 0.0017, w -0.0006 ± 0.0010, a +0.0123 ± 0.0009, h +0.05 ± 0.03 (should be b 1.00, e +0.0128, a +0.0126)   against the same 24 simulations unchanged. With bent answers: b 1.001, e +0.0116
+  +high   b 1.005 ± 0.005, e -0.0166 ± 0.0014, w +0.0005 ± 0.0013, a -0.0118 ± 0.0010, h +0.03 ± 0.02 (should be b 1.00, e -0.0144, a -0.0145)   against the same 24 simulations unchanged. With bent answers: b 1.001, e -0.0159
+  the fast mocks, read with the simulations: b 1.118 ± 0.005, e +0.0279 ± 0.0042, w -0.0073 ± 0.0020, a -0.0028 ± 0.0020, h -0.16 ± 0.04
+  the recipe r01 read with r00: b 1.017 ± 0.011, e +0.0064 ± 0.0058, w -0.0051 ± 0.0012, a -0.0041 ± 0.0027, h +0.01 ± 0.04, what is left 0.7
+  the recipe r02 read with r00: b 1.025 ± 0.008, e -0.0045 ± 0.0039, w +0.0087 ± 0.0019, a +0.0017 ± 0.0019, h +0.09 ± 0.04, what is left 1.5
+  the recipe r03 read with r00: b 0.993 ± 0.009, e -0.0013 ± 0.0022, w -0.0029 ± 0.0014, a +0.0004 ± 0.0010, h +0.04 ± 0.03, what is left 0.2
+  the recipe r04 read with r00: b 0.995 ± 0.006, e -0.0068 ± 0.0007, w +0.0033 ± 0.0009, a +0.0031 ± 0.0004, h +0.07 ± 0.02, what is left 0.3
+  the recipe r05 read with r00: b 1.001 ± 0.006, e +0.0000 ± 0.0019, w -0.0002 ± 0.0011, a +0.0005 ± 0.0011, h -0.01 ± 0.02, what is left 0.3
+  the recipe r06 read with r00: b 1.006 ± 0.005, e -0.0013 ± 0.0015, w +0.0025 ± 0.0014, a +0.0004 ± 0.0010, h +0.02 ± 0.02, what is left 0.2
+  the recipe r07 read with r00: b 0.996 ± 0.002, e -0.0037 ± 0.0009, w +0.0021 ± 0.0007, a +0.0017 ± 0.0004, h -0.05 ± 0.01, what is left 0.1
+  the recipe r08 read with r00: b 1.009 ± 0.003, e +0.0046 ± 0.0010, w -0.0013 ± 0.0004, a -0.0021 ± 0.0006, h +0.06 ± 0.01, what is left 0.2
+  the recipe r09 read with r00: b 0.982 ± 0.005, e -0.0051 ± 0.0012, w +0.0010 ± 0.0011, a +0.0027 ± 0.0005, h -0.03 ± 0.01, what is left 0.2
+  the recipe r10 read with r00: b 1.035 ± 0.005, e +0.0090 ± 0.0011, w -0.0011 ± 0.0007, a -0.0042 ± 0.0007, h +0.13 ± 0.01, what is left 0.3
+  the recipe r11 read with r00: b 1.015 ± 0.006, e -0.0017 ± 0.0021, w +0.0033 ± 0.0013, a +0.0017 ± 0.0012, h -0.04 ± 0.02, what is left 0.5
+  the recipe r12 read with r00: b 0.972 ± 0.006, e +0.0009 ± 0.0027, w -0.0030 ± 0.0011, a -0.0005 ± 0.0012, h +0.09 ± 0.03, what is left 0.6
+  the recipe r13 read with r00: b 0.999 ± 0.001, e +0.0001 ± 0.0005, w -0.0001 ± 0.0004, a -0.0000 ± 0.0003, h +0.00 ± 0.01, what is left 0.0
+  the recipe r14 read with r00: b 1.000 ± 0.001, e +0.0001 ± 0.0004, w -0.0002 ± 0.0003, a -0.0002 ± 0.0001, h +0.00 ± 0.01, what is left 0.0
+--- BOSS1, z = 0.39, motions known: b ± 0.087, e ± 0.0220, 2048 fast mocks, 24 simulations
+  the simulations themselves (r00): b 0.999 ± 0.006, e +0.0014 ± 0.0035, w +0.0032 ± 0.0020, a -0.0005 ± 0.0017 | scatter of one: 0.047, 0.0174
+  -slow   b 0.805 ± 0.002, e +0.0026 ± 0.0018, w -0.0004 ± 0.0011, a -0.0012 ± 0.0009 (should be b 0.80, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.802, e +0.0005
+  -fast   b 1.205 ± 0.002, e +0.0026 ± 0.0014, w -0.0004 ± 0.0007, a -0.0012 ± 0.0005 (should be b 1.20, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.201, e +0.0005
+  -weak   b 1.000 ± 0.012, e +0.0000 ± 0.0022, w +0.1000 ± 0.0019, a -0.0000 ± 0.0018 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.001, e -0.0000
+  -hot    b 1.121 ± 0.006, e +0.0379 ± 0.0016, w +0.0036 ± 0.0004, a -0.0176 ± 0.0010 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.103, e +0.0375
+  +flat   b 1.008 ± 0.005, e -0.0523 ± 0.0013, w -0.0009 ± 0.0008, a +0.0010 ± 0.0008 (should be b 1.00, e -0.0500, a -0.0053)   against the same 24 simulations unchanged. With bent answers: b 1.003, e -0.0505
+  +tall   b 1.008 ± 0.006, e +0.0477 ± 0.0022, w -0.0009 ± 0.0006, a +0.0010 ± 0.0011 (should be b 1.00, e +0.0500, a +0.0053)   against the same 24 simulations unchanged. With bent answers: b 1.003, e +0.0493
+  +near   b 1.037 ± 0.005, e +0.0022 ± 0.0013, w +0.0001 ± 0.0012, a -0.0311 ± 0.0008 (should be b 1.00, e +0.0000, a -0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.009, e +0.0004
+  +wide   b 1.037 ± 0.004, e +0.0022 ± 0.0006, w +0.0001 ± 0.0012, a +0.0289 ± 0.0004 (should be b 1.00, e +0.0000, a +0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.012, e +0.0006
+  +low    b 1.010 ± 0.004, e +0.0129 ± 0.0009, w -0.0004 ± 0.0010, a +0.0115 ± 0.0006 (should be b 1.00, e +0.0128, a +0.0126)   against the same 24 simulations unchanged. With bent answers: b 1.005, e +0.0128
+  +high   b 1.008 ± 0.003, e -0.0156 ± 0.0010, w +0.0006 ± 0.0013, a -0.0123 ± 0.0008 (should be b 1.00, e -0.0144, a -0.0145)   against the same 24 simulations unchanged. With bent answers: b 1.000, e -0.0158
+  the fast mocks, read with the simulations: b 1.099 ± 0.006, e +0.0218 ± 0.0035, w -0.0079 ± 0.0020, a -0.0000 ± 0.0017
+  the recipe r01 read with r00: b 1.018 ± 0.009, e +0.0066 ± 0.0056, w -0.0051 ± 0.0011, a -0.0043 ± 0.0026, what is left 0.7
+  the recipe r02 read with r00: b 1.036 ± 0.010, e -0.0013 ± 0.0024, w +0.0090 ± 0.0019, a +0.0002 ± 0.0012, what is left 1.6
+  the recipe r03 read with r00: b 0.997 ± 0.009, e +0.0001 ± 0.0015, w -0.0027 ± 0.0014, a -0.0003 ± 0.0009, what is left 0.3
+  the recipe r04 read with r00: b 1.003 ± 0.005, e -0.0043 ± 0.0009, w +0.0035 ± 0.0009, a +0.0019 ± 0.0005, what is left 0.3
+  the recipe r05 read with r00: b 1.000 ± 0.005, e -0.0003 ± 0.0018, w -0.0003 ± 0.0011, a +0.0006 ± 0.0011, what is left 0.3
+  the recipe r06 read with r00: b 1.009 ± 0.004, e -0.0004 ± 0.0012, w +0.0026 ± 0.0013, a -0.0000 ± 0.0010, what is left 0.2
+  the recipe r07 read with r00: b 0.990 ± 0.002, e -0.0055 ± 0.0006, w +0.0019 ± 0.0007, a +0.0025 ± 0.0003, what is left 0.2
+  the recipe r08 read with r00: b 1.016 ± 0.003, e +0.0069 ± 0.0008, w -0.0011 ± 0.0004, a -0.0032 ± 0.0005, what is left 0.2
+  the recipe r09 read with r00: b 0.979 ± 0.005, e -0.0061 ± 0.0010, w +0.0009 ± 0.0011, a +0.0032 ± 0.0003, what is left 0.2
+  the recipe r10 read with r00: b 1.051 ± 0.005, e +0.0138 ± 0.0013, w -0.0006 ± 0.0007, a -0.0064 ± 0.0008, what is left 0.4
+  the recipe r11 read with r00: b 1.011 ± 0.004, e -0.0030 ± 0.0017, w +0.0031 ± 0.0013, a +0.0023 ± 0.0011, what is left 0.5
+  the recipe r12 read with r00: b 0.984 ± 0.004, e +0.0045 ± 0.0018, w -0.0026 ± 0.0012, a -0.0021 ± 0.0007, what is left 0.7
+  the recipe r13 read with r00: b 0.999 ± 0.001, e +0.0001 ± 0.0003, w -0.0001 ± 0.0004, a -0.0000 ± 0.0003, what is left 0.0
+  the recipe r14 read with r00: b 1.000 ± 0.001, e +0.0001 ± 0.0001, w -0.0002 ± 0.0003, a -0.0002 ± 0.0001, what is left 0.0
+--- BOSS1, z = 0.39, motions free: b ± 0.147, e ± 0.0427, 2048 fast mocks, 24 simulations
+  the simulations themselves (r00): b 0.987 ± 0.015, e -0.0024 ± 0.0076, w +0.0029 ± 0.0020, a +0.0012 ± 0.0036, h +0.10 ± 0.16 | scatter of one: 0.114, 0.0391
+  -slow   b 0.791 ± 0.013, e -0.0018 ± 0.0054, w -0.0008 ± 0.0010, a +0.0008 ± 0.0026, h +0.12 ± 0.10 (should be b 0.80, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.800, e +0.0011
+  -fast   b 1.191 ± 0.014, e -0.0018 ± 0.0048, w -0.0008 ± 0.0009, a +0.0008 ± 0.0021, h +0.12 ± 0.10 (should be b 1.20, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.196, e -0.0004
+  -weak   b 1.000 ± 0.022, e +0.0000 ± 0.0057, w +0.1000 ± 0.0021, a -0.0000 ± 0.0030, h -0.00 ± 0.11 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.996, e -0.0022
+  -hot    b 1.000 ± 0.016, e -0.0000 ± 0.0052, w -0.0000 ± 0.0005, a +0.0000 ± 0.0025, h +1.00 ± 0.13 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.004, e +0.0019
+  +flat   b 0.987 ± 0.014, e -0.0590 ± 0.0037, w -0.0015 ± 0.0007, a +0.0041 ± 0.0017, h +0.18 ± 0.11 (should be b 1.00, e -0.0500, a -0.0053)   against the same 24 simulations unchanged. With bent answers: b 0.994, e -0.0548
+  +tall   b 0.987 ± 0.019, e +0.0410 ± 0.0069, w -0.0015 ± 0.0008, a +0.0041 ± 0.0032, h +0.18 ± 0.14 (should be b 1.00, e +0.0500, a +0.0053)   against the same 24 simulations unchanged. With bent answers: b 0.995, e +0.0453
+  +near   b 0.990 ± 0.019, e -0.0125 ± 0.0057, w -0.0013 ± 0.0013, a -0.0243 ± 0.0028, h +0.39 ± 0.13 (should be b 1.00, e +0.0000, a -0.0300)   against the same 24 simulations unchanged. With bent answers: b 0.997, e -0.0068
+  +wide   b 0.990 ± 0.022, e -0.0125 ± 0.0068, w -0.0013 ± 0.0012, a +0.0357 ± 0.0032, h +0.39 ± 0.17 (should be b 1.00, e +0.0000, a +0.0300)   against the same 24 simulations unchanged. With bent answers: b 0.999, e -0.0049
+  +low    b 0.988 ± 0.015, e +0.0059 ± 0.0044, w -0.0011 ± 0.0011, a +0.0147 ± 0.0021, h +0.18 ± 0.10 (should be b 1.00, e +0.0128, a +0.0126)   against the same 24 simulations unchanged. With bent answers: b 0.991, e +0.0085
+  +high   b 0.996 ± 0.010, e -0.0194 ± 0.0030, w +0.0003 ± 0.0012, a -0.0105 ± 0.0017, h +0.10 ± 0.06 (should be b 1.00, e -0.0144, a -0.0145)   against the same 24 simulations unchanged. With bent answers: b 0.998, e -0.0174
+  the fast mocks, read with the simulations: b 1.171 ± 0.016, e +0.0446 ± 0.0076, w -0.0057 ± 0.0020, a -0.0106 ± 0.0036, h -0.60 ± 0.16
+  the recipe r01 read with r00: b 1.015 ± 0.021, e +0.0056 ± 0.0081, w -0.0052 ± 0.0015, a -0.0038 ± 0.0038, h +0.03 ± 0.15, what is left 0.7
+  the recipe r02 read with r00: b 0.997 ± 0.016, e -0.0135 ± 0.0082, w +0.0078 ± 0.0018, a +0.0059 ± 0.0039, h +0.32 ± 0.16, what is left 1.5
+  the recipe r03 read with r00: b 0.980 ± 0.017, e -0.0054 ± 0.0052, w -0.0032 ± 0.0016, a +0.0022 ± 0.0022, h +0.15 ± 0.12, what is left 0.2
+  the recipe r04 read with r00: b 0.972 ± 0.011, e -0.0139 ± 0.0027, w +0.0026 ± 0.0010, a +0.0064 ± 0.0014, h +0.25 ± 0.09, what is left 0.3
+  the recipe r05 read with r00: b 1.003 ± 0.011, e +0.0008 ± 0.0029, w -0.0002 ± 0.0012, a +0.0001 ± 0.0015, h -0.03 ± 0.06, what is left 0.3
+  the recipe r06 read with r00: b 0.998 ± 0.011, e -0.0037 ± 0.0035, w +0.0023 ± 0.0015, a +0.0015 ± 0.0017, h +0.09 ± 0.09, what is left 0.2
+  the recipe r07 read with r00: b 1.012 ± 0.003, e +0.0014 ± 0.0016, w +0.0025 ± 0.0007, a -0.0007 ± 0.0007, h -0.18 ± 0.03, what is left 0.1
+  the recipe r08 read with r00: b 0.988 ± 0.006, e -0.0017 ± 0.0018, w -0.0019 ± 0.0004, a +0.0008 ± 0.0009, h +0.23 ± 0.03, what is left 0.2
+  the recipe r09 read with r00: b 0.990 ± 0.008, e -0.0024 ± 0.0023, w +0.0012 ± 0.0011, a +0.0015 ± 0.0010, h -0.10 ± 0.05, what is left 0.2
+  the recipe r10 read with r00: b 0.993 ± 0.007, e -0.0042 ± 0.0014, w -0.0023 ± 0.0008, a +0.0020 ± 0.0007, h +0.48 ± 0.04, what is left 0.2
+  the recipe r11 read with r00: b 1.027 ± 0.013, e +0.0021 ± 0.0042, w +0.0036 ± 0.0015, a -0.0001 ± 0.0020, h -0.13 ± 0.09, what is left 0.5
+  the recipe r12 read with r00: b 0.941 ± 0.016, e -0.0090 ± 0.0060, w -0.0039 ± 0.0011, a +0.0041 ± 0.0028, h +0.35 ± 0.13, what is left 0.6
+  the recipe r13 read with r00: b 0.999 ± 0.004, e +0.0000 ± 0.0013, w -0.0001 ± 0.0004, a -0.0000 ± 0.0006, h +0.00 ± 0.03, what is left 0.0
+  the recipe r14 read with r00: b 1.000 ± 0.004, e +0.0000 ± 0.0014, w -0.0002 ± 0.0004, a -0.0002 ± 0.0006, h +0.00 ± 0.03, what is left 0.0
+--- BOSS2, z = 0.63, main: b ± 0.105, e ± 0.0342, 2048 fast mocks, 24 simulations
+  the simulations themselves (r00): b 0.974 ± 0.016, e -0.0056 ± 0.0063, w +0.0002 ± 0.0021, a +0.0027 ± 0.0022, h +0.05 ± 0.04 | scatter of one: 0.094, 0.0362
+  -slow   b 0.805 ± 0.008, e +0.0033 ± 0.0026, w -0.0003 ± 0.0007, a -0.0013 ± 0.0011, h +0.02 ± 0.03 (should be b 0.80, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.803, e +0.0016
+  -fast   b 1.205 ± 0.007, e +0.0033 ± 0.0026, w -0.0003 ± 0.0005, a -0.0013 ± 0.0011, h +0.02 ± 0.02 (should be b 1.20, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.203, e +0.0018
+  -weak   b 1.000 ± 0.008, e +0.0000 ± 0.0088, w +0.1000 ± 0.0018, a -0.0000 ± 0.0030, h -0.00 ± 0.07 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.000, e -0.0008
+  -hot    b 1.061 ± 0.018, e +0.0284 ± 0.0062, w -0.0011 ± 0.0019, a -0.0110 ± 0.0027, h +0.27 ± 0.04 (should be b 1.06, e +0.0284, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.061, e +0.0292
+  +flat   b 0.999 ± 0.017, e -0.0522 ± 0.0043, w +0.0015 ± 0.0019, a +0.0010 ± 0.0021, h +0.02 ± 0.05 (should be b 1.00, e -0.0500, a -0.0004)   against the same 24 simulations unchanged. With bent answers: b 1.000, e -0.0511
+  +tall   b 0.999 ± 0.008, e +0.0478 ± 0.0037, w +0.0015 ± 0.0006, a +0.0010 ± 0.0015, h +0.02 ± 0.05 (should be b 1.00, e +0.0500, a +0.0004)   against the same 24 simulations unchanged. With bent answers: b 1.001, e +0.0485
+  +near   b 1.005 ± 0.014, e -0.0047 ± 0.0049, w +0.0040 ± 0.0012, a -0.0271 ± 0.0023, h +0.11 ± 0.06 (should be b 1.00, e +0.0000, a -0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.004, e -0.0024
+  +wide   b 1.005 ± 0.005, e -0.0047 ± 0.0018, w +0.0040 ± 0.0012, a +0.0329 ± 0.0008, h +0.11 ± 0.05 (should be b 1.00, e +0.0000, a +0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.002, e -0.0018
+  +low    b 1.003 ± 0.008, e +0.0146 ± 0.0030, w +0.0023 ± 0.0009, a +0.0215 ± 0.0013, h +0.09 ± 0.05 (should be b 1.00, e +0.0190, a +0.0193)   against the same 24 simulations unchanged. With bent answers: b 1.001, e +0.0165
+  +high   b 0.993 ± 0.013, e -0.0274 ± 0.0048, w +0.0017 ± 0.0017, a -0.0179 ± 0.0021, h +0.12 ± 0.06 (should be b 1.00, e -0.0204, a -0.0216)   against the same 24 simulations unchanged. With bent answers: b 0.993, e -0.0257
+  the fast mocks, read with the simulations: b 1.127 ± 0.016, e +0.0707 ± 0.0064, w -0.0225 ± 0.0021, a -0.0336 ± 0.0023, h -0.01 ± 0.04
+  the recipe r01 read with r00: b 1.012 ± 0.014, e +0.0010 ± 0.0059, w -0.0044 ± 0.0019, a -0.0015 ± 0.0023, h +0.01 ± 0.06, what is left 0.9
+  the recipe r02 read with r00: b 1.030 ± 0.021, e +0.0036 ± 0.0099, w +0.0116 ± 0.0016, a -0.0011 ± 0.0042, h +0.12 ± 0.08, what is left 1.3
+  the recipe r03 read with r00: b 0.999 ± 0.006, e -0.0008 ± 0.0028, w -0.0019 ± 0.0010, a -0.0000 ± 0.0014, h +0.04 ± 0.03, what is left 0.1
+  the recipe r04 read with r00: b 1.011 ± 0.012, e -0.0011 ± 0.0038, w +0.0038 ± 0.0010, a +0.0002 ± 0.0018, h +0.04 ± 0.03, what is left 0.3
+  the recipe r05 read with r00: b 0.998 ± 0.012, e -0.0006 ± 0.0040, w -0.0017 ± 0.0006, a +0.0003 ± 0.0017, h +0.03 ± 0.04, what is left 0.2
+  the recipe r06 read with r00: b 1.005 ± 0.008, e +0.0002 ± 0.0029, w +0.0018 ± 0.0007, a -0.0000 ± 0.0012, h +0.02 ± 0.02, what is left 0.2
+  the recipe r07 read with r00: b 0.992 ± 0.003, e -0.0031 ± 0.0012, w +0.0007 ± 0.0003, a +0.0013 ± 0.0006, h -0.02 ± 0.01, what is left 0.1
+  the recipe r08 read with r00: b 1.004 ± 0.004, e +0.0036 ± 0.0017, w -0.0002 ± 0.0006, a -0.0012 ± 0.0007, h +0.05 ± 0.01, what is left 0.1
+  the recipe r09 read with r00: b 0.995 ± 0.007, e -0.0027 ± 0.0021, w -0.0002 ± 0.0008, a +0.0007 ± 0.0007, h -0.03 ± 0.02, what is left 0.3
+  the recipe r10 read with r00: b 1.019 ± 0.010, e +0.0092 ± 0.0033, w -0.0005 ± 0.0009, a -0.0034 ± 0.0014, h +0.16 ± 0.03, what is left 0.3
+  the recipe r11 read with r00: b 1.034 ± 0.015, e +0.0072 ± 0.0043, w -0.0024 ± 0.0011, a -0.0015 ± 0.0018, h -0.08 ± 0.03, what is left 0.6
+  the recipe r12 read with r00: b 1.003 ± 0.009, e +0.0094 ± 0.0039, w -0.0028 ± 0.0011, a -0.0040 ± 0.0014, h +0.05 ± 0.06, what is left 0.6
+  the recipe r13 read with r00: b 1.002 ± 0.002, e +0.0010 ± 0.0006, w +0.0007 ± 0.0003, a -0.0003 ± 0.0003, h +0.00 ± 0.00, what is left 0.0
+  the recipe r14 read with r00: b 1.000 ± 0.002, e +0.0010 ± 0.0004, w +0.0004 ± 0.0003, a -0.0003 ± 0.0002, h +0.00 ± 0.01, what is left 0.0
+--- BOSS2, z = 0.63, motions known: b ± 0.096, e ± 0.0285, 2048 fast mocks, 24 simulations
+  the simulations themselves (r00): b 0.978 ± 0.015, e -0.0037 ± 0.0059, w +0.0001 ± 0.0021, a +0.0019 ± 0.0020 | scatter of one: 0.085, 0.0306
+  -slow   b 0.807 ± 0.007, e +0.0041 ± 0.0016, w -0.0004 ± 0.0007, a -0.0016 ± 0.0008 (should be b 0.80, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.803, e +0.0016
+  -fast   b 1.207 ± 0.006, e +0.0041 ± 0.0019, w -0.0004 ± 0.0005, a -0.0016 ± 0.0009 (should be b 1.20, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.203, e +0.0018
+  -weak   b 1.000 ± 0.005, e +0.0000 ± 0.0066, w +0.1000 ± 0.0018, a -0.0000 ± 0.0021 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.001, e -0.0000
+  -hot    b 1.084 ± 0.015, e +0.0388 ± 0.0047, w -0.0014 ± 0.0019, a -0.0151 ± 0.0022 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.080, e +0.0388
+  +flat   b 1.001 ± 0.013, e -0.0513 ± 0.0025, w +0.0015 ± 0.0019, a +0.0007 ± 0.0014 (should be b 1.00, e -0.0500, a -0.0004)   against the same 24 simulations unchanged. With bent answers: b 1.001, e -0.0508
+  +tall   b 1.001 ± 0.005, e +0.0487 ± 0.0020, w +0.0015 ± 0.0006, a +0.0007 ± 0.0008 (should be b 1.00, e +0.0500, a +0.0004)   against the same 24 simulations unchanged. With bent answers: b 1.002, e +0.0493
+  +near   b 1.014 ± 0.010, e -0.0004 ± 0.0029, w +0.0038 ± 0.0012, a -0.0288 ± 0.0015 (should be b 1.00, e +0.0000, a -0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.007, e -0.0001
+  +wide   b 1.014 ± 0.005, e -0.0004 ± 0.0009, w +0.0038 ± 0.0012, a +0.0312 ± 0.0005 (should be b 1.00, e +0.0000, a +0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.004, e -0.0003
+  +low    b 1.010 ± 0.005, e +0.0181 ± 0.0013, w +0.0021 ± 0.0009, a +0.0202 ± 0.0007 (should be b 1.00, e +0.0190, a +0.0193)   against the same 24 simulations unchanged. With bent answers: b 1.005, e +0.0182
+  +high   b 1.003 ± 0.009, e -0.0229 ± 0.0028, w +0.0015 ± 0.0017, a -0.0197 ± 0.0013 (should be b 1.00, e -0.0204, a -0.0216)   against the same 24 simulations unchanged. With bent answers: b 0.999, e -0.0225
+  the fast mocks, read with the simulations: b 1.126 ± 0.016, e +0.0705 ± 0.0059, w -0.0224 ± 0.0021, a -0.0335 ± 0.0021
+  the recipe r01 read with r00: b 1.013 ± 0.012, e +0.0014 ± 0.0056, w -0.0044 ± 0.0020, a -0.0016 ± 0.0021, what is left 0.9
+  the recipe r02 read with r00: b 1.040 ± 0.016, e +0.0082 ± 0.0072, w +0.0114 ± 0.0016, a -0.0029 ± 0.0032, what is left 1.4
+  the recipe r03 read with r00: b 1.003 ± 0.005, e +0.0007 ± 0.0019, w -0.0020 ± 0.0010, a -0.0006 ± 0.0010, what is left 0.2
+  the recipe r04 read with r00: b 1.015 ± 0.011, e +0.0006 ± 0.0029, w +0.0037 ± 0.0010, a -0.0004 ± 0.0015, what is left 0.3
+  the recipe r05 read with r00: b 1.001 ± 0.011, e +0.0007 ± 0.0029, w -0.0018 ± 0.0007, a -0.0002 ± 0.0014, what is left 0.2
+  the recipe r06 read with r00: b 1.007 ± 0.007, e +0.0008 ± 0.0024, w +0.0018 ± 0.0006, a -0.0003 ± 0.0011, what is left 0.2
+  the recipe r07 read with r00: b 0.990 ± 0.003, e -0.0037 ± 0.0011, w +0.0007 ± 0.0003, a +0.0016 ± 0.0005, what is left 0.1
+  the recipe r08 read with r00: b 1.008 ± 0.004, e +0.0055 ± 0.0015, w -0.0003 ± 0.0006, a -0.0020 ± 0.0007, what is left 0.1
+  the recipe r09 read with r00: b 0.992 ± 0.007, e -0.0040 ± 0.0016, w -0.0001 ± 0.0008, a +0.0012 ± 0.0006, what is left 0.3
+  the recipe r10 read with r00: b 1.032 ± 0.008, e +0.0152 ± 0.0025, w -0.0007 ± 0.0009, a -0.0058 ± 0.0011, what is left 0.5
+  the recipe r11 read with r00: b 1.027 ± 0.013, e +0.0043 ± 0.0035, w -0.0023 ± 0.0011, a -0.0004 ± 0.0015, what is left 0.7
+  the recipe r12 read with r00: b 1.008 ± 0.005, e +0.0113 ± 0.0021, w -0.0028 ± 0.0012, a -0.0047 ± 0.0008, what is left 0.6
+  the recipe r13 read with r00: b 1.002 ± 0.002, e +0.0011 ± 0.0005, w +0.0007 ± 0.0003, a -0.0003 ± 0.0002, what is left 0.0
+  the recipe r14 read with r00: b 1.000 ± 0.002, e +0.0010 ± 0.0005, w +0.0004 ± 0.0003, a -0.0003 ± 0.0002, what is left 0.0
+--- BOSS2, z = 0.63, motions free: b ± 0.131, e ± 0.0492, 2048 fast mocks, 24 simulations
+  the simulations themselves (r00): b 0.962 ± 0.021, e -0.0109 ± 0.0087, w +0.0004 ± 0.0020, a +0.0048 ± 0.0032, h +0.19 ± 0.13 | scatter of one: 0.129, 0.0547
+  -slow   b 0.801 ± 0.013, e +0.0013 ± 0.0054, w -0.0003 ± 0.0006, a -0.0005 ± 0.0022, h +0.07 ± 0.11 (should be b 0.80, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.802, e +0.0014
+  -fast   b 1.201 ± 0.011, e +0.0013 ± 0.0048, w -0.0003 ± 0.0005, a -0.0005 ± 0.0019, h +0.07 ± 0.08 (should be b 1.20, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.202, e +0.0018
+  -weak   b 1.000 ± 0.022, e +0.0000 ± 0.0154, w +0.1000 ± 0.0016, a -0.0000 ± 0.0056, h -0.00 ± 0.25 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.997, e -0.0023
+  -hot    b 1.000 ± 0.026, e +0.0000 ± 0.0104, w -0.0000 ± 0.0018, a -0.0000 ± 0.0043, h +1.00 ± 0.15 (should be b 1.00, e -0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.000, e +0.0001
+  +flat   b 0.994 ± 0.027, e -0.0547 ± 0.0095, w +0.0016 ± 0.0019, a +0.0020 ± 0.0041, h +0.09 ± 0.19 (should be b 1.00, e -0.0500, a -0.0004)   against the same 24 simulations unchanged. With bent answers: b 0.998, e -0.0522
+  +tall   b 0.994 ± 0.018, e +0.0453 ± 0.0085, w +0.0016 ± 0.0005, a +0.0020 ± 0.0034, h +0.09 ± 0.17 (should be b 1.00, e +0.0500, a +0.0004)   against the same 24 simulations unchanged. With bent answers: b 0.994, e +0.0455
+  +near   b 0.980 ± 0.027, e -0.0163 ± 0.0109, w +0.0044 ± 0.0013, a -0.0226 ± 0.0046, h +0.41 ± 0.22 (should be b 1.00, e +0.0000, a -0.0300)   against the same 24 simulations unchanged. With bent answers: b 0.985, e -0.0124
+  +wide   b 0.980 ± 0.013, e -0.0163 ± 0.0064, w +0.0044 ± 0.0013, a +0.0374 ± 0.0026, h +0.41 ± 0.17 (should be b 1.00, e +0.0000, a +0.0300)   against the same 24 simulations unchanged. With bent answers: b 0.991, e -0.0076
+  +low    b 0.982 ± 0.018, e +0.0051 ± 0.0082, w +0.0026 ± 0.0010, a +0.0252 ± 0.0033, h +0.33 ± 0.19 (should be b 1.00, e +0.0190, a +0.0193)   against the same 24 simulations unchanged. With bent answers: b 0.990, e +0.0109
+  +high   b 0.967 ± 0.026, e -0.0395 ± 0.0109, w +0.0022 ± 0.0017, a -0.0132 ± 0.0045, h +0.43 ± 0.22 (should be b 1.00, e -0.0204, a -0.0216)   against the same 24 simulations unchanged. With bent answers: b 0.971, e -0.0372
+  the fast mocks, read with the simulations: b 1.128 ± 0.021, e +0.0713 ± 0.0088, w -0.0225 ± 0.0020, a -0.0338 ± 0.0033, h -0.02 ± 0.14
+  the recipe r01 read with r00: b 1.010 ± 0.026, e -0.0000 ± 0.0103, w -0.0043 ± 0.0019, a -0.0011 ± 0.0040, h +0.04 ± 0.24, what is left 0.9
+  the recipe r02 read with r00: b 1.004 ± 0.036, e -0.0087 ± 0.0177, w +0.0120 ± 0.0017, a +0.0037 ± 0.0072, h +0.44 ± 0.29, what is left 1.3
+  the recipe r03 read with r00: b 0.990 ± 0.012, e -0.0049 ± 0.0058, w -0.0018 ± 0.0010, a +0.0016 ± 0.0026, h +0.14 ± 0.11, what is left 0.1
+  the recipe r04 read with r00: b 1.002 ± 0.017, e -0.0057 ± 0.0065, w +0.0039 ± 0.0011, a +0.0020 ± 0.0028, h +0.16 ± 0.10, what is left 0.3
+  the recipe r05 read with r00: b 0.991 ± 0.018, e -0.0039 ± 0.0077, w -0.0016 ± 0.0005, a +0.0016 ± 0.0031, h +0.12 ± 0.14, what is left 0.2
+  the recipe r06 read with r00: b 1.002 ± 0.012, e -0.0014 ± 0.0047, w +0.0019 ± 0.0007, a +0.0006 ± 0.0019, h +0.06 ± 0.08, what is left 0.2
+  the recipe r07 read with r00: b 0.995 ± 0.004, e -0.0014 ± 0.0016, w +0.0007 ± 0.0003, a +0.0007 ± 0.0007, h -0.06 ± 0.02, what is left 0.1
+  the recipe r08 read with r00: b 0.992 ± 0.006, e -0.0017 ± 0.0028, w -0.0000 ± 0.0006, a +0.0009 ± 0.0011, h +0.19 ± 0.05, what is left 0.1
+  the recipe r09 read with r00: b 1.002 ± 0.011, e +0.0007 ± 0.0042, w -0.0003 ± 0.0007, a -0.0006 ± 0.0015, h -0.12 ± 0.08, what is left 0.3
+  the recipe r10 read with r00: b 0.984 ± 0.017, e -0.0072 ± 0.0062, w +0.0001 ± 0.0008, a +0.0029 ± 0.0025, h +0.58 ± 0.11, what is left 0.2
+  the recipe r11 read with r00: b 1.051 ± 0.021, e +0.0153 ± 0.0069, w -0.0027 ± 0.0011, a -0.0047 ± 0.0028, h -0.29 ± 0.11, what is left 0.6
+  the recipe r12 read with r00: b 0.992 ± 0.022, e +0.0043 ± 0.0098, w -0.0026 ± 0.0010, a -0.0020 ± 0.0036, h +0.18 ± 0.22, what is left 0.6
+  the recipe r13 read with r00: b 1.002 ± 0.002, e +0.0009 ± 0.0008, w +0.0007 ± 0.0003, a -0.0003 ± 0.0003, h +0.00 ± 0.01, what is left 0.0
+  the recipe r14 read with r00: b 1.000 ± 0.001, e +0.0010 ± 0.0008, w +0.0004 ± 0.0003, a -0.0003 ± 0.0003, h +0.00 ± 0.02, what is left 0.0
+--- LRG1, z = 0.52, main: b ± 0.142, e ± 0.0384, 1000 fast mocks, 24 simulations
+  the simulations themselves (r00): b 0.990 ± 0.028, e +0.0026 ± 0.0048, w +0.0006 ± 0.0032, a -0.0009 ± 0.0028, h +0.00 ± 0.05 | scatter of one: 0.138, 0.0351
+  -slow   b 0.803 ± 0.008, e +0.0014 ± 0.0028, w +0.0000 ± 0.0009, a -0.0002 ± 0.0014, h +0.02 ± 0.02 (should be b 0.80, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.802, e +0.0010
+  -fast   b 1.203 ± 0.006, e +0.0014 ± 0.0018, w +0.0000 ± 0.0015, a -0.0002 ± 0.0009, h +0.02 ± 0.05 (should be b 1.20, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.205, e +0.0011
+  -weak   b 1.000 ± 0.009, e +0.0000 ± 0.0046, w +0.1000 ± 0.0020, a -0.0000 ± 0.0025, h -0.00 ± 0.06 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.001, e +0.0003
+  -hot    b 1.114 ± 0.005, e +0.0397 ± 0.0021, w +0.0047 ± 0.0023, a -0.0163 ± 0.0012, h +0.17 ± 0.02 (should be b 1.11, e +0.0397, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.110, e +0.0405
+  +flat   b 1.002 ± 0.011, e -0.0533 ± 0.0039, w +0.0004 ± 0.0011, a +0.0014 ± 0.0018, h +0.04 ± 0.03 (should be b 1.00, e -0.0500, a -0.0016)   against the same 24 simulations unchanged. With bent answers: b 1.000, e -0.0524
+  +tall   b 1.002 ± 0.011, e +0.0467 ± 0.0036, w +0.0004 ± 0.0019, a +0.0014 ± 0.0019, h +0.04 ± 0.04 (should be b 1.00, e +0.0500, a +0.0016)   against the same 24 simulations unchanged. With bent answers: b 1.002, e +0.0475
+  +near   b 1.030 ± 0.014, e +0.0010 ± 0.0041, w +0.0018 ± 0.0013, a -0.0307 ± 0.0015, h +0.04 ± 0.06 (should be b 1.00, e +0.0000, a -0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.017, e +0.0005
+  +wide   b 1.030 ± 0.014, e +0.0010 ± 0.0037, w +0.0018 ± 0.0013, a +0.0293 ± 0.0018, h +0.04 ± 0.04 (should be b 1.00, e +0.0000, a +0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.019, e +0.0004
+  +low    b 1.008 ± 0.010, e +0.0137 ± 0.0028, w +0.0008 ± 0.0015, a +0.0170 ± 0.0015, h +0.05 ± 0.04 (should be b 1.00, e +0.0164, a +0.0164)   against the same 24 simulations unchanged. With bent answers: b 1.003, e +0.0135
+  +high   b 1.018 ± 0.010, e -0.0177 ± 0.0029, w +0.0019 ± 0.0012, a -0.0180 ± 0.0010, h +0.02 ± 0.04 (should be b 1.00, e -0.0179, a -0.0185)   against the same 24 simulations unchanged. With bent answers: b 1.012, e -0.0178
+  the fast mocks, read with the simulations: b 1.105 ± 0.028, e +0.0507 ± 0.0049, w -0.0179 ± 0.0032, a -0.0219 ± 0.0028, h +0.25 ± 0.05
+  the recipe r01 read with r00: b 0.993 ± 0.024, e +0.0075 ± 0.0075, w +0.0002 ± 0.0026, a -0.0019 ± 0.0036, h +0.01 ± 0.04, what is left 0.9
+  the recipe r02 read with r00: b 1.018 ± 0.027, e +0.0008 ± 0.0049, w +0.0177 ± 0.0034, a +0.0019 ± 0.0029, h +0.07 ± 0.06, what is left 1.0
+  the recipe r03 read with r00: b 1.000 ± 0.010, e +0.0011 ± 0.0017, w -0.0030 ± 0.0020, a -0.0006 ± 0.0007, h +0.03 ± 0.03, what is left 0.4
+  the recipe r04 read with r00: b 1.007 ± 0.011, e -0.0031 ± 0.0040, w +0.0023 ± 0.0007, a +0.0008 ± 0.0017, h +0.04 ± 0.03, what is left 0.4
+  the recipe r05 read with r00: b 1.002 ± 0.009, e +0.0026 ± 0.0028, w -0.0020 ± 0.0017, a -0.0006 ± 0.0016, h +0.00 ± 0.03, what is left 0.3
+  the recipe r06 read with r00: b 0.996 ± 0.009, e -0.0053 ± 0.0027, w +0.0011 ± 0.0017, a +0.0015 ± 0.0010, h +0.06 ± 0.03, what is left 0.5
+  the recipe r07 read with r00: b 0.992 ± 0.006, e -0.0034 ± 0.0011, w +0.0010 ± 0.0010, a +0.0018 ± 0.0008, h -0.06 ± 0.01, what is left 0.1
+  the recipe r08 read with r00: b 1.010 ± 0.006, e +0.0038 ± 0.0022, w -0.0002 ± 0.0007, a -0.0014 ± 0.0011, h +0.06 ± 0.02, what is left 0.2
+  the recipe r09 read with r00: b 0.981 ± 0.008, e -0.0063 ± 0.0024, w -0.0002 ± 0.0007, a +0.0029 ± 0.0013, h -0.04 ± 0.01, what is left 0.3
+  the recipe r10 read with r00: b 1.040 ± 0.012, e +0.0118 ± 0.0030, w -0.0004 ± 0.0014, a -0.0052 ± 0.0014, h +0.11 ± 0.03, what is left 0.3
+  the recipe r11 read with r00: b 1.015 ± 0.008, e -0.0038 ± 0.0021, w -0.0009 ± 0.0012, a +0.0024 ± 0.0014, h -0.04 ± 0.03, what is left 0.6
+  the recipe r12 read with r00: b 0.979 ± 0.009, e +0.0006 ± 0.0030, w -0.0009 ± 0.0014, a +0.0002 ± 0.0014, h +0.05 ± 0.03, what is left 0.8
+  the recipe r13 read with r00: b 0.996 ± 0.002, e -0.0008 ± 0.0007, w -0.0005 ± 0.0003, a +0.0003 ± 0.0003, h +0.01 ± 0.00, what is left 0.0
+  the recipe r14 read with r00: b 1.000 ± 0.002, e +0.0003 ± 0.0004, w +0.0001 ± 0.0003, a -0.0000 ± 0.0002, h -0.01 ± 0.01, what is left 0.0
+  DESI's fibres: b 0.940 ± 0.011, e -0.0101 ± 0.0036, w +0.0065 ± 0.0016, a +0.0093 ± 0.0018, h -0.21 ± 0.04
+  DESI's own mocks (abacus), without the fibres' effect, read with our surveys: b 1.013 ± 0.019, e -0.0072 ± 0.0063, w +0.0041 ± 0.0018, a +0.0003 ± 0.0031, h +0.02 ± 0.05, what is left 1.1 | twice the errors for our surveys, the fibres and the recipes: 0.087 and 0.0255
+--- LRG1, z = 0.52, motions known: b ± 0.121, e ± 0.0293, 1000 fast mocks, 24 simulations
+  the simulations themselves (r00): b 0.990 ± 0.023, e +0.0027 ± 0.0034, w +0.0006 ± 0.0031, a -0.0010 ± 0.0025 | scatter of one: 0.118, 0.0277
+  -slow   b 0.807 ± 0.006, e +0.0026 ± 0.0020, w +0.0002 ± 0.0009, a -0.0007 ± 0.0011 (should be b 0.80, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.802, e +0.0014
+  -fast   b 1.207 ± 0.005, e +0.0026 ± 0.0014, w +0.0002 ± 0.0014, a -0.0007 ± 0.0010 (should be b 1.20, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.206, e +0.0017
+  -weak   b 1.000 ± 0.008, e +0.0000 ± 0.0060, w +0.1000 ± 0.0018, a -0.0000 ± 0.0029 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.001, e +0.0003
+  -hot    b 1.138 ± 0.005, e +0.0478 ± 0.0023, w +0.0057 ± 0.0022, a -0.0197 ± 0.0013 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.122, e +0.0469
+  +flat   b 1.007 ± 0.009, e -0.0516 ± 0.0029, w +0.0006 ± 0.0010, a +0.0007 ± 0.0013 (should be b 1.00, e -0.0500, a -0.0016)   against the same 24 simulations unchanged. With bent answers: b 1.001, e -0.0514
+  +tall   b 1.007 ± 0.007, e +0.0484 ± 0.0024, w +0.0006 ± 0.0017, a +0.0007 ± 0.0015 (should be b 1.00, e +0.0500, a +0.0016)   against the same 24 simulations unchanged. With bent answers: b 1.004, e +0.0490
+  +near   b 1.036 ± 0.007, e +0.0031 ± 0.0018, w +0.0020 ± 0.0010, a -0.0316 ± 0.0007 (should be b 1.00, e +0.0000, a -0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.014, e +0.0009
+  +wide   b 1.036 ± 0.009, e +0.0031 ± 0.0025, w +0.0020 ± 0.0013, a +0.0284 ± 0.0013 (should be b 1.00, e +0.0000, a +0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.019, e +0.0015
+  +low    b 1.015 ± 0.008, e +0.0160 ± 0.0022, w +0.0011 ± 0.0014, a +0.0160 ± 0.0013 (should be b 1.00, e +0.0164, a +0.0164)   against the same 24 simulations unchanged. With bent answers: b 1.008, e +0.0155
+  +high   b 1.021 ± 0.006, e -0.0165 ± 0.0016, w +0.0020 ± 0.0010, a -0.0185 ± 0.0006 (should be b 1.00, e -0.0179, a -0.0185)   against the same 24 simulations unchanged. With bent answers: b 1.010, e -0.0175
+  the fast mocks, read with the simulations: b 1.140 ± 0.023, e +0.0629 ± 0.0035, w -0.0165 ± 0.0031, a -0.0269 ± 0.0025
+  the recipe r01 read with r00: b 0.994 ± 0.022, e +0.0079 ± 0.0063, w +0.0003 ± 0.0025, a -0.0021 ± 0.0032, what is left 0.9
+  the recipe r02 read with r00: b 1.028 ± 0.030, e +0.0042 ± 0.0054, w +0.0181 ± 0.0032, a +0.0005 ± 0.0033, what is left 1.1
+  the recipe r03 read with r00: b 1.003 ± 0.008, e +0.0023 ± 0.0010, w -0.0029 ± 0.0018, a -0.0011 ± 0.0009, what is left 0.4
+  the recipe r04 read with r00: b 1.013 ± 0.008, e -0.0012 ± 0.0032, w +0.0025 ± 0.0005, a +0.0000 ± 0.0013, what is left 0.4
+  the recipe r05 read with r00: b 1.002 ± 0.008, e +0.0026 ± 0.0022, w -0.0020 ± 0.0016, a -0.0006 ± 0.0015, what is left 0.3
+  the recipe r06 read with r00: b 1.005 ± 0.005, e -0.0022 ± 0.0022, w +0.0015 ± 0.0017, a +0.0003 ± 0.0009, what is left 0.6
+  the recipe r07 read with r00: b 0.984 ± 0.006, e -0.0061 ± 0.0011, w +0.0007 ± 0.0010, a +0.0029 ± 0.0008, what is left 0.2
+  the recipe r08 read with r00: b 1.019 ± 0.004, e +0.0068 ± 0.0016, w +0.0002 ± 0.0007, a -0.0027 ± 0.0009, what is left 0.2
+  the recipe r09 read with r00: b 0.976 ± 0.009, e -0.0081 ± 0.0026, w -0.0004 ± 0.0008, a +0.0037 ± 0.0014, what is left 0.3
+  the recipe r10 read with r00: b 1.056 ± 0.010, e +0.0171 ± 0.0022, w +0.0002 ± 0.0012, a -0.0074 ± 0.0011, what is left 0.5
+  the recipe r11 read with r00: b 1.010 ± 0.008, e -0.0055 ± 0.0021, w -0.0011 ± 0.0011, a +0.0031 ± 0.0015, what is left 0.6
+  the recipe r12 read with r00: b 0.986 ± 0.007, e +0.0030 ± 0.0023, w -0.0007 ± 0.0013, a -0.0008 ± 0.0011, what is left 0.8
+  the recipe r13 read with r00: b 0.997 ± 0.002, e -0.0004 ± 0.0006, w -0.0004 ± 0.0003, a +0.0002 ± 0.0003, what is left 0.0
+  the recipe r14 read with r00: b 0.999 ± 0.002, e -0.0001 ± 0.0003, w +0.0001 ± 0.0003, a +0.0001 ± 0.0002, what is left 0.0
+  DESI's fibres: b 0.912 ± 0.010, e -0.0201 ± 0.0029, w +0.0053 ± 0.0015, a +0.0134 ± 0.0015
+  DESI's own mocks (abacus), without the fibres' effect, read with our surveys: b 1.016 ± 0.020, e -0.0062 ± 0.0047, w +0.0042 ± 0.0018, a -0.0001 ± 0.0026, what is left 1.1 | twice the errors for our surveys, the fibres and the recipes: 0.104 and 0.0317
+--- LRG1, z = 0.52, motions free: b ± 0.252, e ± 0.0810, 1000 fast mocks, 24 simulations
+  the simulations themselves (r00): b 0.989 ± 0.060, e +0.0023 ± 0.0165, w +0.0005 ± 0.0043, a -0.0008 ± 0.0070, h +0.01 ± 0.32 | scatter of one: 0.298, 0.0937
+  -slow   b 0.787 ± 0.022, e -0.0043 ± 0.0080, w -0.0007 ± 0.0013, a +0.0021 ± 0.0035, h +0.15 ± 0.14 (should be b 0.80, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.785, e -0.0059
+  -fast   b 1.187 ± 0.036, e -0.0043 ± 0.0126, w -0.0007 ± 0.0025, a +0.0021 ± 0.0051, h +0.15 ± 0.28 (should be b 1.20, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.186, e -0.0045
+  -weak   b 1.000 ± 0.047, e +0.0000 ± 0.0137, w +0.1000 ± 0.0032, a -0.0000 ± 0.0060, h -0.00 ± 0.36 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.000, e -0.0005
+  -hot    b 1.000 ± 0.015, e -0.0000 ± 0.0052, w -0.0000 ± 0.0026, a +0.0000 ± 0.0022, h +1.00 ± 0.11 (should be b 1.00, e -0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.996, e -0.0029
+  +flat   b 0.978 ± 0.031, e -0.0615 ± 0.0110, w -0.0006 ± 0.0016, a +0.0048 ± 0.0047, h +0.21 ± 0.19 (should be b 1.00, e -0.0500, a -0.0016)   against the same 24 simulations unchanged. With bent answers: b 0.977, e -0.0622
+  +tall   b 0.978 ± 0.036, e +0.0385 ± 0.0121, w -0.0006 ± 0.0027, a +0.0048 ± 0.0051, h +0.21 ± 0.23 (should be b 1.00, e +0.0500, a +0.0016)   against the same 24 simulations unchanged. With bent answers: b 0.975, e +0.0369
+  +near   b 1.001 ± 0.051, e -0.0090 ± 0.0170, w +0.0006 ± 0.0028, a -0.0266 ± 0.0068, h +0.25 ± 0.33 (should be b 1.00, e +0.0000, a -0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.001, e -0.0083
+  +wide   b 1.001 ± 0.038, e -0.0090 ± 0.0121, w +0.0006 ± 0.0020, a +0.0334 ± 0.0052, h +0.25 ± 0.22 (should be b 1.00, e +0.0000, a +0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.003, e -0.0069
+  +low    b 0.976 ± 0.032, e +0.0026 ± 0.0111, w -0.0005 ± 0.0022, a +0.0215 ± 0.0047, h +0.28 ± 0.23 (should be b 1.00, e +0.0164, a +0.0164)   against the same 24 simulations unchanged. With bent answers: b 0.971, e +0.0011
+  +high   b 1.001 ± 0.037, e -0.0236 ± 0.0121, w +0.0012 ± 0.0021, a -0.0156 ± 0.0048, h +0.15 ± 0.24 (should be b 1.00, e -0.0179, a -0.0185)   against the same 24 simulations unchanged. With bent answers: b 1.001, e -0.0236
+  the fast mocks, read with the simulations: b 0.934 ± 0.060, e -0.0089 ± 0.0167, w -0.0250 ± 0.0043, a +0.0026 ± 0.0071, h +1.50 ± 0.32
+  the recipe r01 read with r00: b 0.987 ± 0.045, e +0.0056 ± 0.0155, w +0.0000 ± 0.0034, a -0.0012 ± 0.0066, h +0.05 ± 0.23, what is left 0.9
+  the recipe r02 read with r00: b 0.970 ± 0.041, e -0.0159 ± 0.0144, w +0.0157 ± 0.0047, a +0.0087 ± 0.0055, h +0.42 ± 0.33, what is left 1.1
+  the recipe r03 read with r00: b 0.982 ± 0.028, e -0.0051 ± 0.0086, w -0.0038 ± 0.0027, a +0.0020 ± 0.0031, h +0.16 ± 0.18, what is left 0.4
+  the recipe r04 read with r00: b 0.981 ± 0.031, e -0.0124 ± 0.0109, w +0.0012 ± 0.0016, a +0.0046 ± 0.0046, h +0.23 ± 0.20, what is left 0.4
+  the recipe r05 read with r00: b 1.002 ± 0.027, e +0.0025 ± 0.0096, w -0.0020 ± 0.0023, a -0.0006 ± 0.0040, h +0.00 ± 0.19, what is left 0.3
+  the recipe r06 read with r00: b 0.953 ± 0.028, e -0.0202 ± 0.0087, w -0.0007 ± 0.0023, a +0.0077 ± 0.0034, h +0.38 ± 0.17, what is left 0.6
+  the recipe r07 read with r00: b 1.029 ± 0.009, e +0.0095 ± 0.0021, w +0.0025 ± 0.0011, a -0.0035 ± 0.0011, h -0.33 ± 0.04, what is left 0.1
+  the recipe r08 read with r00: b 0.968 ± 0.015, e -0.0108 ± 0.0056, w -0.0019 ± 0.0008, a +0.0046 ± 0.0024, h +0.37 ± 0.09, what is left 0.2
+  the recipe r09 read with r00: b 1.006 ± 0.010, e +0.0024 ± 0.0040, w +0.0009 ± 0.0008, a -0.0007 ± 0.0017, h -0.22 ± 0.09, what is left 0.3
+  the recipe r10 read with r00: b 0.965 ± 0.027, e -0.0144 ± 0.0088, w -0.0035 ± 0.0020, a +0.0055 ± 0.0036, h +0.66 ± 0.16, what is left 0.3
+  the recipe r11 read with r00: b 1.040 ± 0.026, e +0.0047 ± 0.0086, w +0.0002 ± 0.0018, a -0.0011 ± 0.0035, h -0.21 ± 0.19, what is left 0.6
+  the recipe r12 read with r00: b 0.945 ± 0.028, e -0.0112 ± 0.0097, w -0.0024 ± 0.0019, a +0.0050 ± 0.0040, h +0.30 ± 0.19, what is left 0.8
+  the recipe r13 read with r00: b 0.991 ± 0.005, e -0.0027 ± 0.0016, w -0.0007 ± 0.0004, a +0.0011 ± 0.0006, h +0.05 ± 0.03, what is left 0.0
+  the recipe r14 read with r00: b 1.006 ± 0.005, e +0.0021 ± 0.0019, w +0.0004 ± 0.0004, a -0.0008 ± 0.0007, h -0.05 ± 0.04, what is left 0.0
+  DESI's fibres: b 1.082 ± 0.033, e +0.0391 ± 0.0120, w +0.0124 ± 0.0022, a -0.0110 ± 0.0051, h -1.24 ± 0.24
+  DESI's own mocks (abacus), without the fibres' effect, read with our surveys: b 0.999 ± 0.044, e -0.0122 ± 0.0178, w +0.0035 ± 0.0023, a +0.0024 ± 0.0075, h +0.13 ± 0.32, what is left 1.1 | twice the errors for our surveys, the fibres and the recipes: 0.162 and 0.0556
+--- LRG2, z = 0.71, main: b ± 0.103, e ± 0.0301, 1000 fast mocks, 24 simulations
+  the simulations themselves (r00): b 0.993 ± 0.031, e -0.0028 ± 0.0056, w +0.0010 ± 0.0031, a +0.0009 ± 0.0033, h +0.05 ± 0.03 | scatter of one: 0.120, 0.0301
+  -slow   b 0.806 ± 0.003, e +0.0017 ± 0.0017, w -0.0011 ± 0.0011, a -0.0011 ± 0.0009, h +0.01 ± 0.01 (should be b 0.80, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.804, e +0.0010
+  -fast   b 1.206 ± 0.003, e +0.0017 ± 0.0010, w -0.0011 ± 0.0005, a -0.0011 ± 0.0005, h +0.01 ± 0.02 (should be b 1.20, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.203, e +0.0011
+  -weak   b 1.000 ± 0.008, e -0.0000 ± 0.0030, w +0.1000 ± 0.0016, a +0.0000 ± 0.0012, h +0.00 ± 0.03 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.003, e -0.0002
+  -hot    b 1.079 ± 0.007, e +0.0272 ± 0.0045, w +0.0005 ± 0.0009, a -0.0107 ± 0.0023, h +0.31 ± 0.02 (should be b 1.08, e +0.0272, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.078, e +0.0278
+  +flat   b 1.003 ± 0.013, e -0.0520 ± 0.0033, w -0.0017 ± 0.0010, a +0.0002 ± 0.0017, h +0.02 ± 0.03 (should be b 1.00, e -0.0500, a -0.0006)   against the same 24 simulations unchanged. With bent answers: b 1.004, e -0.0504
+  +tall   b 1.003 ± 0.012, e +0.0480 ± 0.0029, w -0.0017 ± 0.0008, a +0.0002 ± 0.0015, h +0.02 ± 0.03 (should be b 1.00, e +0.0500, a +0.0006)   against the same 24 simulations unchanged. With bent answers: b 1.003, e +0.0493
+  +near   b 1.024 ± 0.012, e -0.0010 ± 0.0037, w +0.0006 ± 0.0008, a -0.0298 ± 0.0016, h +0.06 ± 0.05 (should be b 1.00, e +0.0000, a -0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.013, e -0.0002
+  +wide   b 1.024 ± 0.010, e -0.0010 ± 0.0026, w +0.0006 ± 0.0008, a +0.0302 ± 0.0010, h +0.06 ± 0.05 (should be b 1.00, e +0.0000, a +0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.011, e -0.0002
+  +low    b 1.010 ± 0.015, e +0.0143 ± 0.0032, w -0.0013 ± 0.0010, a +0.0235 ± 0.0014, h +0.08 ± 0.05 (should be b 1.00, e +0.0207, a +0.0213)   against the same 24 simulations unchanged. With bent answers: b 1.001, e +0.0152
+  +high   b 1.017 ± 0.012, e -0.0243 ± 0.0039, w -0.0005 ± 0.0008, a -0.0227 ± 0.0018, h +0.07 ± 0.05 (should be b 1.00, e -0.0220, a -0.0236)   against the same 24 simulations unchanged. With bent answers: b 1.010, e -0.0233
+  the fast mocks, read with the simulations: b 1.053 ± 0.031, e +0.0445 ± 0.0057, w -0.0071 ± 0.0031, a -0.0254 ± 0.0033, h +0.22 ± 0.03
+  the recipe r01 read with r00: b 0.985 ± 0.009, e -0.0049 ± 0.0050, w -0.0016 ± 0.0021, a +0.0022 ± 0.0024, h +0.05 ± 0.02, what is left 0.8
+  the recipe r02 read with r00: b 1.002 ± 0.009, e -0.0117 ± 0.0049, w +0.0137 ± 0.0027, a +0.0057 ± 0.0025, h +0.22 ± 0.02, what is left 1.5
+  the recipe r03 read with r00: b 1.003 ± 0.005, e +0.0019 ± 0.0025, w -0.0030 ± 0.0009, a -0.0012 ± 0.0012, h -0.00 ± 0.03, what is left 0.3
+  the recipe r04 read with r00: b 1.002 ± 0.007, e -0.0045 ± 0.0017, w +0.0010 ± 0.0015, a +0.0016 ± 0.0009, h +0.05 ± 0.02, what is left 0.5
+  the recipe r05 read with r00: b 0.993 ± 0.008, e +0.0007 ± 0.0019, w -0.0043 ± 0.0009, a -0.0004 ± 0.0011, h +0.02 ± 0.02, what is left 0.3
+  the recipe r06 read with r00: b 1.000 ± 0.007, e -0.0043 ± 0.0011, w +0.0008 ± 0.0019, a +0.0015 ± 0.0009, h +0.04 ± 0.03, what is left 0.3
+  the recipe r07 read with r00: b 0.990 ± 0.004, e -0.0036 ± 0.0010, w +0.0004 ± 0.0007, a +0.0014 ± 0.0005, h -0.07 ± 0.01, what is left 0.3
+  the recipe r08 read with r00: b 1.008 ± 0.005, e +0.0061 ± 0.0009, w -0.0021 ± 0.0012, a -0.0026 ± 0.0006, h +0.08 ± 0.01, what is left 0.2
+  the recipe r09 read with r00: b 0.992 ± 0.005, e -0.0046 ± 0.0013, w -0.0008 ± 0.0008, a +0.0015 ± 0.0004, h -0.00 ± 0.02, what is left 0.1
+  the recipe r10 read with r00: b 1.020 ± 0.003, e +0.0048 ± 0.0016, w -0.0009 ± 0.0011, a -0.0019 ± 0.0010, h +0.10 ± 0.01, what is left 0.2
+  the recipe r11 read with r00: b 1.006 ± 0.012, e -0.0063 ± 0.0032, w -0.0012 ± 0.0017, a +0.0027 ± 0.0019, h -0.01 ± 0.03, what is left 0.9
+  the recipe r12 read with r00: b 0.972 ± 0.007, e -0.0005 ± 0.0037, w -0.0040 ± 0.0010, a -0.0005 ± 0.0019, h +0.13 ± 0.02, what is left 0.9
+  the recipe r13 read with r00: b 1.001 ± 0.001, e -0.0007 ± 0.0004, w +0.0001 ± 0.0004, a +0.0003 ± 0.0002, h +0.00 ± 0.00, what is left 0.0
+  the recipe r14 read with r00: b 0.999 ± 0.002, e -0.0005 ± 0.0006, w -0.0002 ± 0.0004, a +0.0002 ± 0.0003, h +0.01 ± 0.00, what is left 0.0
+  DESI's fibres: b 0.971 ± 0.009, e -0.0110 ± 0.0031, w +0.0101 ± 0.0012, a +0.0103 ± 0.0014, h -0.19 ± 0.03
+  DESI's own mocks (abacus), without the fibres' effect, read with our surveys: b 0.965 ± 0.016, e -0.0071 ± 0.0051, w +0.0059 ± 0.0021, a -0.0029 ± 0.0023, h +0.11 ± 0.04, what is left 1.7 | twice the errors for our surveys, the fibres and the recipes: 0.064 and 0.0203
+--- LRG2, z = 0.71, motions known: b ± 0.089, e ± 0.0244, 1000 fast mocks, 24 simulations
+  the simulations themselves (r00): b 0.998 ± 0.031, e -0.0010 ± 0.0056, w +0.0011 ± 0.0031, a +0.0002 ± 0.0033 | scatter of one: 0.111, 0.0255
+  -slow   b 0.807 ± 0.002, e +0.0021 ± 0.0016, w -0.0011 ± 0.0011, a -0.0012 ± 0.0008 (should be b 0.80, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.805, e +0.0011
+  -fast   b 1.207 ± 0.003, e +0.0021 ± 0.0013, w -0.0011 ± 0.0005, a -0.0012 ± 0.0006 (should be b 1.20, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.203, e +0.0010
+  -weak   b 1.000 ± 0.007, e -0.0000 ± 0.0023, w +0.1000 ± 0.0016, a +0.0000 ± 0.0009 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.003, e +0.0002
+  -hot    b 1.114 ± 0.007, e +0.0393 ± 0.0044, w +0.0007 ± 0.0009, a -0.0155 ± 0.0023 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.105, e +0.0392
+  +flat   b 1.005 ± 0.010, e -0.0511 ± 0.0023, w -0.0017 ± 0.0010, a -0.0001 ± 0.0013 (should be b 1.00, e -0.0500, a -0.0006)   against the same 24 simulations unchanged. With bent answers: b 1.004, e -0.0502
+  +tall   b 1.005 ± 0.010, e +0.0489 ± 0.0024, w -0.0017 ± 0.0008, a -0.0001 ± 0.0014 (should be b 1.00, e +0.0500, a +0.0006)   against the same 24 simulations unchanged. With bent answers: b 1.004, e +0.0496
+  +near   b 1.032 ± 0.007, e +0.0015 ± 0.0022, w +0.0006 ± 0.0008, a -0.0308 ± 0.0010 (should be b 1.00, e +0.0000, a -0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.012, e +0.0006
+  +wide   b 1.032 ± 0.006, e +0.0015 ± 0.0020, w +0.0006 ± 0.0007, a +0.0292 ± 0.0008 (should be b 1.00, e +0.0000, a +0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.013, e +0.0005
+  +low    b 1.019 ± 0.010, e +0.0173 ± 0.0022, w -0.0012 ± 0.0009, a +0.0223 ± 0.0011 (should be b 1.00, e +0.0207, a +0.0213)   against the same 24 simulations unchanged. With bent answers: b 1.005, e +0.0168
+  +high   b 1.025 ± 0.006, e -0.0217 ± 0.0020, w -0.0004 ± 0.0009, a -0.0237 ± 0.0011 (should be b 1.00, e -0.0220, a -0.0236)   against the same 24 simulations unchanged. With bent answers: b 1.012, e -0.0221
+  the fast mocks, read with the simulations: b 1.078 ± 0.031, e +0.0533 ± 0.0056, w -0.0069 ± 0.0031, a -0.0289 ± 0.0033
+  the recipe r01 read with r00: b 0.991 ± 0.008, e -0.0028 ± 0.0051, w -0.0016 ± 0.0021, a +0.0013 ± 0.0025, what is left 0.8
+  the recipe r02 read with r00: b 1.027 ± 0.008, e -0.0031 ± 0.0045, w +0.0138 ± 0.0027, a +0.0023 ± 0.0024, what is left 1.9
+  the recipe r03 read with r00: b 1.003 ± 0.003, e +0.0018 ± 0.0021, w -0.0030 ± 0.0009, a -0.0011 ± 0.0011, what is left 0.3
+  the recipe r04 read with r00: b 1.007 ± 0.006, e -0.0028 ± 0.0019, w +0.0010 ± 0.0015, a +0.0009 ± 0.0011, what is left 0.5
+  the recipe r05 read with r00: b 0.995 ± 0.008, e +0.0015 ± 0.0020, w -0.0043 ± 0.0009, a -0.0007 ± 0.0012, what is left 0.3
+  the recipe r06 read with r00: b 1.004 ± 0.006, e -0.0027 ± 0.0018, w +0.0008 ± 0.0019, a +0.0009 ± 0.0013, what is left 0.3
+  the recipe r07 read with r00: b 0.982 ± 0.004, e -0.0064 ± 0.0010, w +0.0003 ± 0.0007, a +0.0025 ± 0.0005, what is left 0.3
+  the recipe r08 read with r00: b 1.017 ± 0.005, e +0.0093 ± 0.0009, w -0.0021 ± 0.0012, a -0.0038 ± 0.0006, what is left 0.3
+  the recipe r09 read with r00: b 0.992 ± 0.004, e -0.0047 ± 0.0010, w -0.0008 ± 0.0008, a +0.0016 ± 0.0004, what is left 0.1
+  the recipe r10 read with r00: b 1.031 ± 0.003, e +0.0087 ± 0.0017, w -0.0008 ± 0.0011, a -0.0034 ± 0.0011, what is left 0.3
+  the recipe r11 read with r00: b 1.005 ± 0.010, e -0.0068 ± 0.0033, w -0.0012 ± 0.0017, a +0.0029 ± 0.0019, what is left 0.9
+  the recipe r12 read with r00: b 0.987 ± 0.005, e +0.0046 ± 0.0032, w -0.0039 ± 0.0010, a -0.0025 ± 0.0017, what is left 1.1
+  the recipe r13 read with r00: b 1.001 ± 0.001, e -0.0006 ± 0.0004, w +0.0001 ± 0.0004, a +0.0002 ± 0.0003, what is left 0.0
+  the recipe r14 read with r00: b 1.000 ± 0.002, e -0.0003 ± 0.0005, w -0.0002 ± 0.0004, a +0.0001 ± 0.0003, what is left 0.0
+  DESI's fibres: b 0.949 ± 0.008, e -0.0185 ± 0.0027, w +0.0100 ± 0.0012, a +0.0133 ± 0.0013
+  DESI's own mocks (abacus), without the fibres' effect, read with our surveys: b 0.977 ± 0.014, e -0.0029 ± 0.0047, w +0.0059 ± 0.0021, a -0.0046 ± 0.0022, what is left 1.8 | twice the errors for our surveys, the fibres and the recipes: 0.077 and 0.0257
+--- LRG2, z = 0.71, motions free: b ± 0.134, e ± 0.0416, 1000 fast mocks, 24 simulations
+  the simulations themselves (r00): b 0.981 ± 0.032, e -0.0068 ± 0.0065, w +0.0010 ± 0.0031, a +0.0025 ± 0.0035, h +0.15 ± 0.09 | scatter of one: 0.157, 0.0462
+  -slow   b 0.803 ± 0.006, e +0.0007 ± 0.0025, w -0.0012 ± 0.0011, a -0.0007 ± 0.0010, h +0.04 ± 0.04 (should be b 0.80, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.804, e +0.0013
+  -fast   b 1.203 ± 0.007, e +0.0007 ± 0.0017, w -0.0012 ± 0.0005, a -0.0007 ± 0.0008, h +0.04 ± 0.05 (should be b 1.20, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.203, e +0.0013
+  -weak   b 1.000 ± 0.013, e -0.0000 ± 0.0050, w +0.1000 ± 0.0016, a +0.0000 ± 0.0019, h +0.00 ± 0.09 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.000, e -0.0011
+  -hot    b 1.000 ± 0.009, e -0.0000 ± 0.0049, w -0.0000 ± 0.0009, a +0.0000 ± 0.0024, h +1.00 ± 0.05 (should be b 1.00, e -0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.000, e -0.0010
+  +flat   b 0.997 ± 0.019, e -0.0539 ± 0.0056, w -0.0017 ± 0.0010, a +0.0010 ± 0.0026, h +0.07 ± 0.09 (should be b 1.00, e -0.0500, a -0.0006)   against the same 24 simulations unchanged. With bent answers: b 1.001, e -0.0511
+  +tall   b 0.997 ± 0.017, e +0.0461 ± 0.0048, w -0.0017 ± 0.0008, a +0.0010 ± 0.0022, h +0.07 ± 0.09 (should be b 1.00, e +0.0500, a +0.0006)   against the same 24 simulations unchanged. With bent answers: b 1.000, e +0.0484
+  +near   b 1.008 ± 0.024, e -0.0067 ± 0.0080, w +0.0005 ± 0.0007, a -0.0276 ± 0.0033, h +0.21 ± 0.16 (should be b 1.00, e +0.0000, a -0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.008, e -0.0039
+  +wide   b 1.008 ± 0.021, e -0.0067 ± 0.0059, w +0.0005 ± 0.0008, a +0.0324 ± 0.0023, h +0.21 ± 0.15 (should be b 1.00, e +0.0000, a +0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.006, e -0.0036
+  +low    b 0.991 ± 0.026, e +0.0076 ± 0.0069, w -0.0014 ± 0.0010, a +0.0262 ± 0.0028, h +0.25 ± 0.16 (should be b 1.00, e +0.0207, a +0.0213)   against the same 24 simulations unchanged. With bent answers: b 0.990, e +0.0107
+  +high   b 1.001 ± 0.025, e -0.0300 ± 0.0083, w -0.0006 ± 0.0008, a -0.0205 ± 0.0036, h +0.21 ± 0.17 (should be b 1.00, e -0.0220, a -0.0236)   against the same 24 simulations unchanged. With bent answers: b 1.002, e -0.0276
+  the fast mocks, read with the simulations: b 0.996 ± 0.033, e +0.0249 ± 0.0066, w -0.0074 ± 0.0031, a -0.0176 ± 0.0035, h +0.72 ± 0.10
+  the recipe r01 read with r00: b 0.971 ± 0.011, e -0.0095 ± 0.0052, w -0.0017 ± 0.0021, a +0.0040 ± 0.0024, h +0.17 ± 0.07, what is left 0.8
+  the recipe r02 read with r00: b 0.946 ± 0.014, e -0.0310 ± 0.0060, w +0.0133 ± 0.0028, a +0.0133 ± 0.0028, h +0.71 ± 0.07, what is left 1.3
+  the recipe r03 read with r00: b 1.003 ± 0.011, e +0.0021 ± 0.0043, w -0.0030 ± 0.0010, a -0.0012 ± 0.0018, h -0.01 ± 0.08, what is left 0.3
+  the recipe r04 read with r00: b 0.990 ± 0.010, e -0.0085 ± 0.0022, w +0.0009 ± 0.0016, a +0.0031 ± 0.0009, h +0.15 ± 0.06, what is left 0.5
+  the recipe r05 read with r00: b 0.988 ± 0.009, e -0.0010 ± 0.0026, w -0.0043 ± 0.0009, a +0.0002 ± 0.0012, h +0.06 ± 0.06, what is left 0.3
+  the recipe r06 read with r00: b 0.990 ± 0.012, e -0.0077 ± 0.0022, w +0.0007 ± 0.0020, a +0.0028 ± 0.0007, h +0.12 ± 0.08, what is left 0.3
+  the recipe r07 read with r00: b 1.009 ± 0.006, e +0.0028 ± 0.0015, w +0.0005 ± 0.0007, a -0.0012 ± 0.0006, h -0.24 ± 0.03, what is left 0.2
+  the recipe r08 read with r00: b 0.988 ± 0.004, e -0.0008 ± 0.0012, w -0.0022 ± 0.0012, a +0.0002 ± 0.0007, h +0.26 ± 0.03, what is left 0.2
+  the recipe r09 read with r00: b 0.993 ± 0.009, e -0.0044 ± 0.0027, w -0.0007 ± 0.0009, a +0.0014 ± 0.0009, h -0.01 ± 0.06, what is left 0.1
+  the recipe r10 read with r00: b 0.995 ± 0.004, e -0.0039 ± 0.0015, w -0.0010 ± 0.0011, a +0.0015 ± 0.0010, h +0.32 ± 0.03, what is left 0.2
+  the recipe r11 read with r00: b 1.009 ± 0.017, e -0.0052 ± 0.0042, w -0.0012 ± 0.0017, a +0.0023 ± 0.0022, h -0.04 ± 0.09, what is left 0.9
+  the recipe r12 read with r00: b 0.939 ± 0.012, e -0.0118 ± 0.0052, w -0.0042 ± 0.0010, a +0.0040 ± 0.0024, h +0.42 ± 0.07, what is left 0.8
+  the recipe r13 read with r00: b 1.000 ± 0.002, e -0.0011 ± 0.0003, w +0.0001 ± 0.0004, a +0.0004 ± 0.0002, h +0.01 ± 0.01, what is left 0.0
+  the recipe r14 read with r00: b 0.998 ± 0.003, e -0.0010 ± 0.0009, w -0.0002 ± 0.0004, a +0.0004 ± 0.0004, h +0.02 ± 0.01, what is left 0.0
+  DESI's fibres: b 1.020 ± 0.015, e +0.0059 ± 0.0050, w +0.0104 ± 0.0012, a +0.0036 ± 0.0021, h -0.62 ± 0.10
+  DESI's own mocks (abacus), without the fibres' effect, read with our surveys: b 0.938 ± 0.023, e -0.0164 ± 0.0071, w +0.0057 ± 0.0021, a +0.0007 ± 0.0030, h +0.34 ± 0.12, what is left 1.6 | twice the errors for our surveys, the fibres and the recipes: 0.092 and 0.0294
+--- LRG+ELG, z = 0.96, main: b ± 0.081, e ± 0.0304, 1000 fast mocks, 24 simulations
+  the simulations themselves (r00): b 0.998 ± 0.023, e +0.0015 ± 0.0075, w +0.0012 ± 0.0027, a -0.0006 ± 0.0029, h +0.01 ± 0.07 | scatter of one: 0.073, 0.0241
+  -slow   b 0.801 ± 0.003, e +0.0021 ± 0.0013, w -0.0008 ± 0.0007, a -0.0009 ± 0.0006, h +0.03 ± 0.02 (should be b 0.80, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.801, e +0.0009
+  -fast   b 1.201 ± 0.004, e +0.0021 ± 0.0019, w -0.0008 ± 0.0007, a -0.0009 ± 0.0008, h +0.03 ± 0.01 (should be b 1.20, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.201, e +0.0008
+  -weak   b 1.000 ± 0.019, e -0.0000 ± 0.0052, w +0.1000 ± 0.0017, a -0.0000 ± 0.0021, h -0.00 ± 0.07 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.000, e -0.0002
+  -hot    b 1.054 ± 0.006, e +0.0334 ± 0.0014, w +0.0031 ± 0.0011, a -0.0126 ± 0.0006, h +0.44 ± 0.01 (should be b 1.05, e +0.0334, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.056, e +0.0357
+  +flat   b 0.994 ± 0.009, e -0.0536 ± 0.0040, w -0.0011 ± 0.0007, a +0.0011 ± 0.0018, h +0.02 ± 0.05 (should be b 1.00, e -0.0500, a -0.0007)   against the same 24 simulations unchanged. With bent answers: b 0.998, e -0.0513
+  +tall   b 0.994 ± 0.004, e +0.0464 ± 0.0026, w -0.0011 ± 0.0011, a +0.0011 ± 0.0012, h +0.02 ± 0.04 (should be b 1.00, e +0.0500, a +0.0007)   against the same 24 simulations unchanged. With bent answers: b 0.997, e +0.0489
+  +near   b 1.007 ± 0.006, e -0.0041 ± 0.0046, w -0.0008 ± 0.0008, a -0.0286 ± 0.0020, h +0.08 ± 0.05 (should be b 1.00, e +0.0000, a -0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.003, e -0.0011
+  +wide   b 1.007 ± 0.003, e -0.0041 ± 0.0021, w -0.0008 ± 0.0010, a +0.0314 ± 0.0007, h +0.08 ± 0.03 (should be b 1.00, e +0.0000, a +0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.003, e -0.0007
+  +low    b 0.998 ± 0.004, e +0.0140 ± 0.0030, w -0.0016 ± 0.0014, a +0.0306 ± 0.0012, h +0.14 ± 0.05 (should be b 1.00, e +0.0246, a +0.0268)   against the same 24 simulations unchanged. With bent answers: b 0.996, e +0.0178
+  +high   b 0.998 ± 0.009, e -0.0342 ± 0.0057, w -0.0018 ± 0.0009, a -0.0253 ± 0.0025, h +0.15 ± 0.07 (should be b 1.00, e -0.0255, a -0.0291)   against the same 24 simulations unchanged. With bent answers: b 0.996, e -0.0303
+  the fast mocks, read with the simulations: b 0.969 ± 0.023, e +0.0285 ± 0.0075, w -0.0652 ± 0.0027, a -0.0082 ± 0.0029, h +0.52 ± 0.07
+  the recipe r01 read with r00: b 0.983 ± 0.013, e -0.0014 ± 0.0063, w -0.0081 ± 0.0024, a +0.0005 ± 0.0024, h -0.10 ± 0.07, what is left 1.1
+  the recipe r02 read with r00: b 0.986 ± 0.010, e -0.0115 ± 0.0056, w +0.0024 ± 0.0010, a +0.0047 ± 0.0022, h +0.10 ± 0.05, what is left 0.6
+  the recipe r03 read with r00: b 0.994 ± 0.006, e -0.0011 ± 0.0022, w -0.0008 ± 0.0006, a +0.0008 ± 0.0011, h -0.02 ± 0.02, what is left 0.3
+  the recipe r04 read with r00: b 0.997 ± 0.004, e -0.0059 ± 0.0032, w +0.0014 ± 0.0009, a +0.0023 ± 0.0012, h +0.02 ± 0.03, what is left 0.3
+  the recipe r05 read with r00: b 0.999 ± 0.009, e +0.0038 ± 0.0028, w -0.0018 ± 0.0009, a -0.0014 ± 0.0012, h -0.04 ± 0.03, what is left 0.3
+  the recipe r06 read with r00: b 0.997 ± 0.002, e -0.0033 ± 0.0017, w +0.0007 ± 0.0006, a +0.0013 ± 0.0006, h +0.01 ± 0.02, what is left 0.4
+  the recipe r07 read with r00: b 1.003 ± 0.003, e -0.0013 ± 0.0004, w +0.0018 ± 0.0006, a +0.0006 ± 0.0001, h -0.07 ± 0.01, what is left 0.2
+  the recipe r08 read with r00: b 0.998 ± 0.003, e +0.0024 ± 0.0009, w -0.0021 ± 0.0006, a -0.0010 ± 0.0004, h +0.08 ± 0.01, what is left 0.2
+  the recipe r09 read with r00: b 0.996 ± 0.002, e -0.0020 ± 0.0009, w -0.0009 ± 0.0005, a +0.0005 ± 0.0004, h -0.01 ± 0.01, what is left 0.1
+  the recipe r10 read with r00: b 1.000 ± 0.003, e +0.0012 ± 0.0019, w -0.0017 ± 0.0003, a -0.0007 ± 0.0008, h +0.07 ± 0.01, what is left 0.1
+  the recipe r11 read with r00: b 1.007 ± 0.013, e -0.0062 ± 0.0065, w +0.0013 ± 0.0021, a +0.0027 ± 0.0025, h -0.01 ± 0.04, what is left 1.4
+  the recipe r12 read with r00: b 0.947 ± 0.013, e -0.0116 ± 0.0043, w -0.0093 ± 0.0017, a +0.0034 ± 0.0021, h +0.08 ± 0.04, what is left 1.2
+  the recipe r13 read with r00: b 1.000 ± 0.001, e -0.0002 ± 0.0003, w -0.0001 ± 0.0003, a +0.0001 ± 0.0002, h +0.00 ± 0.00, what is left 0.0
+  the recipe r14 read with r00: b 0.999 ± 0.000, e -0.0008 ± 0.0004, w -0.0001 ± 0.0002, a +0.0003 ± 0.0002, h +0.01 ± 0.00, what is left 0.0
+  DESI's fibres: b 1.012 ± 0.009, e +0.0042 ± 0.0040, w +0.0355 ± 0.0014, a +0.0140 ± 0.0018, h -0.42 ± 0.04
+  DESI's own mocks (abacus), without the fibres' effect, read with our surveys: b 0.977 ± 0.015, e +0.0058 ± 0.0048, w -0.0252 ± 0.0019, a +0.0019 ± 0.0021, h -0.02 ± 0.04, what is left 1.3 | twice the errors for our surveys, the fibres and the recipes: 0.067 and 0.0189
+--- LRG+ELG, z = 0.96, motions known: b ± 0.070, e ± 0.0186, 1000 fast mocks, 24 simulations
+  the simulations themselves (r00): b 0.999 ± 0.018, e +0.0022 ± 0.0035, w +0.0013 ± 0.0024, a -0.0008 ± 0.0014 | scatter of one: 0.062, 0.0155
+  -slow   b 0.804 ± 0.002, e +0.0041 ± 0.0008, w -0.0006 ± 0.0007, a -0.0017 ± 0.0003 (should be b 0.80, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.801, e +0.0013
+  -fast   b 1.204 ± 0.004, e +0.0041 ± 0.0013, w -0.0006 ± 0.0007, a -0.0017 ± 0.0006 (should be b 1.20, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.201, e +0.0011
+  -weak   b 1.000 ± 0.017, e -0.0000 ± 0.0039, w +0.1000 ± 0.0015, a -0.0000 ± 0.0017 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.000, e +0.0001
+  -hot    b 1.097 ± 0.007, e +0.0594 ± 0.0015, w +0.0054 ± 0.0011, a -0.0224 ± 0.0007 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.091, e +0.0603
+  +flat   b 0.995 ± 0.005, e -0.0527 ± 0.0012, w -0.0010 ± 0.0008, a +0.0007 ± 0.0008 (should be b 1.00, e -0.0500, a -0.0007)   against the same 24 simulations unchanged. With bent answers: b 0.999, e -0.0507
+  +tall   b 0.995 ± 0.003, e +0.0473 ± 0.0011, w -0.0010 ± 0.0011, a +0.0007 ± 0.0007 (should be b 1.00, e +0.0500, a +0.0007)   against the same 24 simulations unchanged. With bent answers: b 0.998, e +0.0492
+  +near   b 1.015 ± 0.004, e +0.0009 ± 0.0014, w -0.0003 ± 0.0010, a -0.0305 ± 0.0008 (should be b 1.00, e +0.0000, a -0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.002, e +0.0001
+  +wide   b 1.015 ± 0.003, e +0.0009 ± 0.0001, w -0.0003 ± 0.0009, a +0.0295 ± 0.0003 (should be b 1.00, e +0.0000, a +0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.004, e +0.0003
+  +low    b 1.012 ± 0.003, e +0.0221 ± 0.0008, w -0.0009 ± 0.0013, a +0.0275 ± 0.0005 (should be b 1.00, e +0.0246, a +0.0268)   against the same 24 simulations unchanged. With bent answers: b 1.003, e +0.0221
+  +high   b 1.012 ± 0.006, e -0.0253 ± 0.0019, w -0.0010 ± 0.0011, a -0.0287 ± 0.0010 (should be b 1.00, e -0.0255, a -0.0291)   against the same 24 simulations unchanged. With bent answers: b 1.001, e -0.0255
+  the fast mocks, read with the simulations: b 1.019 ± 0.018, e +0.0592 ± 0.0036, w -0.0624 ± 0.0024, a -0.0197 ± 0.0014
+  the recipe r01 read with r00: b 0.973 ± 0.008, e -0.0075 ± 0.0024, w -0.0087 ± 0.0022, a +0.0028 ± 0.0010, what is left 1.2
+  the recipe r02 read with r00: b 0.995 ± 0.009, e -0.0056 ± 0.0041, w +0.0029 ± 0.0010, a +0.0024 ± 0.0016, what is left 0.7
+  the recipe r03 read with r00: b 0.993 ± 0.005, e -0.0022 ± 0.0016, w -0.0009 ± 0.0006, a +0.0012 ± 0.0009, what is left 0.3
+  the recipe r04 read with r00: b 0.999 ± 0.003, e -0.0047 ± 0.0018, w +0.0015 ± 0.0009, a +0.0018 ± 0.0007, what is left 0.3
+  the recipe r05 read with r00: b 0.995 ± 0.007, e +0.0016 ± 0.0025, w -0.0020 ± 0.0008, a -0.0006 ± 0.0011, what is left 0.3
+  the recipe r06 read with r00: b 0.998 ± 0.003, e -0.0025 ± 0.0010, w +0.0008 ± 0.0005, a +0.0010 ± 0.0004, what is left 0.4
+  the recipe r07 read with r00: b 0.996 ± 0.003, e -0.0056 ± 0.0003, w +0.0014 ± 0.0006, a +0.0023 ± 0.0001, what is left 0.2
+  the recipe r08 read with r00: b 1.006 ± 0.003, e +0.0072 ± 0.0007, w -0.0016 ± 0.0006, a -0.0028 ± 0.0003, what is left 0.3
+  the recipe r09 read with r00: b 0.995 ± 0.002, e -0.0026 ± 0.0006, w -0.0009 ± 0.0006, a +0.0007 ± 0.0003, what is left 0.1
+  the recipe r10 read with r00: b 1.007 ± 0.003, e +0.0052 ± 0.0016, w -0.0013 ± 0.0003, a -0.0022 ± 0.0007, what is left 0.2
+  the recipe r11 read with r00: b 1.005 ± 0.010, e -0.0070 ± 0.0044, w +0.0012 ± 0.0020, a +0.0029 ± 0.0018, what is left 1.4
+  the recipe r12 read with r00: b 0.955 ± 0.012, e -0.0072 ± 0.0029, w -0.0089 ± 0.0017, a +0.0018 ± 0.0016, what is left 1.2
+  the recipe r13 read with r00: b 1.001 ± 0.001, e -0.0001 ± 0.0004, w -0.0001 ± 0.0003, a +0.0000 ± 0.0002, what is left 0.0
+  the recipe r14 read with r00: b 0.999 ± 0.000, e -0.0004 ± 0.0002, w -0.0000 ± 0.0002, a +0.0002 ± 0.0001, what is left 0.0
+  DESI's fibres: b 0.971 ± 0.008, e -0.0208 ± 0.0028, w +0.0332 ± 0.0014, a +0.0235 ± 0.0014
+  DESI's own mocks (abacus), without the fibres' effect, read with our surveys: b 0.975 ± 0.014, e +0.0047 ± 0.0030, w -0.0253 ± 0.0018, a +0.0023 ± 0.0015, what is left 1.3 | twice the errors for our surveys, the fibres and the recipes: 0.064 and 0.0173
+--- LRG+ELG, z = 0.96, motions free: b ± 0.094, e ± 0.0425, 1000 fast mocks, 24 simulations
+  the simulations themselves (r00): b 0.997 ± 0.030, e +0.0005 ± 0.0129, w +0.0011 ± 0.0030, a -0.0002 ± 0.0049, h +0.03 ± 0.17 | scatter of one: 0.093, 0.0401
+  -slow   b 0.797 ± 0.005, e -0.0006 ± 0.0028, w -0.0011 ± 0.0007, a +0.0001 ± 0.0011, h +0.08 ± 0.05 (should be b 0.80, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.799, e -0.0000
+  -fast   b 1.197 ± 0.005, e -0.0006 ± 0.0028, w -0.0011 ± 0.0008, a +0.0001 ± 0.0011, h +0.08 ± 0.03 (should be b 1.20, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.199, e +0.0002
+  -weak   b 1.000 ± 0.023, e +0.0000 ± 0.0092, w +0.1000 ± 0.0020, a -0.0000 ± 0.0035, h -0.00 ± 0.15 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 0.998, e -0.0012
+  -hot    b 1.000 ± 0.006, e +0.0000 ± 0.0019, w +0.0000 ± 0.0011, a -0.0000 ± 0.0007, h +1.00 ± 0.03 (should be b 1.00, e +0.0000, a +0.0000)   against the same 24 simulations unchanged. With bent answers: b 1.001, e +0.0008
+  +flat   b 0.992 ± 0.014, e -0.0548 ± 0.0078, w -0.0012 ± 0.0007, a +0.0015 ± 0.0033, h +0.04 ± 0.12 (should be b 1.00, e -0.0500, a -0.0007)   against the same 24 simulations unchanged. With bent answers: b 0.994, e -0.0536
+  +tall   b 0.992 ± 0.009, e +0.0452 ± 0.0057, w -0.0012 ± 0.0012, a +0.0015 ± 0.0023, h +0.04 ± 0.10 (should be b 1.00, e +0.0500, a +0.0007)   against the same 24 simulations unchanged. With bent answers: b 0.997, e +0.0489
+  +near   b 0.996 ± 0.013, e -0.0105 ± 0.0087, w -0.0014 ± 0.0007, a -0.0261 ± 0.0035, h +0.19 ± 0.12 (should be b 1.00, e +0.0000, a -0.0300)   against the same 24 simulations unchanged. With bent answers: b 0.998, e -0.0059
+  +wide   b 0.996 ± 0.007, e -0.0105 ± 0.0047, w -0.0014 ± 0.0012, a +0.0339 ± 0.0016, h +0.19 ± 0.08 (should be b 1.00, e +0.0000, a +0.0300)   against the same 24 simulations unchanged. With bent answers: b 1.000, e -0.0042
+  +low    b 0.981 ± 0.009, e +0.0035 ± 0.0064, w -0.0026 ± 0.0015, a +0.0345 ± 0.0024, h +0.31 ± 0.10 (should be b 1.00, e +0.0246, a +0.0268)   against the same 24 simulations unchanged. With bent answers: b 0.986, e +0.0103
+  +high   b 0.979 ± 0.017, e -0.0456 ± 0.0109, w -0.0028 ± 0.0008, a -0.0210 ± 0.0044, h +0.34 ± 0.16 (should be b 1.00, e -0.0255, a -0.0291)   against the same 24 simulations unchanged. With bent answers: b 0.983, e -0.0409
+  the fast mocks, read with the simulations: b 0.905 ± 0.031, e -0.0110 ± 0.0130, w -0.0688 ± 0.0031, a +0.0067 ± 0.0049, h +1.18 ± 0.17
+  the recipe r01 read with r00: b 0.996 ± 0.021, e +0.0063 ± 0.0114, w -0.0074 ± 0.0028, a -0.0024 ± 0.0043, h -0.23 ± 0.15, what is left 1.1
+  the recipe r02 read with r00: b 0.973 ± 0.014, e -0.0191 ± 0.0085, w +0.0017 ± 0.0011, a +0.0075 ± 0.0033, h +0.23 ± 0.11, what is left 0.5
+  the recipe r03 read with r00: b 0.997 ± 0.007, e +0.0003 ± 0.0033, w -0.0007 ± 0.0006, a +0.0002 ± 0.0015, h -0.04 ± 0.04, what is left 0.3
+  the recipe r04 read with r00: b 0.995 ± 0.006, e -0.0075 ± 0.0052, w +0.0012 ± 0.0009, a +0.0029 ± 0.0020, h +0.05 ± 0.07, what is left 0.3
+  the recipe r05 read with r00: b 1.003 ± 0.012, e +0.0066 ± 0.0042, w -0.0016 ± 0.0010, a -0.0025 ± 0.0017, h -0.08 ± 0.06, what is left 0.3
+  the recipe r06 read with r00: b 0.995 ± 0.003, e -0.0044 ± 0.0030, w +0.0006 ± 0.0006, a +0.0017 ± 0.0011, h +0.03 ± 0.04, what is left 0.4
+  the recipe r07 read with r00: b 1.012 ± 0.003, e +0.0043 ± 0.0007, w +0.0023 ± 0.0006, a -0.0015 ± 0.0003, h -0.17 ± 0.01, what is left 0.1
+  the recipe r08 read with r00: b 0.988 ± 0.003, e -0.0038 ± 0.0014, w -0.0026 ± 0.0006, a +0.0013 ± 0.0005, h +0.18 ± 0.02, what is left 0.2
+  the recipe r09 read with r00: b 0.997 ± 0.003, e -0.0013 ± 0.0014, w -0.0008 ± 0.0005, a +0.0002 ± 0.0006, h -0.02 ± 0.02, what is left 0.1
+  the recipe r10 read with r00: b 0.992 ± 0.004, e -0.0040 ± 0.0025, w -0.0021 ± 0.0003, a +0.0013 ± 0.0010, h +0.15 ± 0.02, what is left 0.1
+  the recipe r11 read with r00: b 1.008 ± 0.018, e -0.0052 ± 0.0095, w +0.0014 ± 0.0022, a +0.0023 ± 0.0036, h -0.03 ± 0.09, what is left 1.4
+  the recipe r12 read with r00: b 0.938 ± 0.017, e -0.0174 ± 0.0070, w -0.0099 ± 0.0017, a +0.0056 ± 0.0031, h +0.17 ± 0.10, what is left 1.1
+  the recipe r13 read with r00: b 1.000 ± 0.001, e -0.0003 ± 0.0003, w -0.0001 ± 0.0003, a +0.0001 ± 0.0002, h +0.00 ± 0.01, what is left 0.0
+  the recipe r14 read with r00: b 0.998 ± 0.001, e -0.0013 ± 0.0007, w -0.0001 ± 0.0002, a +0.0005 ± 0.0003, h +0.01 ± 0.01, what is left 0.0
+  DESI's fibres: b 1.064 ± 0.012, e +0.0363 ± 0.0063, w +0.0384 ± 0.0015, a +0.0019 ± 0.0027, h -0.96 ± 0.08
+  DESI's own mocks (abacus), without the fibres' effect, read with our surveys: b 0.979 ± 0.018, e +0.0071 ± 0.0076, w -0.0251 ± 0.0020, a +0.0014 ± 0.0030, h -0.04 ± 0.09, what is left 1.3 | twice the errors for our surveys, the fibres and the recipes: 0.088 and 0.0375

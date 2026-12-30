@@ -1,0 +1,234 @@
+=== smoothed over 30 Mpc/h
+all, by depth    BGS       174 supervoids (mocks 177), centre expected -0.87 microkelvin | A = 1.3 ± 3.2 | noise of the ten simulations 0.19
+all, by depth    BOSS1     560 supervoids (mocks 601), centre expected -1.01 microkelvin | A = 1.8 ± 1.5 | noise of the ten simulations 0.05
+all, by depth    BOSS2    1097 supervoids (mocks 1085), centre expected -0.76 microkelvin | A = -0.0 ± 1.5 | noise of the ten simulations 0.07
+all, by depth    LRG1      447 supervoids (mocks 451), centre expected -0.80 microkelvin | A = 2.2 ± 2.7 | noise of the ten simulations 0.11
+all, by depth    LRG2      749 supervoids (mocks 789), centre expected -0.64 microkelvin | A = -1.5 ± 2.9 | noise of the ten simulations 0.14
+all, by depth    LRG+ELG  1588 supervoids (mocks 1654), centre expected -0.42 microkelvin | A = 3.6 ± 3.0 | noise of the ten simulations 0.08
+all, by depth    all      A = 1.22 ± 0.97 (chi2 1.9 for 5)
+all, by depth    DESI     A = 1.41 ± 1.51 (chi2 1.3 for 3)
+all, by depth    BOSS     A = 1.10 ± 1.12 (chi2 0.6 for 1)
+all, by depth    z < 0.75 A = 1.01 ± 1.01 (chi2 1.4 for 4)
+all, by depth    BOSS less DESI -0.32 ± 1.72
+deepest quarter  BGS        57 supervoids (mocks 53), centre expected -1.44 microkelvin | A = -3.8 ± 3.2 | noise of the ten simulations 0.18
+deepest quarter  BOSS1     157 supervoids (mocks 169), centre expected -1.82 microkelvin | A = 1.7 ± 1.6 | noise of the ten simulations 0.10
+deepest quarter  BOSS2     270 supervoids (mocks 297), centre expected -1.36 microkelvin | A = 0.8 ± 1.7 | noise of the ten simulations 0.07
+deepest quarter  LRG1       96 supervoids (mocks 116), centre expected -1.41 microkelvin | A = 1.8 ± 2.8 | noise of the ten simulations 0.08
+deepest quarter  LRG2      191 supervoids (mocks 193), centre expected -1.36 microkelvin | A = -0.8 ± 2.0 | noise of the ten simulations 0.07
+deepest quarter  LRG+ELG   437 supervoids (mocks 492), centre expected -0.89 microkelvin | A = 1.6 ± 2.2 | noise of the ten simulations 0.08
+deepest quarter  all      A = 0.73 ± 1.04 (chi2 2.6 for 5)
+deepest quarter  DESI     A = -0.22 ± 1.50 (chi2 1.7 for 3)
+deepest quarter  BOSS     A = 1.31 ± 1.32 (chi2 0.1 for 1)
+deepest quarter  z < 0.75 A = 0.59 ± 1.13 (chi2 2.5 for 4)
+deepest quarter  BOSS less DESI 1.53 ± 1.89
+shared sky       BGS        97 supervoids (mocks 100), centre expected -0.87 microkelvin | A = 1.8 ± 4.8 | noise of the ten simulations 0.19
+shared sky       BOSS1     318 supervoids (mocks 350), centre expected -1.01 microkelvin | A = -0.4 ± 2.0 | noise of the ten simulations 0.05
+shared sky       BOSS2     647 supervoids (mocks 639), centre expected -0.76 microkelvin | A = -0.5 ± 2.4 | noise of the ten simulations 0.07
+shared sky       LRG1      327 supervoids (mocks 341), centre expected -0.80 microkelvin | A = 4.7 ± 3.3 | noise of the ten simulations 0.11
+shared sky       LRG2      573 supervoids (mocks 582), centre expected -0.64 microkelvin | A = -3.3 ± 3.4 | noise of the ten simulations 0.14
+shared sky       LRG+ELG  1169 supervoids (mocks 1200), centre expected -0.42 microkelvin | A = 3.9 ± 4.1 | noise of the ten simulations 0.08
+shared sky       all      A = 0.57 ± 1.34 (chi2 4.4 for 5)
+shared sky       DESI     A = 1.95 ± 1.81 (chi2 3.1 for 3)
+shared sky       BOSS     A = -0.44 ± 1.63 (chi2 0.0 for 1)
+shared sky       z < 0.75 A = 0.04 ± 1.45 (chi2 3.5 for 4)
+shared sky       BOSS less DESI -2.39 ± 2.13
+not shared       BGS        77 supervoids (mocks 77), centre expected -0.87 microkelvin | A = 0.7 ± 4.7 | noise of the ten simulations 0.19
+not shared       BOSS1     242 supervoids (mocks 251), centre expected -1.01 microkelvin | A = 4.8 ± 2.3 | noise of the ten simulations 0.05
+not shared       BOSS2     450 supervoids (mocks 446), centre expected -0.76 microkelvin | A = 0.7 ± 2.5 | noise of the ten simulations 0.07
+not shared       LRG1      120 supervoids (mocks 111), centre expected -0.80 microkelvin | A = -4.4 ± 6.0 | noise of the ten simulations 0.11
+not shared       LRG2      176 supervoids (mocks 206), centre expected -0.64 microkelvin | A = 3.6 ± 5.8 | noise of the ten simulations 0.14
+not shared       LRG+ELG   419 supervoids (mocks 454), centre expected -0.42 microkelvin | A = 2.4 ± 5.8 | noise of the ten simulations 0.08
+not shared       all      A = 2.34 ± 1.69 (chi2 3.0 for 5)
+not shared       DESI     A = 0.09 ± 2.95 (chi2 1.0 for 3)
+not shared       BOSS     A = 3.33 ± 1.99 (chi2 1.1 for 1)
+not shared       z < 0.75 A = 2.37 ± 1.75 (chi2 3.0 for 4)
+not shared       BOSS less DESI 3.24 ± 3.47
+=== smoothed over 37 Mpc/h
+all, by depth    BGS        91 supervoids (mocks 86), centre expected -1.20 microkelvin | A = -0.4 ± 3.5 | noise of the ten simulations 0.13
+all, by depth    BOSS1     314 supervoids (mocks 324), centre expected -1.33 microkelvin | A = 2.4 ± 1.5 | noise of the ten simulations 0.06
+all, by depth    BOSS2     547 supervoids (mocks 571), centre expected -1.02 microkelvin | A = 0.2 ± 1.7 | noise of the ten simulations 0.07
+all, by depth    LRG1      238 supervoids (mocks 235), centre expected -1.06 microkelvin | A = 2.9 ± 2.8 | noise of the ten simulations 0.07
+all, by depth    LRG2      406 supervoids (mocks 421), centre expected -0.90 microkelvin | A = -0.1 ± 2.4 | noise of the ten simulations 0.08
+all, by depth    LRG+ELG   864 supervoids (mocks 887), centre expected -0.61 microkelvin | A = 1.4 ± 3.2 | noise of the ten simulations 0.08
+all, by depth    all      A = 1.37 ± 0.95 (chi2 1.9 for 5)
+all, by depth    DESI     A = 1.04 ± 1.40 (chi2 0.8 for 3)
+all, by depth    BOSS     A = 1.50 ± 1.15 (chi2 0.8 for 1)
+all, by depth    z < 0.75 A = 1.39 ± 1.00 (chi2 1.9 for 4)
+all, by depth    BOSS less DESI 0.46 ± 1.66
+deepest quarter  BGS        29 supervoids (mocks 25), centre expected -1.84 microkelvin | A = -1.1 ± 4.0 | noise of the ten simulations 0.16
+deepest quarter  BOSS1      91 supervoids (mocks 91), centre expected -2.20 microkelvin | A = 1.0 ± 1.8 | noise of the ten simulations 0.09
+deepest quarter  BOSS2     143 supervoids (mocks 160), centre expected -1.79 microkelvin | A = 1.1 ± 1.9 | noise of the ten simulations 0.06
+deepest quarter  LRG1       45 supervoids (mocks 60), centre expected -1.84 microkelvin | A = 4.0 ± 3.0 | noise of the ten simulations 0.07
+deepest quarter  LRG2      102 supervoids (mocks 100), centre expected -1.70 microkelvin | A = 1.8 ± 2.4 | noise of the ten simulations 0.05
+deepest quarter  LRG+ELG   234 supervoids (mocks 263), centre expected -1.19 microkelvin | A = 0.2 ± 2.4 | noise of the ten simulations 0.06
+deepest quarter  all      A = 1.09 ± 1.06 (chi2 1.3 for 5)
+deepest quarter  DESI     A = 1.34 ± 1.51 (chi2 1.2 for 3)
+deepest quarter  BOSS     A = 1.05 ± 1.33 (chi2 0.0 for 1)
+deepest quarter  z < 0.75 A = 1.26 ± 1.15 (chi2 1.1 for 4)
+deepest quarter  BOSS less DESI -0.28 ± 1.86
+shared sky       BGS        48 supervoids (mocks 51), centre expected -1.20 microkelvin | A = -1.4 ± 4.3 | noise of the ten simulations 0.13
+shared sky       BOSS1     174 supervoids (mocks 187), centre expected -1.33 microkelvin | A = -1.6 ± 1.9 | noise of the ten simulations 0.06
+shared sky       BOSS2     324 supervoids (mocks 333), centre expected -1.02 microkelvin | A = 1.3 ± 2.3 | noise of the ten simulations 0.07
+shared sky       LRG1      177 supervoids (mocks 182), centre expected -1.06 microkelvin | A = 4.8 ± 3.3 | noise of the ten simulations 0.07
+shared sky       LRG2      311 supervoids (mocks 317), centre expected -0.90 microkelvin | A = -1.0 ± 2.7 | noise of the ten simulations 0.08
+shared sky       LRG+ELG   638 supervoids (mocks 653), centre expected -0.61 microkelvin | A = 3.4 ± 3.6 | noise of the ten simulations 0.08
+shared sky       all      A = 0.58 ± 1.23 (chi2 3.9 for 5)
+shared sky       DESI     A = 1.74 ± 1.65 (chi2 2.4 for 3)
+shared sky       BOSS     A = -0.40 ± 1.53 (chi2 0.8 for 1)
+shared sky       z < 0.75 A = 0.17 ± 1.32 (chi2 3.1 for 4)
+shared sky       BOSS less DESI -2.14 ± 2.00
+not shared       BGS        43 supervoids (mocks 35), centre expected -1.20 microkelvin | A = 0.7 ± 5.6 | noise of the ten simulations 0.13
+not shared       BOSS1     140 supervoids (mocks 137), centre expected -1.33 microkelvin | A = 7.6 ± 2.5 | noise of the ten simulations 0.06
+not shared       BOSS2     223 supervoids (mocks 238), centre expected -1.02 microkelvin | A = -1.5 ± 2.5 | noise of the ten simulations 0.07
+not shared       LRG1       61 supervoids (mocks 53), centre expected -1.06 microkelvin | A = -2.6 ± 6.2 | noise of the ten simulations 0.07
+not shared       LRG2       95 supervoids (mocks 104), centre expected -0.90 microkelvin | A = 2.7 ± 5.3 | noise of the ten simulations 0.08
+not shared       LRG+ELG   226 supervoids (mocks 234), centre expected -0.61 microkelvin | A = -4.1 ± 6.5 | noise of the ten simulations 0.08
+not shared       all      A = 2.58 ± 1.64 (chi2 8.5 for 5)
+not shared       DESI     A = -0.61 ± 2.75 (chi2 0.8 for 3)
+not shared       BOSS     A = 4.29 ± 1.98 (chi2 5.4 for 1)
+not shared       z < 0.75 A = 3.07 ± 1.70 (chi2 7.3 for 4)
+not shared       BOSS less DESI 4.89 ± 3.31
+=== smoothed over 45 Mpc/h
+all, by depth    BGS        41 supervoids (mocks 42), centre expected -1.42 microkelvin | A = 4.0 ± 3.8 | noise of the ten simulations 0.11
+all, by depth    BOSS1     169 supervoids (mocks 181), centre expected -1.69 microkelvin | A = 4.4 ± 1.4 | noise of the ten simulations 0.08
+all, by depth    BOSS2     299 supervoids (mocks 311), centre expected -1.32 microkelvin | A = 2.5 ± 1.8 | noise of the ten simulations 0.05
+all, by depth    LRG1      131 supervoids (mocks 127), centre expected -1.37 microkelvin | A = 0.9 ± 2.6 | noise of the ten simulations 0.05
+all, by depth    LRG2      224 supervoids (mocks 232), centre expected -1.20 microkelvin | A = -0.2 ± 2.4 | noise of the ten simulations 0.04
+all, by depth    LRG+ELG   509 supervoids (mocks 497), centre expected -0.81 microkelvin | A = 0.4 ± 3.0 | noise of the ten simulations 0.06
+all, by depth    all      A = 2.50 ± 0.98 (chi2 3.8 for 5)
+all, by depth    DESI     A = 0.74 ± 1.47 (chi2 0.8 for 3)
+all, by depth    BOSS     A = 3.59 ± 1.20 (chi2 0.6 for 1)
+all, by depth    z < 0.75 A = 2.82 ± 1.03 (chi2 2.9 for 4)
+all, by depth    BOSS less DESI 2.85 ± 1.80
+deepest quarter  BGS        17 supervoids (mocks 12), centre expected -2.21 microkelvin | A = 3.5 ± 3.8 | noise of the ten simulations 0.12
+deepest quarter  BOSS1      51 supervoids (mocks 50), centre expected -2.59 microkelvin | A = 2.4 ± 1.7 | noise of the ten simulations 0.11
+deepest quarter  BOSS2      81 supervoids (mocks 85), centre expected -2.03 microkelvin | A = 2.5 ± 2.2 | noise of the ten simulations 0.06
+deepest quarter  LRG1       27 supervoids (mocks 33), centre expected -2.17 microkelvin | A = -2.4 ± 3.4 | noise of the ten simulations 0.09
+deepest quarter  LRG2       53 supervoids (mocks 53), centre expected -2.01 microkelvin | A = -0.3 ± 2.6 | noise of the ten simulations 0.07
+deepest quarter  LRG+ELG   152 supervoids (mocks 149), centre expected -1.46 microkelvin | A = 1.2 ± 2.7 | noise of the ten simulations 0.06
+deepest quarter  all      A = 1.60 ± 1.08 (chi2 2.0 for 5)
+deepest quarter  DESI     A = 0.61 ± 1.59 (chi2 1.2 for 3)
+deepest quarter  BOSS     A = 2.42 ± 1.44 (chi2 0.0 for 1)
+deepest quarter  z < 0.75 A = 1.64 ± 1.17 (chi2 2.0 for 4)
+deepest quarter  BOSS less DESI 1.81 ± 2.11
+shared sky       BGS        24 supervoids (mocks 26), centre expected -1.42 microkelvin | A = -3.5 ± 4.6 | noise of the ten simulations 0.11
+shared sky       BOSS1      97 supervoids (mocks 104), centre expected -1.69 microkelvin | A = 2.4 ± 1.9 | noise of the ten simulations 0.08
+shared sky       BOSS2     184 supervoids (mocks 181), centre expected -1.32 microkelvin | A = 2.2 ± 2.5 | noise of the ten simulations 0.05
+shared sky       LRG1       97 supervoids (mocks 100), centre expected -1.37 microkelvin | A = 2.2 ± 2.9 | noise of the ten simulations 0.05
+shared sky       LRG2      170 supervoids (mocks 179), centre expected -1.20 microkelvin | A = -0.0 ± 2.7 | noise of the ten simulations 0.04
+shared sky       LRG+ELG   398 supervoids (mocks 372), centre expected -0.81 microkelvin | A = 0.9 ± 3.3 | noise of the ten simulations 0.06
+shared sky       all      A = 1.54 ± 1.22 (chi2 1.7 for 5)
+shared sky       DESI     A = 0.51 ± 1.74 (chi2 1.0 for 3)
+shared sky       BOSS     A = 2.30 ± 1.53 (chi2 0.0 for 1)
+shared sky       z < 0.75 A = 1.64 ± 1.28 (chi2 1.7 for 4)
+shared sky       BOSS less DESI 1.79 ± 2.17
+not shared       BGS        17 supervoids (mocks 17), centre expected -1.42 microkelvin | A = 15.1 ± 6.4 | noise of the ten simulations 0.11
+not shared       BOSS1      72 supervoids (mocks 77), centre expected -1.69 microkelvin | A = 7.0 ± 2.4 | noise of the ten simulations 0.08
+not shared       BOSS2     115 supervoids (mocks 130), centre expected -1.32 microkelvin | A = 3.1 ± 3.1 | noise of the ten simulations 0.05
+not shared       LRG1       34 supervoids (mocks 27), centre expected -1.37 microkelvin | A = -2.0 ± 6.2 | noise of the ten simulations 0.05
+not shared       LRG2       54 supervoids (mocks 53), centre expected -1.20 microkelvin | A = -0.3 ± 4.9 | noise of the ten simulations 0.04
+not shared       LRG+ELG   111 supervoids (mocks 125), centre expected -0.81 microkelvin | A = -2.4 ± 5.6 | noise of the ten simulations 0.06
+not shared       all      A = 4.48 ± 1.64 (chi2 7.6 for 5)
+not shared       DESI     A = 1.54 ± 3.04 (chi2 5.5 for 3)
+not shared       BOSS     A = 5.51 ± 1.99 (chi2 0.9 for 1)
+not shared       z < 0.75 A = 5.21 ± 1.72 (chi2 5.6 for 4)
+not shared       BOSS less DESI 3.97 ± 3.68
+=== smoothed over 52 Mpc/h
+all, by depth    BGS        22 supervoids (mocks 25), centre expected -1.54 microkelvin | A = -0.9 ± 4.8 | noise of the ten simulations 0.17
+all, by depth    BOSS1     116 supervoids (mocks 118), centre expected -2.00 microkelvin | A = 3.3 ± 1.4 | noise of the ten simulations 0.06
+all, by depth    BOSS2     183 supervoids (mocks 201), centre expected -1.57 microkelvin | A = 0.3 ± 1.8 | noise of the ten simulations 0.04
+all, by depth    LRG1       77 supervoids (mocks 82), centre expected -1.65 microkelvin | A = 0.6 ± 2.6 | noise of the ten simulations 0.06
+all, by depth    LRG2      138 supervoids (mocks 149), centre expected -1.43 microkelvin | A = -0.1 ± 2.3 | noise of the ten simulations 0.03
+all, by depth    LRG+ELG   309 supervoids (mocks 322), centre expected -0.95 microkelvin | A = 1.0 ± 2.8 | noise of the ten simulations 0.06
+all, by depth    all      A = 1.43 ± 0.98 (chi2 2.4 for 5)
+all, by depth    DESI     A = 0.34 ± 1.48 (chi2 0.1 for 3)
+all, by depth    BOSS     A = 2.03 ± 1.19 (chi2 1.3 for 1)
+all, by depth    z < 0.75 A = 1.52 ± 1.04 (chi2 2.4 for 4)
+all, by depth    BOSS less DESI 1.69 ± 1.77
+deepest quarter  BGS         7 supervoids (mocks 7), centre expected -1.99 microkelvin | A = 2.0 ± 6.6 | noise of the ten simulations 0.30
+deepest quarter  BOSS1      35 supervoids (mocks 31), centre expected -2.92 microkelvin | A = 2.3 ± 1.9 | noise of the ten simulations 0.08
+deepest quarter  BOSS2      48 supervoids (mocks 53), centre expected -2.33 microkelvin | A = 1.5 ± 2.1 | noise of the ten simulations 0.07
+deepest quarter  LRG1       11 supervoids (mocks 20), centre expected -2.55 microkelvin | A = -0.1 ± 3.5 | noise of the ten simulations 0.09
+deepest quarter  LRG2       42 supervoids (mocks 35), centre expected -2.39 microkelvin | A = -1.7 ± 3.0 | noise of the ten simulations 0.07
+deepest quarter  LRG+ELG    95 supervoids (mocks 96), centre expected -1.67 microkelvin | A = 2.4 ± 2.6 | noise of the ten simulations 0.05
+deepest quarter  all      A = 1.23 ± 1.12 (chi2 1.6 for 5)
+deepest quarter  DESI     A = 0.33 ± 1.82 (chi2 1.1 for 3)
+deepest quarter  BOSS     A = 1.98 ± 1.52 (chi2 0.1 for 1)
+deepest quarter  z < 0.75 A = 1.01 ± 1.20 (chi2 1.3 for 4)
+deepest quarter  BOSS less DESI 1.65 ± 2.46
+shared sky       BGS        14 supervoids (mocks 15), centre expected -1.54 microkelvin | A = -2.7 ± 6.0 | noise of the ten simulations 0.17
+shared sky       BOSS1      65 supervoids (mocks 68), centre expected -2.00 microkelvin | A = 0.8 ± 1.9 | noise of the ten simulations 0.06
+shared sky       BOSS2     107 supervoids (mocks 117), centre expected -1.57 microkelvin | A = 1.4 ± 2.4 | noise of the ten simulations 0.04
+shared sky       LRG1       59 supervoids (mocks 65), centre expected -1.65 microkelvin | A = 0.9 ± 2.9 | noise of the ten simulations 0.06
+shared sky       LRG2      107 supervoids (mocks 117), centre expected -1.43 microkelvin | A = -1.6 ± 2.9 | noise of the ten simulations 0.03
+shared sky       LRG+ELG   235 supervoids (mocks 245), centre expected -0.95 microkelvin | A = 0.7 ± 3.3 | noise of the ten simulations 0.06
+shared sky       all      A = 0.31 ± 1.24 (chi2 0.9 for 5)
+shared sky       DESI     A = -0.39 ± 1.69 (chi2 0.5 for 3)
+shared sky       BOSS     A = 1.04 ± 1.60 (chi2 0.0 for 1)
+shared sky       z < 0.75 A = 0.31 ± 1.32 (chi2 0.9 for 4)
+shared sky       BOSS less DESI 1.43 ± 2.14
+not shared       BGS         8 supervoids (mocks 10), centre expected -1.54 microkelvin | A = 2.9 ± 8.4 | noise of the ten simulations 0.17
+not shared       BOSS1      51 supervoids (mocks 51), centre expected -2.00 microkelvin | A = 6.5 ± 2.3 | noise of the ten simulations 0.06
+not shared       BOSS2      76 supervoids (mocks 83), centre expected -1.57 microkelvin | A = -1.4 ± 3.0 | noise of the ten simulations 0.04
+not shared       LRG1       18 supervoids (mocks 17), centre expected -1.65 microkelvin | A = 0.0 ± 5.8 | noise of the ten simulations 0.06
+not shared       LRG2       31 supervoids (mocks 32), centre expected -1.43 microkelvin | A = 4.6 ± 5.2 | noise of the ten simulations 0.03
+not shared       LRG+ELG    74 supervoids (mocks 77), centre expected -0.95 microkelvin | A = 2.4 ± 5.4 | noise of the ten simulations 0.06
+not shared       all      A = 3.10 ± 1.68 (chi2 4.0 for 5)
+not shared       DESI     A = 2.64 ± 3.21 (chi2 0.3 for 3)
+not shared       BOSS     A = 3.40 ± 1.95 (chi2 3.5 for 1)
+not shared       z < 0.75 A = 3.13 ± 1.75 (chi2 3.9 for 4)
+not shared       BOSS less DESI 0.76 ± 3.72
+=== smoothed over 60 Mpc/h
+all, by depth    BGS        13 supervoids (mocks 14), centre expected -1.85 microkelvin | A = -3.2 ± 5.6 | noise of the ten simulations 0.13
+all, by depth    BOSS1      73 supervoids (mocks 77), centre expected -2.27 microkelvin | A = 1.1 ± 1.6 | noise of the ten simulations 0.06
+all, by depth    BOSS2     121 supervoids (mocks 129), centre expected -1.81 microkelvin | A = -1.0 ± 1.9 | noise of the ten simulations 0.04
+all, by depth    LRG1       46 supervoids (mocks 52), centre expected -1.93 microkelvin | A = 1.6 ± 2.7 | noise of the ten simulations 0.07
+all, by depth    LRG2       94 supervoids (mocks 98), centre expected -1.66 microkelvin | A = 0.8 ± 2.4 | noise of the ten simulations 0.05
+all, by depth    LRG+ELG   213 supervoids (mocks 212), centre expected -1.17 microkelvin | A = -0.8 ± 3.0 | noise of the ten simulations 0.06
+all, by depth    all      A = 0.16 ± 1.01 (chi2 1.5 for 5)
+all, by depth    DESI     A = 0.14 ± 1.49 (chi2 0.8 for 3)
+all, by depth    BOSS     A = 0.13 ± 1.24 (chi2 0.6 for 1)
+all, by depth    z < 0.75 A = 0.30 ± 1.08 (chi2 1.4 for 4)
+all, by depth    BOSS less DESI -0.01 ± 1.80
+deepest quarter  BGS         4 supervoids (mocks 4), centre expected -2.15 microkelvin | A = 0.6 ± 11.0 | noise of the ten simulations 0.38
+deepest quarter  BOSS1      22 supervoids (mocks 21), centre expected -3.25 microkelvin | A = 2.5 ± 2.1 | noise of the ten simulations 0.07
+deepest quarter  BOSS2      28 supervoids (mocks 35), centre expected -2.58 microkelvin | A = 1.8 ± 2.3 | noise of the ten simulations 0.07
+deepest quarter  LRG1        5 supervoids (mocks 11), centre expected -2.84 microkelvin | A = -0.8 ± 4.4 | noise of the ten simulations 0.09
+deepest quarter  LRG2       25 supervoids (mocks 24), centre expected -2.65 microkelvin | A = 1.1 ± 3.2 | noise of the ten simulations 0.09
+deepest quarter  LRG+ELG    56 supervoids (mocks 58), centre expected -1.97 microkelvin | A = 6.2 ± 2.9 | noise of the ten simulations 0.06
+deepest quarter  all      A = 2.66 ± 1.27 (chi2 2.1 for 5)
+deepest quarter  DESI     A = 3.11 ± 2.00 (chi2 1.9 for 3)
+deepest quarter  BOSS     A = 2.23 ± 1.68 (chi2 0.0 for 1)
+deepest quarter  z < 0.75 A = 1.81 ± 1.43 (chi2 0.4 for 4)
+deepest quarter  BOSS less DESI -0.88 ± 2.64
+shared sky       BGS         9 supervoids (mocks 9), centre expected -1.85 microkelvin | A = -0.6 ± 6.9 | noise of the ten simulations 0.13
+shared sky       BOSS1      42 supervoids (mocks 44), centre expected -2.27 microkelvin | A = -1.8 ± 2.1 | noise of the ten simulations 0.06
+shared sky       BOSS2      71 supervoids (mocks 75), centre expected -1.81 microkelvin | A = 1.1 ± 2.4 | noise of the ten simulations 0.04
+shared sky       LRG1       40 supervoids (mocks 42), centre expected -1.93 microkelvin | A = 2.0 ± 3.0 | noise of the ten simulations 0.07
+shared sky       LRG2       69 supervoids (mocks 78), centre expected -1.66 microkelvin | A = -0.4 ± 2.7 | noise of the ten simulations 0.05
+shared sky       LRG+ELG   163 supervoids (mocks 163), centre expected -1.17 microkelvin | A = -1.5 ± 3.2 | noise of the ten simulations 0.06
+shared sky       all      A = -0.33 ± 1.23 (chi2 1.5 for 5)
+shared sky       DESI     A = 0.03 ± 1.68 (chi2 0.6 for 3)
+shared sky       BOSS     A = -0.66 ± 1.53 (chi2 0.7 for 1)
+shared sky       z < 0.75 A = -0.16 ± 1.31 (chi2 1.3 for 4)
+shared sky       BOSS less DESI -0.69 ± 2.05
+not shared       BGS         4 supervoids (mocks 5), centre expected -1.85 microkelvin | A = -8.9 ± 9.4 | noise of the ten simulations 0.13
+not shared       BOSS1      31 supervoids (mocks 33), centre expected -2.27 microkelvin | A = 4.5 ± 2.8 | noise of the ten simulations 0.06
+not shared       BOSS2      50 supervoids (mocks 54), centre expected -1.81 microkelvin | A = -4.0 ± 3.3 | noise of the ten simulations 0.04
+not shared       LRG1        6 supervoids (mocks 10), centre expected -1.93 microkelvin | A = -1.1 ± 6.9 | noise of the ten simulations 0.07
+not shared       LRG2       25 supervoids (mocks 20), centre expected -1.66 microkelvin | A = 4.5 ± 5.4 | noise of the ten simulations 0.05
+not shared       LRG+ELG    50 supervoids (mocks 49), centre expected -1.17 microkelvin | A = 1.7 ± 6.1 | noise of the ten simulations 0.06
+not shared       all      A = 0.50 ± 1.75 (chi2 5.5 for 5)
+not shared       DESI     A = 1.02 ± 3.22 (chi2 1.7 for 3)
+not shared       BOSS     A = 0.44 ± 2.11 (chi2 3.6 for 1)
+not shared       z < 0.75 A = 0.37 ± 1.85 (chi2 5.5 for 4)
+not shared       BOSS less DESI -0.59 ± 3.87
+=== all five lengths together
+all, by depth    all      with 30, 37, 45, 52, 60 Mpc/h: 1.22 ± 0.97, 1.37 ± 0.95, 2.50 ± 0.98, 1.43 ± 0.98, 0.16 ± 1.01 | plain mean 1.34 ± 0.78, best average 1.04 ± 0.76 | they agree with a chi2 of 8.8 for 4 | correlation of neighbours 0.68 0.69 0.76 0.79
+all, by depth    DESI     with 30, 37, 45, 52, 60 Mpc/h: 1.41 ± 1.51, 1.04 ± 1.40, 0.74 ± 1.47, 0.34 ± 1.48, 0.14 ± 1.49 | plain mean 0.73 ± 1.14, best average 0.79 ± 1.12 | they agree with a chi2 of 0.5 for 4 | correlation of neighbours 0.60 0.63 0.68 0.75
+all, by depth    BOSS     with 30, 37, 45, 52, 60 Mpc/h: 1.10 ± 1.12, 1.50 ± 1.15, 3.59 ± 1.20, 2.03 ± 1.19, 0.13 ± 1.24 | plain mean 1.67 ± 0.95, best average 1.03 ± 0.91 | they agree with a chi2 of 16.0 for 4 | correlation of neighbours 0.62 0.69 0.79 0.81
+all, by depth    z < 0.75 with 30, 37, 45, 52, 60 Mpc/h: 1.01 ± 1.01, 1.39 ± 1.00, 2.82 ± 1.03, 1.52 ± 1.04, 0.30 ± 1.08 | plain mean 1.41 ± 0.83, best average 1.08 ± 0.81 | they agree with a chi2 of 10.2 for 4 | correlation of neighbours 0.67 0.68 0.76 0.81
+deepest quarter  all      with 30, 37, 45, 52, 60 Mpc/h: 0.73 ± 1.04, 1.09 ± 1.06, 1.60 ± 1.08, 1.23 ± 1.12, 2.66 ± 1.27 | plain mean 1.46 ± 0.90, best average 1.24 ± 0.89 | they agree with a chi2 of 3.6 for 4 | correlation of neighbours 0.72 0.69 0.70 0.71
+deepest quarter  DESI     with 30, 37, 45, 52, 60 Mpc/h: -0.22 ± 1.50, 1.34 ± 1.51, 0.61 ± 1.59, 0.33 ± 1.82, 3.11 ± 2.00 | plain mean 1.03 ± 1.31, best average 0.77 ± 1.26 | they agree with a chi2 of 4.9 for 4 | correlation of neighbours 0.65 0.60 0.66 0.68
+deepest quarter  BOSS     with 30, 37, 45, 52, 60 Mpc/h: 1.31 ± 1.32, 1.05 ± 1.33, 2.42 ± 1.44, 1.98 ± 1.52, 2.23 ± 1.68 | plain mean 1.80 ± 1.20, best average 1.52 ± 1.16 | they agree with a chi2 of 1.9 for 4 | correlation of neighbours 0.71 0.73 0.76 0.76
+deepest quarter  z < 0.75 with 30, 37, 45, 52, 60 Mpc/h: 0.59 ± 1.13, 1.26 ± 1.15, 1.64 ± 1.17, 1.01 ± 1.20, 1.81 ± 1.43 | plain mean 1.26 ± 0.99, best average 1.02 ± 0.97 | they agree with a chi2 of 2.0 for 4 | correlation of neighbours 0.72 0.69 0.69 0.72

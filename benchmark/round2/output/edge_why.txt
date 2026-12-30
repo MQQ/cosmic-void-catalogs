@@ -1,0 +1,49 @@
+U101 plain edges                          smoothing: REVOLVER 14.29, ours 14.27, true spacing 14.06 Mpc/h | REVOLVER drops 0.12 of the voids inside the survey for touching the edge and 0.08 for too few randoms
+U101 DR1-like footprint                   smoothing: REVOLVER 14.53, ours 14.41, true spacing 14.06 Mpc/h | REVOLVER drops 0.17 of the voids inside the survey for touching the edge and 0.07 for too few randoms
+U101 DR1-like footprint and completeness  smoothing: REVOLVER 15.51, ours 15.34, true spacing 14.06 Mpc/h | REVOLVER drops 0.19 of the voids inside the survey for touching the edge and 0.06 for too few randoms
+U102 plain edges                          smoothing: REVOLVER 14.27, ours 14.25, true spacing 14.06 Mpc/h | REVOLVER drops 0.11 of the voids inside the survey for touching the edge and 0.08 for too few randoms
+U102 DR1-like footprint                   smoothing: REVOLVER 14.54, ours 14.42, true spacing 14.06 Mpc/h | REVOLVER drops 0.17 of the voids inside the survey for touching the edge and 0.07 for too few randoms
+U102 DR1-like footprint and completeness  smoothing: REVOLVER 15.53, ours 15.36, true spacing 14.06 Mpc/h | REVOLVER drops 0.18 of the voids inside the survey for touching the edge and 0.08 for too few randoms
+U103 plain edges                          smoothing: REVOLVER 14.33, ours 14.31, true spacing 14.06 Mpc/h | REVOLVER drops 0.11 of the voids inside the survey for touching the edge and 0.07 for too few randoms
+U103 DR1-like footprint                   smoothing: REVOLVER 14.54, ours 14.42, true spacing 14.06 Mpc/h | REVOLVER drops 0.17 of the voids inside the survey for touching the edge and 0.06 for too few randoms
+U103 DR1-like footprint and completeness  smoothing: REVOLVER 15.53, ours 15.36, true spacing 14.06 Mpc/h | REVOLVER drops 0.18 of the voids inside the survey for touching the edge and 0.06 for too few randoms
+U104 plain edges                          smoothing: REVOLVER 14.28, ours 14.26, true spacing 14.06 Mpc/h | REVOLVER drops 0.10 of the voids inside the survey for touching the edge and 0.07 for too few randoms
+U104 DR1-like footprint                   smoothing: REVOLVER 14.51, ours 14.39, true spacing 14.06 Mpc/h | REVOLVER drops 0.15 of the voids inside the survey for touching the edge and 0.05 for too few randoms
+U104 DR1-like footprint and completeness  smoothing: REVOLVER 15.50, ours 15.33, true spacing 14.06 Mpc/h | REVOLVER drops 0.18 of the voids inside the survey for touching the edge and 0.07 for too few randoms
+U105 plain edges                          smoothing: REVOLVER 14.31, ours 14.29, true spacing 14.06 Mpc/h | REVOLVER drops 0.12 of the voids inside the survey for touching the edge and 0.08 for too few randoms
+U105 DR1-like footprint                   smoothing: REVOLVER 14.55, ours 14.44, true spacing 14.06 Mpc/h | REVOLVER drops 0.17 of the voids inside the survey for touching the edge and 0.06 for too few randoms
+U105 DR1-like footprint and completeness  smoothing: REVOLVER 15.55, ours 15.37, true spacing 14.06 Mpc/h | REVOLVER drops 0.19 of the voids inside the survey for touching the edge and 0.07 for too few randoms
+U106 plain edges                          smoothing: REVOLVER 14.32, ours 14.30, true spacing 14.06 Mpc/h | REVOLVER drops 0.10 of the voids inside the survey for touching the edge and 0.07 for too few randoms
+U106 DR1-like footprint                   smoothing: REVOLVER 14.54, ours 14.43, true spacing 14.06 Mpc/h | REVOLVER drops 0.16 of the voids inside the survey for touching the edge and 0.07 for too few randoms
+U106 DR1-like footprint and completeness  smoothing: REVOLVER 15.52, ours 15.35, true spacing 14.06 Mpc/h | REVOLVER drops 0.17 of the voids inside the survey for touching the edge and 0.06 for too few randoms
+N = half the number of our voids without edges. Well inside: at least 95% of a 30 Mpc/h sphere lies in the survey
+plain edges                          REVOLVER, as it is                           kept 0.69, well inside 0.78 | right 0.88 |  4250 voids,  5885 without edges
+plain edges                          REVOLVER, as it is, against its own length   kept 0.70, well inside 0.80 | right 0.86 |  4250 voids,  5591 without edges
+plain edges                          REVOLVER, all voids inside                   kept 0.77, well inside 0.86 | right 0.88 |  5154 voids,  5885 without edges
+plain edges                          REVOLVER, all voids inside, own length       kept 0.79, well inside 0.88 | right 0.86 |  5154 voids,  5591 without edges
+plain edges                          REVOLVER, only voids dropped at the edge     kept 0.11, well inside 0.10 | right 0.81 |   565 voids,  5885 without edges
+plain edges                          ours, given the true length (edge.py)        kept 0.78, well inside 0.88 | right 0.87 |  1988 voids,  2239 without edges
+plain edges                          ours, estimating its own length              kept 0.76, well inside 0.86 | right 0.89 |  1899 voids,  2239 without edges
+plain edges                          the N largest: REVOLVER, as it is            kept 0.70, well inside 0.80 | right   -  |  4250 voids,  1119 without edges
+plain edges                          the N largest: REVOLVER, all voids inside    kept 0.87, well inside 0.97 | right   -  |  5154 voids,  1119 without edges
+plain edges                          the N largest: ours, own length              kept 0.83, well inside 0.94 | right   -  |  1899 voids,  1119 without edges
+DR1-like footprint                   REVOLVER, as it is                           kept 0.60, well inside 0.73 | right 0.88 |  2432 voids,  3950 without edges
+DR1-like footprint                   REVOLVER, as it is, against its own length   kept 0.62, well inside 0.75 | right 0.84 |  2432 voids,  3580 without edges
+DR1-like footprint                   REVOLVER, all voids inside                   kept 0.70, well inside 0.83 | right 0.87 |  3113 voids,  3950 without edges
+DR1-like footprint                   REVOLVER, all voids inside, own length       kept 0.73, well inside 0.86 | right 0.83 |  3113 voids,  3580 without edges
+DR1-like footprint                   REVOLVER, only voids dropped at the edge     kept 0.14, well inside 0.14 | right 0.80 |   516 voids,  3950 without edges
+DR1-like footprint                   ours, given the true length (edge.py)        kept 0.72, well inside 0.86 | right 0.86 |  1250 voids,  1498 without edges
+DR1-like footprint                   ours, estimating its own length              kept 0.69, well inside 0.83 | right 0.89 |  1151 voids,  1498 without edges
+DR1-like footprint                   the N largest: REVOLVER, as it is            kept 0.60, well inside 0.74 | right   -  |  2432 voids,   748 without edges
+DR1-like footprint                   the N largest: REVOLVER, all voids inside    kept 0.81, well inside 0.95 | right   -  |  3113 voids,   748 without edges
+DR1-like footprint                   the N largest: ours, own length              kept 0.76, well inside 0.92 | right   -  |  1151 voids,   748 without edges
+DR1-like footprint and completeness  REVOLVER, as it is                           kept 0.45, well inside 0.55 | right 0.81 |  1972 voids,  3950 without edges
+DR1-like footprint and completeness  REVOLVER, as it is, against its own length   kept 0.53, well inside 0.66 | right 0.75 |  1972 voids,  2912 without edges
+DR1-like footprint and completeness  REVOLVER, all voids inside                   kept 0.55, well inside 0.65 | right 0.79 |  2589 voids,  3950 without edges
+DR1-like footprint and completeness  REVOLVER, all voids inside, own length       kept 0.64, well inside 0.76 | right 0.73 |  2589 voids,  2912 without edges
+DR1-like footprint and completeness  REVOLVER, only voids dropped at the edge     kept 0.12, well inside 0.12 | right 0.73 |   473 voids,  3950 without edges
+DR1-like footprint and completeness  ours, given the true length (edge.py)        kept 0.63, well inside 0.77 | right 0.76 |  1252 voids,  1498 without edges
+DR1-like footprint and completeness  ours, estimating its own length              kept 0.53, well inside 0.64 | right 0.83 |   958 voids,  1498 without edges
+DR1-like footprint and completeness  the N largest: REVOLVER, as it is            kept 0.54, well inside 0.67 | right   -  |  1972 voids,   748 without edges
+DR1-like footprint and completeness  the N largest: REVOLVER, all voids inside    kept 0.74, well inside 0.87 | right   -  |  2589 voids,   748 without edges
+DR1-like footprint and completeness  the N largest: ours, own length              kept 0.66, well inside 0.79 | right   -  |   958 voids,   748 without edges

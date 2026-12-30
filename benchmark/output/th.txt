@@ -1,0 +1,6 @@
+n=2.5e-04 mps=15.9 | gauss 1mps: same 0.35 other-galaxies 0.42 | gauss 12.6: same 0.40 other-galaxies 0.48 | gauss 8: same 0.51 other-galaxies 0.62 | tophat25: same 0.40 other-galaxies 0.44 
+n=5.0e-04 mps=12.6 | gauss 1mps: same 0.44 other-galaxies 0.48 | gauss 12.6: same 0.44 other-galaxies 0.48 | gauss 8: same 0.56 other-galaxies 0.62 | tophat25: same 0.42 other-galaxies 0.44 
+n=1.0e-03 mps=10.0 | gauss 1mps: same 0.52 other-galaxies 0.55 | gauss 12.6: same 0.46 other-galaxies 0.48 | gauss 8: same 0.59 other-galaxies 0.62 | tophat25: same 0.43 other-galaxies 0.44 
+n=2.0e-03 mps=7.9 | gauss 1mps: same 0.61 other-galaxies 0.63 | gauss 12.6: same 0.47 other-galaxies 0.48 | gauss 8: same 0.61 other-galaxies 0.62 | tophat25: same 0.43 other-galaxies 0.44 
+n=4.0e-03 mps=6.3 | gauss 1mps: same 0.71 other-galaxies 0.71 | gauss 12.6: same 0.48 other-galaxies 0.48 | gauss 8: same 0.62 other-galaxies 0.62 | tophat25: same 0.43 other-galaxies 0.44 
+n=1.0e-01 mps=2.2 | gauss 1mps: same 0.96 other-galaxies 0.96 | gauss 12.6: same 0.48 other-galaxies 0.48 | gauss 8: same 0.62 other-galaxies 0.62 | tophat25: same 0.44 other-galaxies 0.44 

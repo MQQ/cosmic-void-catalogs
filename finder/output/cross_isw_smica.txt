@@ -1,0 +1,46 @@
+SDSS, smica, large           A = -4.09 ± 27.67
+SDSS, smica, small           A = 6.64 ± 29.71
+BGS20, smica, large          A = 1.45 ± 5.07
+BGS20, smica, small          A = 3.10 ± 4.61
+BGS20, smica, vide           A = -68.05 ± 33.16
+BGS, smica, large            A = -0.46 ± 3.36
+BGS, smica, small            A = -1.39 ± 2.42
+BGS, smica, vide             A = -1.21 ± 14.66
+BOSS1, smica, large          A = -1.43 ± 1.58
+BOSS1, smica, small          A = 0.10 ± 1.46
+BOSS1, smica, vide           A = -5.71 ± 5.85
+BOSS2, smica, large          A = -2.48 ± 1.95
+BOSS2, smica, small          A = -0.58 ± 1.79
+BOSS2, smica, vide           A = -0.60 ± 3.31
+LRG1, smica, large           A = 1.52 ± 5.05
+LRG1, smica, small           A = 4.20 ± 3.61
+LRG1, smica, vide            A = -5.66 ± 5.84
+LRG2, smica, large           A = -1.42 ± 4.18
+LRG2, smica, small           A = 6.10 ± 2.64
+LRG2, smica, vide            A = -5.05 ± 5.25
+LRG+ELG, smica, large        A = 9.63 ± 4.05
+LRG+ELG, smica, small        A = 1.70 ± 2.11
+LRG+ELG, smica, vide         A = 3.80 ± 8.72
+large and small voids, all maps. The parts of the error: chance, from the power of the maps at the places of the real voids (in brackets, from the mocks), the noise of what we expect, and the recipes for the galaxies
+SDSS                         A = 0.41 ± 14.16 | 14.160 (25.479), 0.000, 0.000
+BGS20                        A = 2.38 ± 3.57 | 3.573 (4.293), 0.000, 0.000
+BGS                          A = -1.14 ± 2.37 | 2.368 (2.356), 0.000, 0.000
+BOSS1                        A = -0.56 ± 1.42 | 1.423 (1.369), 0.000, 0.000
+BOSS2                        A = -1.42 ± 1.93 | 1.934 (1.582), 0.000, 0.000
+LRG1                         A = 3.48 ± 3.37 | 3.366 (3.504), 0.000, 0.000
+LRG2                         A = 4.73 ± 2.54 | 2.540 (2.646), 0.000, 0.000
+LRG+ELG                      A = 2.45 ± 1.97 | 1.965 (2.151), 0.000, 0.000
+correlations:
+ [[ 1.   -0.05 -0.08  0.   -0.04  0.01 -0.02 -0.03]
+ [-0.05  1.    0.04  0.   -0.04  0.06 -0.02  0.03]
+ [-0.08  0.04  1.    0.11 -0.02 -0.04 -0.06  0.04]
+ [ 0.    0.    0.11  1.   -0.    0.04  0.04  0.01]
+ [-0.04 -0.04 -0.02 -0.    1.    0.15  0.11  0.03]
+ [ 0.01  0.06 -0.04  0.04  0.15  1.    0.   -0.  ]
+ [-0.02 -0.02 -0.06  0.04  0.11  0.    1.   -0.03]
+ [-0.03  0.03  0.04  0.01  0.03 -0.   -0.03  1.  ]]
+all                          A = 0.656 ± 0.853 (chi2 7.7 for 7) | the parts of the error: chance 0.853, the noise of what we expect 0.000, recipes 0.000
+DESI                         A = 2.226 ± 1.144 (chi2 3.0 for 4) | the parts of the error: chance 1.144, the noise of what we expect 0.000, recipes 0.000
+BOSS                         A = -0.861 ± 1.145 (chi2 0.1 for 1) | the parts of the error: chance 1.145, the noise of what we expect 0.000, recipes 0.000
+z < 0.4                      A = -0.073 ± 1.956 (chi2 0.7 for 2) | the parts of the error: chance 1.956, the noise of what we expect 0.000, recipes 0.000
+z > 0.4                      A = 0.758 ± 0.933 (chi2 7.2 for 4) | the parts of the error: chance 0.933, the noise of what we expect 0.000, recipes 0.000

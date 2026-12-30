@@ -1,0 +1,2 @@
+RULE 6, growth: found +0.9722, true +1.0027, miss -0.0305 ± 0.0404 (chance 0.0085, random speeds 0.0238, what we expect 0.0098, recipes 0.0212, clustering 0.0013, other universes as in BOSS2 0.0212): passed | without a correction the assumed universe would miss by -0.0027
+RULE 6, stretch: found -0.0083, true -0.0112, miss +0.0030 ± 0.0185 (chance 0.0027, random speeds 0.0114, what we expect 0.0027, recipes 0.0104, clustering 0.0000, other universes as in BOSS2 0.0095): passed | without a correction the assumed universe would miss by +0.0112

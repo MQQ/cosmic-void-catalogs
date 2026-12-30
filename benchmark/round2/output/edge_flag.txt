@@ -1,0 +1,60 @@
+plain                    share of a 20 Mpc/h sphere inside the survey 0.000-0.700: voids    44, right 0.39 | full-box voids   226, recovered 0.04
+plain                    share of a 20 Mpc/h sphere inside the survey 0.700-0.850: voids    76, right 0.54 | full-box voids   203, recovered 0.06
+plain                    share of a 20 Mpc/h sphere inside the survey 0.850-0.950: voids    69, right 0.49 | full-box voids   189, recovered 0.11
+plain                    share of a 20 Mpc/h sphere inside the survey 0.950-0.999: voids    91, right 0.78 | full-box voids   208, recovered 0.25
+plain                    share of a 20 Mpc/h sphere inside the survey 0.999-1.000: voids  5660, right 0.89 | full-box voids  5866, recovered 0.87
+plain                    share of a 30 Mpc/h sphere inside the survey 0.000-0.700: voids    79, right 0.43 | full-box voids   334, recovered 0.04
+plain                    share of a 30 Mpc/h sphere inside the survey 0.700-0.850: voids   119, right 0.55 | full-box voids   309, recovered 0.10
+plain                    share of a 30 Mpc/h sphere inside the survey 0.850-0.950: voids   128, right 0.77 | full-box voids   265, recovered 0.29
+plain                    share of a 30 Mpc/h sphere inside the survey 0.950-0.999: voids   188, right 0.84 | full-box voids   304, recovered 0.57
+plain                    share of a 30 Mpc/h sphere inside the survey 0.999-1.000: voids  5426, right 0.90 | full-box voids  5480, recovered 0.90
+plain                    share of a 40 Mpc/h sphere inside the survey 0.000-0.700: voids   133, right 0.47 | full-box voids   473, recovered 0.05
+plain                    share of a 40 Mpc/h sphere inside the survey 0.700-0.850: voids   155, right 0.68 | full-box voids   367, recovered 0.20
+plain                    share of a 40 Mpc/h sphere inside the survey 0.850-0.950: voids   217, right 0.83 | full-box voids   356, recovered 0.52
+plain                    share of a 40 Mpc/h sphere inside the survey 0.950-0.999: voids   303, right 0.88 | full-box voids   379, recovered 0.82
+plain                    share of a 40 Mpc/h sphere inside the survey 0.999-1.000: voids  5132, right 0.90 | full-box voids  5117, recovered 0.90
+plain                    share of a 50 Mpc/h sphere inside the survey 0.000-0.700: voids   175, right 0.49 | full-box voids   593, recovered 0.06
+plain                    share of a 50 Mpc/h sphere inside the survey 0.700-0.850: voids   229, right 0.77 | full-box voids   450, recovered 0.37
+plain                    share of a 50 Mpc/h sphere inside the survey 0.850-0.950: voids   324, right 0.87 | full-box voids   437, recovered 0.71
+plain                    share of a 50 Mpc/h sphere inside the survey 0.950-0.999: voids   386, right 0.85 | full-box voids   418, recovered 0.87
+plain                    share of a 50 Mpc/h sphere inside the survey 0.999-1.000: voids  4826, right 0.90 | full-box voids  4794, recovered 0.90
+DR1-like                 share of a 20 Mpc/h sphere inside the survey 0.000-0.700: voids    64, right 0.39 | full-box voids   218, recovered 0.03
+DR1-like                 share of a 20 Mpc/h sphere inside the survey 0.700-0.850: voids    88, right 0.58 | full-box voids   204, recovered 0.06
+DR1-like                 share of a 20 Mpc/h sphere inside the survey 0.850-0.950: voids   103, right 0.65 | full-box voids   226, recovered 0.20
+DR1-like                 share of a 20 Mpc/h sphere inside the survey 0.950-0.999: voids   202, right 0.79 | full-box voids   331, recovered 0.49
+DR1-like                 share of a 20 Mpc/h sphere inside the survey 0.999-1.000: voids  3259, right 0.89 | full-box voids  3519, recovered 0.84
+DR1-like                 share of a 30 Mpc/h sphere inside the survey 0.000-0.700: voids    94, right 0.48 | full-box voids   329, recovered 0.02
+DR1-like                 share of a 30 Mpc/h sphere inside the survey 0.700-0.850: voids   157, right 0.57 | full-box voids   322, recovered 0.15
+DR1-like                 share of a 30 Mpc/h sphere inside the survey 0.850-0.950: voids   150, right 0.79 | full-box voids   318, recovered 0.35
+DR1-like                 share of a 30 Mpc/h sphere inside the survey 0.950-0.999: voids   390, right 0.87 | full-box voids   490, recovered 0.72
+DR1-like                 share of a 30 Mpc/h sphere inside the survey 0.999-1.000: voids  2925, right 0.89 | full-box voids  3039, recovered 0.88
+DR1-like                 share of a 40 Mpc/h sphere inside the survey 0.000-0.700: voids   136, right 0.48 | full-box voids   460, recovered 0.04
+DR1-like                 share of a 40 Mpc/h sphere inside the survey 0.700-0.850: voids   210, right 0.69 | full-box voids   410, recovered 0.25
+DR1-like                 share of a 40 Mpc/h sphere inside the survey 0.850-0.950: voids   254, right 0.83 | full-box voids   390, recovered 0.58
+DR1-like                 share of a 40 Mpc/h sphere inside the survey 0.950-0.999: voids   505, right 0.89 | full-box voids   594, recovered 0.84
+DR1-like                 share of a 40 Mpc/h sphere inside the survey 0.999-1.000: voids  2611, right 0.90 | full-box voids  2644, recovered 0.89
+DR1-like                 share of a 50 Mpc/h sphere inside the survey 0.000-0.700: voids   184, right 0.50 | full-box voids   590, recovered 0.06
+DR1-like                 share of a 50 Mpc/h sphere inside the survey 0.700-0.850: voids   289, right 0.76 | full-box voids   498, recovered 0.41
+DR1-like                 share of a 50 Mpc/h sphere inside the survey 0.850-0.950: voids   307, right 0.86 | full-box voids   437, recovered 0.72
+DR1-like                 share of a 50 Mpc/h sphere inside the survey 0.950-0.999: voids   621, right 0.88 | full-box voids   643, recovered 0.88
+DR1-like                 share of a 50 Mpc/h sphere inside the survey 0.999-1.000: voids  2315, right 0.90 | full-box voids  2330, recovered 0.89
+DR1-like + completeness  share of a 20 Mpc/h sphere inside the survey 0.000-0.700: voids    52, right 0.33 | full-box voids   218, recovered 0.02
+DR1-like + completeness  share of a 20 Mpc/h sphere inside the survey 0.700-0.850: voids    81, right 0.43 | full-box voids   204, recovered 0.08
+DR1-like + completeness  share of a 20 Mpc/h sphere inside the survey 0.850-0.950: voids   100, right 0.52 | full-box voids   226, recovered 0.14
+DR1-like + completeness  share of a 20 Mpc/h sphere inside the survey 0.950-0.999: voids   221, right 0.63 | full-box voids   331, recovered 0.41
+DR1-like + completeness  share of a 20 Mpc/h sphere inside the survey 0.999-1.000: voids  3282, right 0.79 | full-box voids  3519, recovered 0.75
+DR1-like + completeness  share of a 30 Mpc/h sphere inside the survey 0.000-0.700: voids    86, right 0.35 | full-box voids   329, recovered 0.02
+DR1-like + completeness  share of a 30 Mpc/h sphere inside the survey 0.700-0.850: voids   142, right 0.49 | full-box voids   322, recovered 0.14
+DR1-like + completeness  share of a 30 Mpc/h sphere inside the survey 0.850-0.950: voids   162, right 0.60 | full-box voids   318, recovered 0.29
+DR1-like + completeness  share of a 30 Mpc/h sphere inside the survey 0.950-0.999: voids   368, right 0.70 | full-box voids   490, recovered 0.54
+DR1-like + completeness  share of a 30 Mpc/h sphere inside the survey 0.999-1.000: voids  2978, right 0.80 | full-box voids  3039, recovered 0.80
+DR1-like + completeness  share of a 40 Mpc/h sphere inside the survey 0.000-0.700: voids   122, right 0.39 | full-box voids   460, recovered 0.04
+DR1-like + completeness  share of a 40 Mpc/h sphere inside the survey 0.700-0.850: voids   207, right 0.55 | full-box voids   410, recovered 0.21
+DR1-like + completeness  share of a 40 Mpc/h sphere inside the survey 0.850-0.950: voids   244, right 0.67 | full-box voids   390, recovered 0.44
+DR1-like + completeness  share of a 40 Mpc/h sphere inside the survey 0.950-0.999: voids   510, right 0.72 | full-box voids   594, recovered 0.68
+DR1-like + completeness  share of a 40 Mpc/h sphere inside the survey 0.999-1.000: voids  2653, right 0.81 | full-box voids  2644, recovered 0.82
+DR1-like + completeness  share of a 50 Mpc/h sphere inside the survey 0.000-0.700: voids   175, right 0.43 | full-box voids   590, recovered 0.05
+DR1-like + completeness  share of a 50 Mpc/h sphere inside the survey 0.700-0.850: voids   282, right 0.59 | full-box voids   498, recovered 0.33
+DR1-like + completeness  share of a 50 Mpc/h sphere inside the survey 0.850-0.950: voids   297, right 0.72 | full-box voids   437, recovered 0.58
+DR1-like + completeness  share of a 50 Mpc/h sphere inside the survey 0.950-0.999: voids   642, right 0.74 | full-box voids   643, recovered 0.74
+DR1-like + completeness  share of a 50 Mpc/h sphere inside the survey 0.999-1.000: voids  2340, right 0.82 | full-box voids  2330, recovered 0.82

@@ -1,0 +1,16 @@
+6 universes. Well inside: the void itself has at least 95% of a 30 Mpc/h sphere in the survey
+plain edges                          all voids                              kept 0.81, well inside 0.93 | right 0.79 |  3167 voids,  3066 without edges
+plain edges                          VIDE's own flag                        kept 0.59, well inside 0.68 | right 1.00 |  1806 voids,  3066 without edges
+plain edges                          30 Mpc/h sphere at least 85% inside    kept 0.81, well inside 0.93 | right 0.80 |  3120 voids,  3066 without edges
+plain edges                          30 Mpc/h sphere at least 95% inside    kept 0.81, well inside 0.93 | right 0.81 |  3059 voids,  3066 without edges
+plain edges                          30 Mpc/h sphere 99.9% inside           kept 0.80, well inside 0.92 | right 0.85 |  2885 voids,  3066 without edges
+DR1-like footprint                   all voids                              kept 0.71, well inside 0.89 | right 0.68 |  2168 voids,  2061 without edges
+DR1-like footprint                   VIDE's own flag                        kept 0.42, well inside 0.54 | right 0.99 |   878 voids,  2061 without edges
+DR1-like footprint                   30 Mpc/h sphere at least 85% inside    kept 0.71, well inside 0.89 | right 0.70 |  2098 voids,  2061 without edges
+DR1-like footprint                   30 Mpc/h sphere at least 95% inside    kept 0.71, well inside 0.89 | right 0.72 |  2036 voids,  2061 without edges
+DR1-like footprint                   30 Mpc/h sphere 99.9% inside           kept 0.66, well inside 0.83 | right 0.76 |  1776 voids,  2061 without edges
+DR1-like footprint and completeness  all voids                              kept 0.38, well inside 0.48 | right 0.42 |  1878 voids,  2061 without edges
+DR1-like footprint and completeness  VIDE's own flag                        kept 0.22, well inside 0.28 | right 0.58 |   769 voids,  2061 without edges
+DR1-like footprint and completeness  30 Mpc/h sphere at least 85% inside    kept 0.38, well inside 0.48 | right 0.42 |  1852 voids,  2061 without edges
+DR1-like footprint and completeness  30 Mpc/h sphere at least 95% inside    kept 0.38, well inside 0.48 | right 0.43 |  1820 voids,  2061 without edges
+DR1-like footprint and completeness  30 Mpc/h sphere 99.9% inside           kept 0.36, well inside 0.46 | right 0.46 |  1629 voids,  2061 without edges

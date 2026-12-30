@@ -1,0 +1,7 @@
+no holes                   |  4745 voids | clean by VIDE  2783 (59%), truly empty 0.299, their larger half 0.426, flagged 0.230 | clean and clear by our rule  2783, truly empty 0.299
+holes of 0.25 deg, shown   |  4441 voids | clean by VIDE  2548 (57%), truly empty 0.297, their larger half 0.425, flagged 0.227 | clean and clear by our rule  2547, truly empty 0.297
+holes of 0.25 deg, hidden  |  4433 voids | clean by VIDE  2560 (58%), truly empty 0.296, their larger half 0.424, flagged 0.225 | clean and clear by our rule  2559, truly empty 0.297
+holes of 0.50 deg, shown   |  4672 voids | clean by VIDE   552 (12%), truly empty 0.234, their larger half 0.359, flagged 0.210 | clean and clear by our rule   531, truly empty 0.228
+holes of 0.50 deg, hidden  |  4328 voids | clean by VIDE  2476 (57%), truly empty 0.298, their larger half 0.422, flagged 0.232 | clean and clear by our rule  2182, truly empty 0.306
+holes of 1.00 deg, shown   |  5048 voids | clean by VIDE   148 (3%), truly empty 0.182, their larger half 0.311, flagged 0.173 | clean and clear by our rule   148, truly empty 0.182
+holes of 1.00 deg, hidden  |  4315 voids | clean by VIDE  2494 (58%), truly empty 0.281, their larger half 0.392, flagged 0.226 | clean and clear by our rule  1597, truly empty 0.301

@@ -1,0 +1,21 @@
+72 runs from 24 universes, 1961 voids each with R > 4 r_mean
+
+f/b, stretch, M and Q free
+  again|base  f/b 1.169 (0.068)  stretch 0.9647 (0.0029)  M 0.821 (0.021)  Q 0.972 (0.014)  error of one cube on the stretch 0.0113
+  again|e-    f/b 1.318 (0.072)  stretch 0.9534 (0.0030)  M 0.805 (0.020)  Q 0.974 (0.014)  error of one cube on the stretch 0.0109
+  again|e+    f/b 1.124 (0.055)  stretch 0.9782 (0.0024)  M 0.810 (0.017)  Q 0.952 (0.011)  error of one cube on the stretch 0.0117
+  moved|e-    f/b 1.102 (0.064)  stretch 0.9151 (0.0027)  M 0.883 (0.022)  Q 0.985 (0.015)  error of one cube on the stretch 0.0106
+  moved|e+    f/b 1.222 (0.068)  stretch 1.0145 (0.0032)  M 0.769 (0.020)  Q 0.965 (0.012)  error of one cube on the stretch 0.0118
+  a map wrong by 5.00 per cent is found to be wrong by 4.97 (0.05) if the voids move with the galaxies
+  a map wrong by 5.00 per cent is found to be wrong by 1.24 (0.13) if the finder runs again
+  one cube at a time: scatter of the stretch 0.0316, of its change between the right map and one wrong by 5 per cent 0.0245
+
+f/b and stretch free, M = Q = 1
+  again|base  f/b 0.513 (0.028)  stretch 0.9754 (0.0047)  M 1.000 (0.000)  Q 1.000 (0.000)  error of one cube on the stretch 0.0094
+  again|e-    f/b 0.573 (0.027)  stretch 0.9652 (0.0046)  M 1.000 (0.000)  Q 1.000 (0.000)  error of one cube on the stretch 0.0092
+  again|e+    f/b 0.439 (0.023)  stretch 0.9912 (0.0037)  M 1.000 (0.000)  Q 1.000 (0.000)  error of one cube on the stretch 0.0098
+  moved|e-    f/b 0.680 (0.029)  stretch 0.9217 (0.0045)  M 1.000 (0.000)  Q 1.000 (0.000)  error of one cube on the stretch 0.0084
+  moved|e+    f/b 0.367 (0.026)  stretch 1.0279 (0.0048)  M 1.000 (0.000)  Q 1.000 (0.000)  error of one cube on the stretch 0.0104
+  a map wrong by 5.00 per cent is found to be wrong by 5.31 (0.06) if the voids move with the galaxies
+  a map wrong by 5.00 per cent is found to be wrong by 1.30 (0.14) if the finder runs again
+  one cube at a time: scatter of the stretch 0.0377, of its change between the right map and one wrong by 5 per cent 0.0204

@@ -1,0 +1,60 @@
+72 runs from 24 universes
+per cent errors for one box of 1.07 (Gpc/h)^3 seen along one direction, on the stretch / on growth
+galaxy pairs alone, 24-120 Mpc/h                 stretch 11.26 (1.58) scatter 10.50 growth  22.9, stretch if growth known 8.12
+
+VOIDS FOUND IN REDSHIFT SPACE
+VIDE                       top 1000           | stretch 11.08 (2.03) scatter 14.10 growth  40.9 (6.3) | growth known 4.35 | with pairs: stretch 4.79 (0.21) growth 19.1 (0.7) | kept 0.37, if all kept 2.32
+VIDE                       top 2000           | stretch  7.61 (0.95) scatter  9.84 growth  32.4 (4.0) | growth known 3.65 | with pairs: stretch 4.24 (0.19) growth 17.6 (0.8) | kept 0.32, if all kept 1.67
+VIDE                       all                | stretch  5.13 (0.40) scatter  5.48 growth  26.4 (2.3) | growth known 3.50 | with pairs: stretch 3.80 (0.13) growth 16.2 (0.7) | kept 0.31, if all kept 1.50
+VIDE                       3 size bins        | stretch  3.73 (0.17) scatter  4.06 growth  13.6 (0.5) | growth known 2.96 | with pairs: stretch 3.06 (0.09) growth 11.5 (0.3) | kept 0.27, if all kept 1.14
+VIDE, emptiest point       top 1000           | stretch  5.71 (0.49) scatter  6.80 growth  19.9 (1.2) | growth known 4.02 | with pairs: stretch 4.02 (0.18) growth 14.8 (0.5) | kept 0.23, if all kept 1.43
+VIDE, emptiest point       top 2000           | stretch  5.14 (0.24) scatter  6.02 growth  19.7 (0.8) | growth known 3.40 | with pairs: stretch 3.75 (0.14) growth 14.4 (0.4) | kept 0.18, if all kept 0.99
+VIDE, emptiest point       all                | stretch  4.53 (0.23) scatter  4.85 growth  20.0 (1.0) | growth known 3.29 | with pairs: stretch 3.57 (0.11) growth 14.3 (0.4) | kept 0.15, if all kept 0.87
+VIDE, emptiest point       3 size bins        | stretch  3.57 (0.15) scatter  4.11 growth  13.1 (0.4) | growth known 2.85 | with pairs: stretch 3.02 (0.10) growth 11.3 (0.3) | kept 0.16, if all kept 0.75
+REVOLVER grid              top 1000           | stretch  6.05 (0.47) scatter  8.38 growth  24.0 (1.7) | growth known 3.50 | with pairs: stretch 4.08 (0.14) growth 16.9 (0.5) | kept 0.23, if all kept 1.07
+REVOLVER grid              top 2000           | stretch  4.97 (0.25) scatter  5.21 growth  19.9 (0.9) | growth known 3.00 | with pairs: stretch 3.63 (0.12) growth 15.3 (0.4) | kept 0.23, if all kept 0.88
+REVOLVER grid              all                | stretch  4.84 (0.22) scatter  5.17 growth  22.1 (1.0) | growth known 2.76 | with pairs: stretch 3.60 (0.10) growth 15.9 (0.4) | kept 0.23, if all kept 0.86
+REVOLVER grid              3 size bins        | stretch  3.85 (0.19) scatter  4.58 growth  16.4 (0.7) | growth known 2.36 | with pairs: stretch 3.15 (0.09) growth 13.8 (0.4) | kept 0.22, if all kept 0.71
+REVOLVER grid, barycentre  top 1000           | stretch  7.23 (0.64) scatter  9.79 growth  27.9 (2.6) | growth known 3.85 | with pairs: stretch 4.22 (0.16) growth 17.4 (0.6) | kept 0.32, if all kept 1.64
+REVOLVER grid, barycentre  top 2000           | stretch  7.06 (0.46) scatter  8.56 growth  26.9 (1.8) | growth known 3.39 | with pairs: stretch 4.14 (0.13) growth 17.1 (0.5) | kept 0.28, if all kept 1.26
+REVOLVER grid, barycentre  all                | stretch  5.10 (0.43) scatter  5.43 growth  23.9 (1.6) | growth known 2.89 | with pairs: stretch 3.63 (0.15) growth 16.2 (0.5) | kept 0.25, if all kept 0.94
+REVOLVER grid, barycentre  3 size bins        | stretch  4.29 (0.32) scatter  5.33 growth  18.2 (1.0) | growth known 2.44 | with pairs: stretch 3.28 (0.14) growth 14.3 (0.4) | kept 0.25, if all kept 0.81
+our watershed              top 1000           | stretch  5.83 (0.45) scatter  7.44 growth  22.0 (1.3) | growth known 3.62 | with pairs: stretch 4.04 (0.15) growth 16.2 (0.5) | kept 0.23, if all kept 1.09
+our watershed              top 2000           | stretch  4.73 (0.23) scatter  5.30 growth  20.5 (0.8) | growth known 2.83 | with pairs: stretch 3.55 (0.11) growth 15.5 (0.4) | kept 0.23, if all kept 0.86
+our watershed              all                | stretch  5.01 (0.24) scatter  5.23 growth  22.2 (0.8) | growth known 2.84 | with pairs: stretch 3.67 (0.11) growth 16.1 (0.3) | kept 0.22, if all kept 0.85
+our watershed              3 size bins        | stretch  3.66 (0.16) scatter  4.59 growth  14.1 (0.6) | growth known 2.60 | with pairs: stretch 3.03 (0.09) growth 12.4 (0.3) | kept 0.22, if all kept 0.75
+ours, less smoothing       top 1000           | stretch  4.83 (0.34) scatter  6.64 growth  22.2 (1.2) | growth known 3.25 | with pairs: stretch 3.70 (0.15) growth 15.8 (0.5) | kept 0.14, if all kept 0.84
+ours, less smoothing       top 2000           | stretch  3.51 (0.11) scatter  3.88 growth  17.5 (0.6) | growth known 2.53 | with pairs: stretch 2.96 (0.07) growth 13.7 (0.3) | kept 0.14, if all kept 0.63
+ours, less smoothing       all                | stretch  1.82 (0.02) scatter  1.82 growth   7.5 (0.1) | growth known 1.75 | with pairs: stretch 1.73 (0.02) growth  6.8 (0.1) | kept 0.14, if all kept 0.39
+ours, less smoothing       3 size bins        | stretch  1.64 (0.02) scatter  1.57 growth   7.1 (0.1) | growth known 1.55 | with pairs: stretch 1.59 (0.02) growth  6.7 (0.1) | kept 0.14, if all kept 0.35
+ours, more smoothing       top 1000           | stretch  8.18 (0.52) scatter 10.14 growth  27.0 (1.2) | growth known 4.87 | with pairs: stretch 4.41 (0.12) growth 17.4 (0.4) | kept 0.24, if all kept 1.52
+ours, more smoothing       top 2000           | stretch  8.18 (0.52) scatter 10.14 growth  27.0 (1.2) | growth known 4.87 | with pairs: stretch 4.41 (0.12) growth 17.4 (0.4) | kept 0.24, if all kept 1.52
+ours, more smoothing       all                | stretch  8.18 (0.52) scatter 10.14 growth  27.0 (1.2) | growth known 4.87 | with pairs: stretch 4.41 (0.12) growth 17.4 (0.4) | kept 0.24, if all kept 1.52
+ours, more smoothing       3 size bins        | stretch  8.18 (0.52) scatter 10.14 growth  27.0 (1.2) | growth known 4.87 | with pairs: stretch 4.41 (0.12) growth 17.4 (0.4) | kept 0.24, if all kept 1.52
+spheres (exodus)           top 1000           | stretch  3.72 (0.16) scatter  3.92 growth  13.8 (0.5) | growth known 3.29 | with pairs: stretch 3.04 (0.11) growth 11.6 (0.3) | kept 0.10, if all kept 0.66
+spheres (exodus)           top 2000           | stretch  2.75 (0.07) scatter  2.68 growth   9.1 (0.2) | growth known 2.59 | with pairs: stretch 2.37 (0.05) growth  8.2 (0.1) | kept 0.20, if all kept 0.73
+spheres (exodus)           all                | stretch  1.99 (0.04) scatter  2.06 growth   7.5 (0.1) | growth known 1.97 | with pairs: stretch 1.79 (0.03) growth  6.4 (0.1) | kept 0.21, if all kept 0.70
+spheres (exodus)           3 size bins        | stretch  1.59 (0.03) scatter  1.70 growth   4.9 (0.1) | growth known 1.59 | with pairs: stretch 1.53 (0.02) growth  4.7 (0.0) | kept 0.15, if all kept 0.41
+density split              emptiest fifth     | stretch  6.38 (0.21) scatter  7.11 growth  22.4 (0.5) | growth known 3.21 | with pairs: stretch 4.14 (0.14) growth 16.0 (0.4) | kept 0.30, if all kept 1.32
+density split              emptiest + densest | stretch  5.10 (0.12) scatter  5.68 growth  17.4 (0.3) | growth known 2.87 | with pairs: stretch 3.90 (0.11) growth 14.9 (0.3) | kept 0.29, if all kept 1.12
+density split              all fifths         | stretch  4.74 (0.12) scatter  5.37 growth  16.2 (0.3) | growth known 2.73 | with pairs: stretch 3.73 (0.11) growth 14.2 (0.3) | kept 0.31, if all kept 1.03
+
+VOIDS FOUND IN REAL SPACE (perfect reconstruction), galaxies in redshift space
+VIDE                       top 2000           | stretch  3.52 (0.11) scatter  3.46 growth  44.2 (1.1) | growth known 3.43 | with pairs: stretch 2.88 (0.07) growth 13.9 (0.1) 
+VIDE                       all                | stretch  3.46 (0.11) scatter  3.92 growth  25.8 (0.7) | growth known 3.34 | with pairs: stretch 2.65 (0.07) growth 11.6 (0.1) 
+VIDE, emptiest point       top 2000           | stretch  3.38 (0.12) scatter  3.01 growth  12.7 (0.2) | growth known 3.24 | with pairs: stretch 2.44 (0.05) growth  8.7 (0.1) 
+VIDE, emptiest point       all                | stretch  3.11 (0.10) scatter  3.43 growth   9.9 (0.2) | growth known 2.93 | with pairs: stretch 2.29 (0.05) growth  7.4 (0.1) 
+REVOLVER grid              top 2000           | stretch  3.01 (0.06) scatter  3.14 growth  25.0 (0.4) | growth known 2.81 | with pairs: stretch 2.27 (0.04) growth 11.2 (0.1) 
+REVOLVER grid              all                | stretch  2.91 (0.07) scatter  3.53 growth  27.4 (0.5) | growth known 2.67 | with pairs: stretch 2.22 (0.04) growth 11.2 (0.1) 
+REVOLVER grid, barycentre  top 2000           | stretch  3.33 (0.11) scatter  3.34 growth  39.4 (0.7) | growth known 3.29 | with pairs: stretch 2.72 (0.06) growth 13.6 (0.1) 
+REVOLVER grid, barycentre  all                | stretch  2.78 (0.08) scatter  2.96 growth  32.6 (0.6) | growth known 2.77 | with pairs: stretch 2.36 (0.05) growth 12.2 (0.1) 
+our watershed              top 2000           | stretch  3.02 (0.06) scatter  3.05 growth  24.3 (0.3) | growth known 2.81 | with pairs: stretch 2.26 (0.03) growth 11.1 (0.1) 
+our watershed              all                | stretch  3.03 (0.07) scatter  3.33 growth  27.7 (0.3) | growth known 2.75 | with pairs: stretch 2.24 (0.04) growth 11.2 (0.1) 
+ours, less smoothing       top 2000           | stretch  2.81 (0.08) scatter  2.45 growth  11.3 (0.2) | growth known 2.50 | with pairs: stretch 2.05 (0.04) growth  7.7 (0.1) 
+ours, less smoothing       all                | stretch  1.88 (0.03) scatter  1.99 growth   5.2 (0.0) | growth known 1.61 | with pairs: stretch 1.62 (0.01) growth  4.4 (0.0) 
+ours, more smoothing       top 2000           | stretch  4.63 (0.19) scatter  4.92 growth  38.2 (0.7) | growth known 4.61 | with pairs: stretch 3.32 (0.09) growth 15.1 (0.2) 
+ours, more smoothing       all                | stretch  4.63 (0.19) scatter  4.92 growth  38.2 (0.7) | growth known 4.61 | with pairs: stretch 3.32 (0.09) growth 15.1 (0.2) 
+spheres (exodus)           top 2000           | stretch  2.66 (0.07) scatter  2.70 growth   7.0 (0.1) | growth known 2.47 | with pairs: stretch 2.07 (0.04) growth  5.7 (0.0) 
+spheres (exodus)           all                | stretch  2.36 (0.06) scatter  2.17 growth   4.3 (0.1) | growth known 2.02 | with pairs: stretch 1.92 (0.03) growth  3.7 (0.0) 
+density split              emptiest fifth     | stretch  3.19 (0.05) scatter  3.02 growth  26.2 (0.3) | growth known 3.18 | with pairs: stretch 2.61 (0.04) growth 12.3 (0.1) 
+density split              all fifths         | stretch  2.70 (0.03) scatter  2.75 growth  19.6 (0.2) | growth known 2.70 | with pairs: stretch 2.30 (0.03) growth 10.2 (0.1)

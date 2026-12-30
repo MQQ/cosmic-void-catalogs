@@ -1,0 +1,77 @@
+SDSS, planck, large          A = 1.22 ± 10.18
+SDSS, planck, small          A = -4.19 ± 9.08
+SDSS, act, small             A = 11033.67 ± 14285.47
+BGS20, planck, large         A = 0.33 ± 1.23
+BGS20, planck, small         A = 3.35 ± 1.63
+BGS20, planck, vide          A = -0.42 ± 2.37
+BGS20, act, large            A = 1.86 ± 1.70
+BGS20, act, small            A = 4.38 ± 1.76
+BGS20, act, vide             A = 0.78 ± 2.54
+BGS, planck, large           A = 0.48 ± 0.66
+BGS, planck, small           A = 0.48 ± 0.48
+BGS, planck, vide            A = -1.84 ± 3.01
+BGS, act, large              A = 2.23 ± 0.93
+BGS, act, small              A = 0.57 ± 0.69
+BGS, act, vide               A = -2.56 ± 3.21
+BOSS1, planck, large         A = 0.77 ± 0.23
+BOSS1, planck, small         A = 0.92 ± 0.19
+BOSS1, planck, vide          A = 0.85 ± 0.41
+BOSS1, act, large            A = 0.58 ± 0.34
+BOSS1, act, small            A = 0.81 ± 0.26
+BOSS1, act, vide             A = 1.42 ± 0.55
+BOSS2, planck, large         A = 0.88 ± 0.17
+BOSS2, planck, small         A = 0.69 ± 0.14
+BOSS2, planck, vide          A = 1.07 ± 0.31
+BOSS2, act, large            A = 1.00 ± 0.23
+BOSS2, act, small            A = 0.30 ± 0.17
+BOSS2, act, vide             A = 0.58 ± 0.37
+LRG1, planck, large          A = 0.94 ± 0.35
+LRG1, planck, small          A = 1.17 ± 0.27
+LRG1, planck, vide           A = 0.71 ± 0.64
+LRG1, act, large             A = 0.76 ± 0.42
+LRG1, act, small             A = 0.76 ± 0.30
+LRG1, act, vide              A = 0.44 ± 0.82
+LRG2, planck, large          A = 0.74 ± 0.26
+LRG2, planck, small          A = 0.78 ± 0.21
+LRG2, planck, vide           A = 0.45 ± 0.43
+LRG2, act, large             A = 0.77 ± 0.30
+LRG2, act, small             A = 0.82 ± 0.24
+LRG2, act, vide              A = 0.83 ± 0.46
+LRG+ELG, planck, large       A = 1.00 ± 0.22
+LRG+ELG, planck, small       A = 1.01 ± 0.19
+LRG+ELG, planck, vide        A = 0.36 ± 0.27
+LRG+ELG, act, large          A = 1.02 ± 0.24
+LRG+ELG, act, small          A = 1.01 ± 0.21
+LRG+ELG, act, vide           A = 0.76 ± 0.31
+large and small voids, all maps. The parts of the error: chance, from the power of the maps at the places of the real voids (in brackets, from the mocks), the noise of what we expect, and the recipes for the galaxies
+SDSS                         A = -1.03 ± 3.64 | 3.609 (7.417), 0.329, 0.319
+BGS20                        A = 2.83 ± 1.20 | 1.159 (1.028), 0.171, 0.254
+BGS                          A = 0.61 ± 0.48 | 0.473 (0.436), 0.047, 0.057
+BOSS1                        A = 0.83 ± 0.17 | 0.170 (0.169), 0.007, 0.008
+BOSS2                        A = 0.67 ± 0.14 | 0.135 (0.114), 0.011, 0.010
+LRG1                         A = 0.92 ± 0.24 | 0.236 (0.220), 0.018, 0.008
+LRG2                         A = 0.77 ± 0.18 | 0.179 (0.176), 0.014, 0.014
+LRG+ELG                      A = 1.02 ± 0.15 | 0.153 (0.151), 0.011, 0.009
+correlations:
+ [[ 1.    0.02  0.01  0.01 -0.02  0.04 -0.01 -0.  ]
+ [ 0.02  1.    0.11  0.   -0.02 -0.03 -0.04 -0.01]
+ [ 0.01  0.11  1.    0.15 -0.   -0.01  0.01  0.02]
+ [ 0.01  0.    0.15  1.   -0.06  0.07 -0.   -0.  ]
+ [-0.02 -0.02 -0.   -0.06  1.    0.16  0.15  0.  ]
+ [ 0.04 -0.03 -0.01  0.07  0.16  1.   -0.01 -0.01]
+ [-0.01 -0.04  0.01 -0.    0.15 -0.01  1.   -0.07]
+ [-0.   -0.01  0.02 -0.    0.   -0.01 -0.07  1.  ]]
+what other recipes for the galaxies (r01 to r14, in pairs) do to the amplitudes, half the difference of each pair:
+SDSS     +0.092 +0.105 +0.023 +0.127 +0.234 +0.089 -0.053 | together ± 0.319
+BGS20    -0.227 +0.103 -0.003 +0.026 +0.020 -0.025 +0.018 | together ± 0.254
+BGS      -0.054 -0.004 -0.006 +0.014 +0.003 +0.000 -0.006 | together ± 0.057
+BOSS1    +0.006 +0.001 +0.001 +0.002 +0.002 +0.004 +0.000 | together ± 0.008
+BOSS2    -0.008 +0.000 +0.003 +0.002 +0.003 +0.003 -0.001 | together ± 0.010
+LRG1     +0.001 -0.003 +0.001 +0.006 -0.000 +0.005 -0.001 | together ± 0.008
+LRG2     -0.010 +0.005 +0.008 +0.003 +0.002 -0.003 +0.000 | together ± 0.014
+LRG+ELG  +0.002 +0.001 -0.003 +0.003 -0.002 +0.007 +0.000 | together ± 0.009
+all                          A = 0.839 ± 0.076 (chi2 6.8 for 7) | the same with the voids and maps of the simulations: 1.000 ± 0.006 | the parts of the error: chance 0.076, the noise of what we expect 0.005, recipes 0.007
+DESI                         A = 0.920 ± 0.099 (chi2 4.2 for 4) | the same with the voids and maps of the simulations: 1.000 ± 0.006 | the parts of the error: chance 0.099, the noise of what we expect 0.007, recipes 0.008
+BOSS                         A = 0.732 ± 0.103 (chi2 0.5 for 1) | the same with the voids and maps of the simulations: 1.000 ± 0.006 | the parts of the error: chance 0.103, the noise of what we expect 0.006, recipes 0.006
+z < 0.4                      A = 0.823 ± 0.456 (chi2 3.5 for 2) | the same with the voids and maps of the simulations: 0.998 ± 0.032 | the parts of the error: chance 0.447, the noise of what we expect 0.051, recipes 0.074
+z > 0.4                      A = 0.831 ± 0.077 (chi2 3.2 for 4) | the same with the voids and maps of the simulations: 1.000 ± 0.006 | the parts of the error: chance 0.077, the noise of what we expect 0.006, recipes 0.005

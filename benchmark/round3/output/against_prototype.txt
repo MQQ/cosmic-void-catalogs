@@ -1,0 +1,1 @@
+44992 galaxies | fast: 0.4 s, 2.6 million cells, 236 voids | prototype: 4.7 s, 9.3 million cells, 229 voids | largest 200 of the fast list: 0.79 have a prototype void within 5 Mpc/h, median distance 2.66

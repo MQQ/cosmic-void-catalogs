@@ -1,0 +1,9 @@
+BOSS1: 477630 galaxies
+  smoothed over 1.0 of a spacing (14.8 Mpc/h): 3281 voids, 3130 clear of the edges, 4.5 s, 1.8 GB, starts that did not arrive 0.01%
+    grid moved by 0.25 cells: found again within 1 / 5 Mpc/h: all 0.997 / 0.997, clear of the edges 0.996 / 0.996, largest 300 of those 1.000 / 1.000; their size changes by 1.2% (median), 13.9% (worst tenth)
+    grid moved by 0.50 cells: found again within 1 / 5 Mpc/h: all 1.000 / 1.000, clear of the edges 1.000 / 1.000, largest 300 of those 1.000 / 1.000; their size changes by 1.4% (median), 18.0% (worst tenth)
+    grid moved by 0.13 cells: found again within 1 / 5 Mpc/h: all 0.996 / 0.996, clear of the edges 0.996 / 0.996, largest 300 of those 1.000 / 1.000; their size changes by 0.8% (median), 9.1% (worst tenth)
+  smoothed over 0.6 of a spacing (8.9 Mpc/h): 14268 voids, 13615 clear of the edges, 9.0 s, 3.7 GB, starts that did not arrive 0.02%
+    grid moved by 0.25 cells: found again within 1 / 5 Mpc/h: all 0.997 / 0.997, clear of the edges 0.998 / 0.998, largest 300 of those 0.997 / 0.997; their size changes by 1.4% (median), 19.0% (worst tenth)
+    grid moved by 0.50 cells: found again within 1 / 5 Mpc/h: all 1.000 / 1.000, clear of the edges 1.000 / 1.000, largest 300 of those 1.000 / 1.000; their size changes by 1.7% (median), 23.2% (worst tenth)
+    grid moved by 0.13 cells: found again within 1 / 5 Mpc/h: all 0.998 / 0.998, clear of the edges 0.998 / 0.998, largest 300 of those 1.000 / 1.000; their size changes by 1.0% (median), 12.9% (worst tenth)

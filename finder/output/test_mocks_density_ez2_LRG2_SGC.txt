@@ -1,0 +1,6 @@
+own sky                      large: 1680 voids, 957 clear, area 3272 deg2, spacing 17.02, 13203592 points
+own sky                      small: 6373 voids, 4092 clear, area 3272 deg2, spacing 17.02, 13203592 points
+sky of mock 1                large: 1696 voids, 979 clear, area 3280 deg2, spacing 17.03, 13274275 points
+sky of mock 1                small: 6378 voids, 4112 clear, area 3280 deg2, spacing 17.03, 13274275 points
+own sky -> sky of mock 1, large: again within 1 Mpc/h: all 0.752, clear 0.750, the 300 largest 0.910; within 0.3 spacings: 0.955, 0.963, 0.997
+own sky -> sky of mock 1, small: again within 1 Mpc/h: all 0.888, clear 0.895, the 300 largest 0.983; within 0.3 spacings: 0.960, 0.967, 0.990

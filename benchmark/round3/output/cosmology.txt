@@ -1,0 +1,30 @@
+Omega_m 0.3027: DESI DR2 with the CMB (arXiv:2503.14738, table 5)
+   z 0.15: across +0.14%, along +0.28%, stretch +0.14%, void sizes +0.19%
+   z 0.30: across +0.27%, along +0.55%, stretch +0.28%, void sizes +0.36%
+   z 0.50: across +0.43%, along +0.86%, stretch +0.43%, void sizes +0.57%
+   z 0.70: across +0.57%, along +1.11%, stretch +0.54%, void sizes +0.75%
+   z 0.95: across +0.71%, along +1.35%, stretch +0.64%, void sizes +0.92%
+Omega_m 0.2975: DESI DR2 alone
+   z 0.15: across +0.20%, along +0.40%, stretch +0.20%, void sizes +0.26%
+   z 0.30: across +0.38%, along +0.78%, stretch +0.39%, void sizes +0.52%
+   z 0.50: across +0.61%, along +1.22%, stretch +0.61%, void sizes +0.82%
+   z 0.70: across +0.81%, along +1.59%, stretch +0.77%, void sizes +1.07%
+   z 0.95: across +1.01%, along +1.93%, stretch +0.92%, void sizes +1.32%
+Omega_m 0.3169: CMB alone
+   z 0.15: across -0.02%, along -0.04%, stretch -0.02%, void sizes -0.03%
+   z 0.30: across -0.04%, along -0.07%, stretch -0.04%, void sizes -0.05%
+   z 0.50: across -0.06%, along -0.12%, stretch -0.06%, void sizes -0.08%
+   z 0.70: across -0.08%, along -0.15%, stretch -0.07%, void sizes -0.10%
+   z 0.95: across -0.09%, along -0.18%, stretch -0.09%, void sizes -0.12%
+Omega_m 0.3071: the BOSS mocks
+   z 0.15: across +0.09%, along +0.18%, stretch +0.09%, void sizes +0.12%
+   z 0.30: across +0.18%, along +0.35%, stretch +0.18%, void sizes +0.23%
+   z 0.50: across +0.28%, along +0.55%, stretch +0.28%, void sizes +0.37%
+   z 0.70: across +0.37%, along +0.72%, stretch +0.35%, void sizes +0.48%
+   z 0.95: across +0.46%, along +0.87%, stretch +0.41%, void sizes +0.59%
+evolving dark energy, Omega_m 0.3114, w0 -0.838, wa -0.62: DESI DR2, CMB and Pantheon+
+   z 0.15: across -0.85%, along -1.42%, stretch -0.57%, void sizes -1.04%
+   z 0.30: across -1.19%, along -1.58%, stretch -0.39%, void sizes -1.32%
+   z 0.50: across -1.24%, along -1.00%, stretch +0.24%, void sizes -1.16%
+   z 0.70: across -1.09%, along -0.24%, stretch +0.86%, void sizes -0.81%
+   z 0.95: across -0.83%, along +0.54%, stretch +1.38%, void sizes -0.38%

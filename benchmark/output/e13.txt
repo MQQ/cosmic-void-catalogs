@@ -1,0 +1,19 @@
+prototype 4s
+voxel: found 1441; full-box voids inside 2045
+   edge   0- 10: full  175 recovered<8 0.03 Rratio 0.59 | found   28, truly empty 0.36 (full-box 0.49)
+   edge  10- 20: full  187 recovered<8 0.06 Rratio 0.78 | found   44, truly empty 0.52 (full-box 0.51)
+   edge  20- 30: full  208 recovered<8 0.33 Rratio 0.86 | found   65, truly empty 0.45 (full-box 0.51)
+   edge  30- 50: full  280 recovered<8 0.64 Rratio 0.97 | found  207, truly empty 0.45 (full-box 0.50)
+   edge  50-300: full 1187 recovered<8 0.81 Rratio 1.01 | found 1096, truly empty 0.57 (full-box 0.58)
+swater: found 1111; full-box voids inside 640
+   edge   0- 10: full   58 recovered<8 0.02 Rratio 0.87 | found   30, truly empty 0.33 (full-box 0.64)
+   edge  10- 20: full   66 recovered<8 0.21 Rratio 0.94 | found   35, truly empty 0.60 (full-box 0.64)
+   edge  20- 30: full   57 recovered<8 0.47 Rratio 0.98 | found   49, truly empty 0.63 (full-box 0.72)
+   edge  30- 50: full   83 recovered<8 0.82 Rratio 0.99 | found   86, truly empty 0.60 (full-box 0.61)
+   edge  50-300: full  376 recovered<8 0.88 Rratio 0.99 | found  464, truly empty 0.65 (full-box 0.69)
+versus: found 338; full-box voids inside 377
+   edge   0- 10: full   34 recovered<8 0.06 Rratio 0.92 | found    0, truly empty nan (full-box 0.79)
+   edge  10- 20: full   41 recovered<8 0.27 Rratio 1.00 | found   28, truly empty 0.79 (full-box 0.80)
+   edge  20- 30: full   32 recovered<8 0.53 Rratio 1.00 | found   46, truly empty 0.91 (full-box 0.78)
+   edge  30- 50: full   50 recovered<8 0.48 Rratio 1.00 | found   49, truly empty 0.90 (full-box 0.80)
+   edge  50-300: full  219 recovered<8 0.58 Rratio 1.00 | found  215, truly empty 0.80 (full-box 0.84)
