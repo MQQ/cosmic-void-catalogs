@@ -1,0 +1,12 @@
+U101: 325846 galaxies, spacing 14.0 Mpc/h, REVOLVER smooths over 14.3 | clear of the edges: ours 2162, REVOLVER 4039; 2940 of these without those closer than 10 Mpc/h to a deeper one | another one within 10 Mpc/h: ours 0.00, REVOLVER 0.54
+U102: 327091 galaxies, spacing 14.0 Mpc/h, REVOLVER smooths over 14.3 | clear of the edges: ours 2199, REVOLVER 4141; 3003 of these without those closer than 10 Mpc/h to a deeper one | another one within 10 Mpc/h: ours 0.00, REVOLVER 0.55
+U103: 323173 galaxies, spacing 14.1 Mpc/h, REVOLVER smooths over 14.3 | clear of the edges: ours 2161, REVOLVER 4100; 3006 of these without those closer than 10 Mpc/h to a deeper one | another one within 10 Mpc/h: ours 0.00, REVOLVER 0.53
+all: ours 6522, REVOLVER 12280, without near doubles 8949
+our voids that REVOLVER has too                                6522 voids | within 0.3 smoothing lengths 0.662, half 0.778, 0.79: 0.812, one 0.822
+  ours with its random points and its smoothing length         6195 voids | within 0.3 smoothing lengths 0.800, half 0.845, 0.79: 0.860, one 0.866
+  our larger half                                              3254 voids | within 0.3 smoothing lengths 0.702, half 0.794, 0.79: 0.818, one 0.825
+REVOLVER's voids that we have too                             12280 voids | within 0.3 smoothing lengths 0.378, half 0.536, 0.79: 0.632, one 0.675
+REVOLVER again, other random points                           12280 voids | within 0.3 smoothing lengths 0.429, half 0.665, 0.79: 0.766, one 0.794
+ours again, both with random points, others the second time    6539 voids | within 0.3 smoothing lengths 0.742, half 0.840, 0.79: 0.872, one 0.882
+ours again, with random points instead of the smooth map       6522 voids | within 0.3 smoothing lengths 0.841, half 0.897, 0.79: 0.914, one 0.918
+by chance: our voids mirrored, and REVOLVER                    6519 voids | within 0.3 smoothing lengths 0.006, half 0.016, 0.79: 0.042, one 0.075

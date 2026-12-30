@@ -27,6 +27,16 @@ Z = {
     'LRG2': '0.6--0.8',
     'LRG+ELG': '0.8--1.1',
 }
+GALAXIES = {
+    'SDSS': (r'SDSS main, $M_r<-20$', '132,834', '5.7', '0.018'),
+    'BGS20': (r'DESI bright, $M_r<-20$', '996,226', '6.6', '0.15'),
+    'BGS': (r'DESI bright, $M_r<-21.5$', '300,043', '15.6', '0.48'),
+    'BOSS1': ('BOSS DR12', '604,001', '15.2', '1.86'),
+    'LRG1': ('DESI red', '506,911', '16.0', '1.13'),
+    'BOSS2': ('BOSS DR12', '594,003', '18.9', '3.40'),
+    'LRG2': ('DESI red', '771,894', '16.1', '2.01'),
+    'LRG+ELG': ('DESI red, emission-line', '1,876,187', '15.2', '4.51'),
+}  # what they are, their number and spacing, and the volume clear of the edges, from census.py
 OUT = {}
 
 
@@ -80,25 +90,22 @@ def lists(folder, statistics):
         put('n' + k.capitalize() + 'Once', whole((clear[k] & g(k, 'primary').astype(bool)).sum()))
     put('sumLarge', whole(round(p['large'][clear['large']].sum(), -2)))
     put('nSure', whole((clear['large'] & (p['large'] > 0.9)).sum()))
-    R = np.load(statistics + '/results.npz')
     rows = []
     for n in SAMPLES:
         k = {q: clear[q] & (name[q] == n) for q in KINDS}
         c = [[whole(k[q].sum()), bare(p[q][k[q]].mean())] for q in KINDS]
-        d = R[n + '|large|real|number'][0]
-        c[0] += [
-            '%.1f' % np.nanmedian(g('large', 'r_half')[k['large']]),
-            whole(float('%.3g' % d) if d > 1e4 else d),
-        ]
-        rows.append(' & '.join([n, Z[n]] + sum(c, [])))
+        c[0] += ['%.1f' % np.nanmedian(g('large', 'r_half')[k['large']])]
+        rows.append(' & '.join([n, GALAXIES[n][0], Z[n], *GALAXIES[n][1:]] + sum(c, [])))
     table(
-        'voids',
-        r'''\begin{deluxetable*}{lcrcccrcrc}
-\tablecaption{Voids in Each Sample \label{tab:voids}}
-\tablehead{ & & \multicolumn{4}{c}{Large Voids} & \multicolumn{2}{c}{Small Voids} & \multicolumn{2}{c}{VIDE Voids} \\ \cline{3-6} \cline{7-8} \cline{9-10} \colhead{Sample} & \colhead{Redshift} & \colhead{Number} & \colhead{Truly Empty} & \colhead{Median $R_{1/2}$} & \colhead{Density} & \colhead{Number} & \colhead{Truly Empty} & \colhead{Number} & \colhead{Truly Empty} \\ & & & \colhead{(\%)} & \colhead{($h^{-1}$\,Mpc)} & \colhead{($h^3$\,Gpc$^{-3}$)} & & \colhead{(\%)} & & \colhead{(\%)}}
+        'samples',
+        r'''\begin{deluxetable*}{llcrccrccrcrc}
+\tabletypesize{\scriptsize}
+\setlength{\tabcolsep}{1.6pt}
+\tablecaption{The Galaxy Samples and Their Voids \label{tab:samples}}
+\tablehead{ & & & & & & \multicolumn{3}{c}{Large Voids} & \multicolumn{2}{c}{Small Voids} & \multicolumn{2}{c}{VIDE Voids} \\ \cline{7-9} \cline{10-11} \cline{12-13} \colhead{Sample} & \colhead{Galaxies} & \colhead{Redshift} & \colhead{Number} & \colhead{$\ell$} & \colhead{Volume} & \colhead{Number} & \colhead{Empty} & \colhead{$R_{1/2}$} & \colhead{Number} & \colhead{Empty} & \colhead{Number} & \colhead{Empty} \\ & & & & \colhead{($h^{-1}$\,Mpc)} & \colhead{($h^{-3}$\,Gpc$^3$)} & & \colhead{(\%)} & \colhead{($h^{-1}$\,Mpc)} & & \colhead{(\%)} & & \colhead{(\%)}}
 ''',
         rows,
-        r'''\tablecomments{Voids clear of the survey edges. The share of truly empty voids is the mean of \Pempty. The density is the number of voids per volume.}
+        r'''\tablecomments{Left: the galaxies (absolute magnitudes for $h=1$), their mean separation $\ell$, and the volume in which a large void would be clear of the edges. Right: the voids that are clear of the edges (Section~\ref{sec:edges}), the share of truly empty ones, that is, the mean of \Pempty\ (Section~\ref{sec:chance}), and the median of the size $R_{1/2}$ (Section~\ref{sec:ours}).}
 \end{deluxetable*}
 ''',
     )

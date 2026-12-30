@@ -10,7 +10,7 @@ If you publish results from these voids, please cite the paper, the works behind
 | `vide` lists | [Sutter et al. 2015](https://arxiv.org/abs/1406.1191) |
 | The `patchy` simulated surveys | [Kitaura et al. 2016](https://arxiv.org/abs/1509.06400) |
 | The `ez` simulated surveys | [Chuang et al. 2015](https://arxiv.org/abs/1409.1124) and [DESI Collaboration 2024](https://arxiv.org/abs/2411.12020) |
-| The `abacus` simulated surveys, our own surveys, and `p_empty` | [Maksimova et al. 2021](https://arxiv.org/abs/2110.11398) and [Hadzhiyska et al. 2022](https://arxiv.org/abs/2110.11408) |
+| The `abacus` simulated surveys, our own mocks, and `p_empty` | [Maksimova et al. 2021](https://arxiv.org/abs/2110.11398) and [Hadzhiyska et al. 2022](https://arxiv.org/abs/2110.11408) |
 
 DESI's Data Release 1 has the license [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We changed its catalogs in this way: we selected galaxies by brightness, kind and redshift, counted them on grids, and searched the result for voids.
 

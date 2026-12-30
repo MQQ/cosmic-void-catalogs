@@ -1,0 +1,60 @@
+What BOSS lost galaxies change (lost.py), 30 December 2026, after the final reading of the real surveys.
+
+--- make: the losses, set d90
+BOSS, lost to fibers by redshift: [0.0179 0.0201 0.0244 0.0237 0.0274 0.0546 0.0611 0.0556 0.0446 0.0363
+ 0.0292] | failed: [0.0034 0.0048 0.0044 0.0046 0.007  0.0103 0.0139 0.02   0.0262 0.0325
+ 0.0391]
+0 lost 0.0531
+1 lost 0.0530
+2 lost 0.0533
+3 lost 0.0533
+10 lost 0.0532
+11 lost 0.0531
+12 lost 0.0533
+13 lost 0.0537
+20 lost 0.0533
+21 lost 0.0534
+22 lost 0.0532
+23 lost 0.0537
+30 lost 0.0534
+31 lost 0.0531
+32 lost 0.0531
+33 lost 0.0532
+40 lost 0.0532
+41 lost 0.0532
+42 lost 0.0531
+43 lost 0.0535
+50 lost 0.0533
+51 lost 0.0533
+52 lost 0.0538
+53 lost 0.0532
+60 lost 0.0534
+61 lost 0.0531
+62 lost 0.0531
+63 lost 0.0531
+70 lost 0.0535
+71 lost 0.0530
+72 lost 0.0530
+73 lost 0.0533
+80 lost 0.0534
+81 lost 0.0534
+82 lost 0.0532
+83 lost 0.0533
+90 lost 0.0531
+91 lost 0.0533
+92 lost 0.0530
+93 lost 0.0533
+
+--- read: growth and stretch, with the losses less without
+BOSS1: what the losses change in 40 mocks of 10 simulations: growth -0.0282 ± 0.0061 (in units of the simulation's; error of the survey 0.102), stretch -0.00285 ± 0.00157 (error 0.0278), clustering -0.0060 ± 0.0008, random motion -0.046 ± 0.022 | 500 fast mocks for the weights
+BOSS2: what the losses change in 40 mocks of 10 simulations: growth -0.0107 ± 0.0105 (in units of the simulation's; error of the survey 0.112), stretch +0.01066 ± 0.00267 (error 0.0348), clustering -0.0079 ± 0.0007, random motion -0.094 ± 0.030 | 500 fast mocks for the weights
+
+--- chance: does the chance of being truly empty hold? r00 without, r90 with the losses. The chance was learned in r00
+BOSS1, large, r00           151812 voids, truly empty 0.728, expected 0.728 | error of the chance (Brier) 0.1345, knowing only the average 0.1980 | largest miss of a bin 0.010 | the safest tenth: 0.984 | 0.06:0.05 0.15:0.15 0.25:0.26 0.35:0.36 0.45:0.45 0.55:0.55 0.65:0.65 0.75:0.75 0.85:0.85 0.95:0.95
+BOSS1, large, r90           152147 voids, truly empty 0.722, expected 0.732 | error of the chance (Brier) 0.1379, knowing only the average 0.2007 | largest miss of a bin 0.023 | the safest tenth: 0.982 | 0.06:0.05 0.15:0.15 0.25:0.25 0.35:0.36 0.45:0.44 0.55:0.54 0.65:0.63 0.75:0.74 0.85:0.84 0.95:0.95
+BOSS1, small, r00           604964 voids, truly empty 0.544, expected 0.544 | error of the chance (Brier) 0.1318, knowing only the average 0.2481 | largest miss of a bin 0.004 | the safest tenth: 0.973 | 0.03:0.03 0.15:0.15 0.25:0.25 0.35:0.35 0.45:0.45 0.55:0.55 0.65:0.65 0.75:0.75 0.85:0.85 0.95:0.95
+BOSS1, small, r90           604837 voids, truly empty 0.540, expected 0.550 | error of the chance (Brier) 0.1341, knowing only the average 0.2484 | largest miss of a bin 0.020 | the safest tenth: 0.971 | 0.03:0.03 0.15:0.15 0.25:0.24 0.35:0.33 0.45:0.44 0.55:0.53 0.65:0.63 0.75:0.74 0.85:0.84 0.95:0.95
+BOSS2, large, r00           153710 voids, truly empty 0.584, expected 0.584 | error of the chance (Brier) 0.1830, knowing only the average 0.2430 | largest miss of a bin 0.005 | the safest tenth: 0.960 | 0.06:0.06 0.16:0.16 0.26:0.25 0.35:0.35 0.45:0.45 0.55:0.55 0.65:0.65 0.75:0.75 0.85:0.85 0.95:0.95
+BOSS2, large, r90           154139 voids, truly empty 0.572, expected 0.589 | error of the chance (Brier) 0.1854, knowing only the average 0.2448 | largest miss of a bin 0.028 | the safest tenth: 0.957 | 0.06:0.06 0.16:0.16 0.26:0.25 0.35:0.34 0.45:0.43 0.55:0.53 0.65:0.62 0.75:0.72 0.85:0.83 0.95:0.94
+BOSS2, small, r00           621570 voids, truly empty 0.489, expected 0.489 | error of the chance (Brier) 0.1730, knowing only the average 0.2499 | largest miss of a bin 0.006 | the safest tenth: 0.950 | 0.05:0.05 0.15:0.15 0.25:0.25 0.35:0.35 0.45:0.45 0.55:0.55 0.65:0.64 0.75:0.74 0.85:0.85 0.95:0.95
+BOSS2, small, r90           621502 voids, truly empty 0.481, expected 0.497 | error of the chance (Brier) 0.1747, knowing only the average 0.2496 | largest miss of a bin 0.029 | the safest tenth: 0.945 | 0.05:0.05 0.15:0.15 0.25:0.24 0.35:0.34 0.45:0.43 0.55:0.53 0.65:0.62 0.75:0.72 0.85:0.83 0.95:0.94

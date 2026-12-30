@@ -1,10 +1,11 @@
-"""The machine-readable table of the paper (paper/tab4.txt): the large voids of the real surveys that are clear of the edges, in the format of the AAS journals (https://journals.aas.org/mrt-standards/).
+"""The machine-readable table of the paper (paper/tab3.txt, after the number of the paper's table of the columns): the large voids of the real surveys that are clear of the edges, in the format of the AAS journals (https://journals.aas.org/mrt-standards/).
 
-    python paper_table.py data/v1.1/real/large.fits paper/tab4.txt
+    python paper_table.py data/v1.1/real/large.fits paper/tab3.txt
 
-The paper's table of the columns says in print what each one is. The file is read back with astropy and compared with the list, column by column.
+The title comes from voids.tex in the folder of the new file. The paper's table of the columns says in print what each one is. The file is read back with astropy and compared with the list, column by column.
 """
 
+import os
 import re
 import sys
 import textwrap
@@ -12,7 +13,6 @@ import numpy as np
 from astropy.io import ascii
 from astropy.table import Table
 
-TITLE = 'One Set of Cosmic Void Catalogs from the Sloan Digital Sky Survey and the Dark Energy Spectroscopic Instrument, with Five Tests of Cosmology'
 # label, column of the list, format, unit, explanation. In this format h would mean an hour, so the h of the Hubble constant stands in the notes
 COLUMNS = (
     ('Name', 'name', 'A', '---', 'Name of the void (1)'),
@@ -84,9 +84,12 @@ def pick(source):
 
 
 def write(cols, target):
+    title = re.search(
+        r'(?m)^\\title\{(.*)\}$', open(os.path.join(os.path.dirname(target), 'voids.tex')).read()
+    )[1]
     bar, thin = '=' * 80, '-' * 80
     at = 1
-    lines = textwrap.wrap('Title: ' + TITLE, 80, subsequent_indent=' ' * 7) + [
+    lines = textwrap.wrap('Title: ' + title, 80, subsequent_indent=' ' * 7) + [
         'Authors: Mao Q.',
         'Table: Columns of the Catalogs',
         bar,

@@ -170,47 +170,50 @@ def slice_(P, out):
     save(fig, out, 'slice')
 
 
-def chance(P, out):
-    D = {}
-    for l in open(P.printed):
-        if l.startswith('---'):
-            kind = l.split()[1]
-        elif ' voids, truly empty' in l and ', from ' not in l[:40]:
-            D.setdefault(kind, []).append(
-                (
-                    'near an edge' in l[:40],
-                    np.array(
-                        [[float(x) for x in q] for q in re.findall(r'(\d\.\d\d):(\d\.\d\d)', l)]
-                    ).reshape(-1, 2),
-                )
-            )
-    fig, ax = plt.subplots(1, 3, figsize=(WIDE, 2.5), sharey=True, sharex=True, gridspec_kw=dict(wspace=0.06))
-    for a, (k, t) in zip(ax, (('large', 'Large voids'), ('small', 'Small voids'), ('vide', 'VIDE'))):
-        a.plot([0, 1], [0, 1], c=PALE, lw=0.8, zorder=0)
-        for near, x in D[k]:
-            a.plot(
-                x[:, 0],
-                x[:, 1],
-                'o',
-                ms=3,
-                c='white' if near else BLUE,
-                mec=BLUE if near else 'white',
-                mew=0.7 if near else 0.3,
-                zorder=2 if near else 3,
-            )
+def chance(P, out, width=0.04, least=200):
+    """top: how many voids are truly empty, against the probability that each one got, as a running share. Bottom: how the probabilities of the real voids are spread. Both are continuous, there are no steps in the probability"""
+    from astropy.table import Table
+
+    C = np.load(P.stats + '/calibration.npz')
+    g = np.linspace(0, 1, 401)
+    fig, ax = plt.subplots(
+        2,
+        3,
+        figsize=(WIDE, 3.35),
+        sharex=True,
+        sharey='row',
+        gridspec_kw=dict(wspace=0.06, hspace=0.05, height_ratios=(1, 0.4)),
+    )
+    for (a, b), k, t in zip(ax.T, ('large', 'small', 'vide'), ('Large voids', 'Small voids', 'VIDE')):
+        a.fill_between((0, 1), (-0.05, 0.95), (0.05, 1.05), color='#ececea', lw=0, zorder=0)
+        a.plot((0, 1), (0, 1), c=PALE, lw=0.8, zorder=1)
+        for n in RANGE:
+            m, s, y = C['%s|%s|clear' % (k, n)]
+            u = (np.arange(len(m)) + 0.5) / len(m)
+            K = np.exp(-0.5 * ((g[:, None] - u) / width) ** 2)
+            many = K @ m
+            q = many > least
+            c = look(n)[0]
+            a.plot((K @ s / many)[q], (K @ y / many)[q], c=c, lw=0.9, zorder=3 if c == BLUE else 4)
+        T = Table.read(P.lists + '/real/%s.fits' % k)
+        p = np.asarray(T['p_empty'], 'f8')[np.asarray(T['clear']).astype(bool)]
+        h, e = np.histogram(p, 50, (0, 1))
+        b.stairs(100 * h / h.sum(), e, fill=True, color='#c9c8c3', lw=0)
+        b.stairs(100 * h / h.sum(), e, color=GREY, lw=0.6)
         tag(a, t)
         a.set_xlim(0, 1)
         a.set_ylim(0, 1)
-        a.set_aspect('equal')
-        a.set_xticks((0, 0.5, 1), ('0', '0.5', '1'))
         a.set_yticks((0, 0.5, 1), ('0', '0.5', '1'))
-        a.set_xticks(np.arange(1, 10) / 10, minor=True)
         a.set_yticks(np.arange(1, 10) / 10, minor=True)
-    ax[1].set_xlabel(r'Predicted probability $p_{\rm empty}$')
-    ax[0].set_ylabel('Share that is truly empty')
-    ax[2].plot([], [], 'o', c=BLUE, ms=3.4, mec='white', mew=0.3, label='clear of the edges')
-    ax[2].plot([], [], 'o', c='white', mec=BLUE, mew=0.7, ms=3, label='near an edge')
-    ax[2].legend(loc='lower right')
+        b.set_xticks((0, 0.5, 1), ('0', '0.5', '1'))
+        b.set_xticks(np.arange(1, 10) / 10, minor=True)
+        print(k, len(p), 'voids, highest bin %.1f%%' % (100 * h.max() / h.sum()))
+    for c, l in ((BLUE, 'DESI'), (ORANGE, 'BOSS'), (AQUA, 'SDSS')):
+        ax[0, 2].plot([], [], c=c, lw=1.2, label=l)
+    ax[0, 2].legend(loc='lower right')
+    ax[1, 1].set_xlabel(r'Probability $p_{\rm empty}$ of a void')
+    ax[0, 0].set_ylabel('Share that is truly empty')
+    ax[1, 0].set_ylabel('Real voids (%)')
     save(fig, out, 'chance')
 
 
@@ -314,7 +317,7 @@ def sizes(P, out):
 
 
 def patch(P, out, half=230.0, thick=20.0, at=None):
-    """the same part of space as BOSS and DESI's red galaxies see it, without the galaxies that both have"""
+    """left: the same part of space as BOSS and DESI's red galaxies see it, without the galaxies that both have. Right: how often the other survey finds a void again, and how many galaxies it has there, against the probability of the void"""
     from scipy.spatial import cKDTree
     from matplotlib.collections import EllipseCollection
 
@@ -338,9 +341,12 @@ def patch(P, out, half=230.0, thick=20.0, at=None):
             q = (np.abs(x[k, :2] - c) < half * 0.8).all(1)
             n = near[k][q].sum() + 0.1 * q.sum()
             best, at = (n, c) if n > best else (best, at)
-    fig, ax = plt.subplots(
-        1, 2, figsize=(SLIM, 1.86), sharey=True, sharex=True, gridspec_kw=dict(wspace=0.05)
-    )
+    fig = plt.figure(figsize=(WIDE, 2.1))
+    one = fig.add_gridspec(1, 2, left=0.055, right=0.52, bottom=0.17, top=0.92, wspace=0.05)
+    two = fig.add_gridspec(1, 2, left=0.595, right=0.995, bottom=0.17, top=0.92, wspace=0.42)
+    ax = [fig.add_subplot(one[0])]
+    ax.append(fig.add_subplot(one[1], sharex=ax[0], sharey=ax[0]))
+    ax[1].tick_params(labelleft=False)
     for a, k, g, c, other in ((ax[0], 'BOSS', B, ORANGE, 'DESI'), (ax[1], 'DESI', D, BLUE, 'BOSS')):
         x, r, ok = V[k]
         j = np.flatnonzero(ok & (np.abs(x[:, 2]) < thick) & (np.abs(x[:, :2] - at) < half + 40).all(1))
@@ -379,7 +385,53 @@ def patch(P, out, half=230.0, thick=20.0, at=None):
             'galaxies; z = %.2f' % surveys.redshift(np.hypot(*at)),
         )
     ax[0].set_ylabel(MPC, labelpad=0)
-    fig.text(0.52, 0.0, MPC, ha='center')
+    fig.text(0.29, 0.02, MPC, ha='center')
+    C = np.load(P.stats + '/pairs_chance.npz')
+    u = (C['edges'][1:] + C['edges'][:-1]) / 2
+    a, b = (fig.add_subplot(q) for q in two)
+    for k, t, c, y, l in (
+        ('middle', 'BOSS, red', INK, 'o', '-'),
+        ('far', 'red, emission-line', AQUA, 's', '--'),
+    ):
+        r, m = C[k + '_real'].sum(0)[: len(u)], C[k + '_mocks'].sum(1)[:, : len(u)]
+        again, there = (lambda q, i, j: q[..., i] / q[..., j]), None
+        for x, i, j in ((a, 1, 0), (b, 2, 3)):
+            s = again(m, i, j)
+            x.plot(u, m[..., i].sum(0) / m[..., j].sum(0), l, c=c, lw=1, zorder=2)
+            x.errorbar(
+                u,
+                again(r, i, j),
+                s.std(0, ddof=1),
+                fmt=y,
+                c=c,
+                ms=4,
+                mec='white',
+                mew=0.4,
+                elinewidth=0.8,
+                zorder=3,
+                label=t,
+            )
+            print(
+                k,
+                'found again' if i == 1 else 'galaxies there',
+                np.round(again(r, i, j), 3),
+                'mocks',
+                np.round(m[..., i].sum(0) / m[..., j].sum(0), 3),
+                'scatter',
+                np.round(s.std(0, ddof=1), 3),
+            )
+        a.plot(u, m[..., 4].sum(0) / m[..., 0].sum(0), ':', c=c, lw=0.9, zorder=1)
+    for x, t in ((a, 'Share found by both'), (b, 'Galaxies of the other survey')):
+        x.set_xlim(0, 1)
+        x.set_xticks((0, 0.5, 1), ('0', '0.5', '1'))
+        x.set_xlabel(r'$p_{\rm empty}$', labelpad=1)
+        x.set_ylabel(t)
+    a.set_ylim(0, 0.56)
+    b.set_ylim(0, 1.1)
+    b.axhline(1, c=PALE, lw=0.8, zorder=0)
+    b.text(0.97, 1.02, 'mean', ha='right', va='bottom', color=GREY, fontsize=6.5)
+    a.text(0.97, 0.025, 'by chance', ha='right', va='bottom', color=GREY, fontsize=6.5)
+    a.legend(loc='upper left', borderaxespad=0.2, labelspacing=0.25)
     save(fig, out, 'patch')
 
 

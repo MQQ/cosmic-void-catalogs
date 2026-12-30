@@ -8,7 +8,7 @@ One set of void catalogs from the three large public galaxy surveys, and the sam
 
 - **26,355 large voids, 109,163 small ones, and 22,177 found by VIDE 2.0,** clear of the survey edges, at z = 0.02 to 1.1. Where samples share space the same place counts twice in these numbers. Counted once, there are 23,599, 97,864 and 20,425.
 - **Every void has a chance of being truly empty of matter,** learned from simulations. It adds up to about 17,200 of the large voids, 51,600 of the small ones and 6,900 of VIDE’s.
-- **The mocks went through the same code:** 25 AbacusSummit mocks and 1,000 EZmocks for DESI, 2,048 Patchy mocks for BOSS, almost 600 surveys of our own, and surveys without any structure. See [The mocks](#the-mocks).
+- **The mocks went through the same code:** 25 AbacusSummit mocks and 1,000 EZmocks for DESI, 2,048 Patchy mocks for BOSS, almost 600 mocks of our own, and surveys without any structure. See [The mocks](#the-mocks).
 
 Which list to use:
 
@@ -28,7 +28,7 @@ The lists come in 24 packages, 34 GB in all and 50 GB when unpacked. **Most peop
 | `real` | 0.1 GB | The voids of the real surveys, main set |
 | `maps` | 19 MB | What each survey has seen |
 | `flat-real` | 33 MB | The voids of the real surveys, flat set |
-| `mocks-r00`, `flat-r00` | 2.3 GB, 1.9 GB | Our own surveys, the best guide to what voids look like |
+| `mocks-r00`, `flat-r00` | 2.3 GB, 1.9 GB | Our own mocks, the best guide to what voids look like |
 | `mocks-abacus`, `flat-abacus` | 0.7 GB, 0.6 GB | DESI’s AbacusSummit mocks |
 | `mocks-ez-1-200`, `mocks-ez-201-400`, `flat-ez-1-500`, `flat-ez-501-1000` | 3.7 GB, 3.3 GB, 2.8 GB, 2.8 GB | DESI’s fast mocks |
 | `mocks-patchy`, `flat-patchy-1-1024`, `flat-patchy-1025-2048` | 3.0 GB, 2.2 GB, 2.2 GB | BOSS’s fast mocks |
@@ -137,7 +137,7 @@ Voids clear of the edges, and in brackets the share that should be truly empty.
 
 | Set | Main set | Flat set | What it is |
 |---|---|---|---|
-| `r00` | 60 | 60 | **The best guide to what voids look like.** Our own surveys with known matter: galaxies in the halos of AbacusSummit simulations, each seen by four observers, with the sky, the density and the completeness of the real surveys. All eight samples. Their galaxies cluster like the real ones: 0.99 to 1.01 times their power in seven samples, 0.88 ± 0.10 for `SDSS`. They lose no galaxies to DESI’s fibres |
+| `r00` | 60 | 60 | **The best guide to what voids look like.** Our own mocks with known matter: galaxies in the halos of AbacusSummit simulations, each seen by four observers, with the sky, the density and the completeness of the real surveys. All eight samples. Their galaxies cluster like the real ones: 0.99 to 1.01 times their power in seven samples, 0.88 ± 0.10 for `SDSS`. One thing they lack: they lose no galaxies to fibres that can’t be close to each other, as the real surveys do |
 | `r01` to `r14` | 12 each | 24 each | The same surveys with the galaxies placed in the halos by another recipe. Density and clustering are the same. `finder/recipes.json` has the recipes |
 | `abacus` | 25 | 25 | DESI’s own mocks from the AbacusSummit simulations, with its fibre assignment replayed. `BGS20` and the stand-in for SDSS are cut from its simulated bright galaxies |
 | `whole` | 40 | 100 | DESI’s mocks as if its fibres could reach every galaxy: thinned at random, in up to four ways per mock. Against `abacus` they show what lost fibres do |
@@ -175,7 +175,7 @@ Voids clear of the edges, and in brackets the share that should be truly empty.
 | Are they empty of matter? | In the simulations, 58% to 75% of the large voids clear of the edges are truly empty, 41% to 57% of the small ones, and 24% to 34% of VIDE’s. Any place: 10% |
 | Is the chance right? | In simulations that it had not seen, voids with the same chance were off by 8 points at most for the large ones, 2 for the small ones and 9 for VIDE’s. In the test set, which was opened once after everything was frozen, it was 9 at most for our own voids. When the galaxies sit in their halos by another recipe, the total is off by up to 5 points, and voids with the same chance by up to 14 |
 | Do we miss voids? | Of the deepest 1% of the low points in the matter, smoothed like our large voids, we find 59% to 85%. By chance it would be 1% to 3%. Of the shallower half we find 38% to 57% |
-| Do two surveys see the same voids? | Two of four pairs do as often as the mocks predict. BOSS and DESI’s red galaxies: 29% and 30% (mocks 27%, chance 2%). SDSS and DESI’s fainter galaxies: 55% and 63% (mocks 54% and 51%, chance under 1%). The others agree less often. BOSS and DESI’s bright galaxies: 27% and 24% (mocks 32% and 34%, with fewer than 200 voids in each). DESI’s red and emission-line galaxies: 13.6% and 12.5% (mocks 15.8% and 14.3%) |
+| Do two surveys see the same voids? | Two of four pairs do as often as the mocks predict. BOSS and DESI’s red galaxies: 29% and 30% (mocks 27%, chance 2%). SDSS and DESI’s fainter galaxies: 55% and 63% (mocks 54% and 51%, chance under 1%). The others agree less often. BOSS and DESI’s bright galaxies: 27% and 24% (mocks 32% and 34%, with fewer than 200 voids in each). DESI’s red and emission-line galaxies: 13.6% and 12.5% (mocks 15.8% and 14.3%). In both large pairs the agreement rises with `p_empty` as in the mocks, from 14% below 0.2 to 37% above 0.8 for BOSS and DESI’s red galaxies |
 | Does an independent catalog agree? | Yes. 97% of our large `BGS20` voids lie inside a void of [DESIVAST](https://arxiv.org/abs/2411.00148)’s VoidFinder list (random places: 68%). Of its 74 largest spheres, 70 hold one of our centres (29% by chance) |
 | Do they look like the mocks’ voids? | Mostly. Of 134 comparisons of the large voids’ numbers, sizes, profiles, shapes and clustering, 8 have a probability below 1%, three of them for `BGS20`. For the small ones it is 25 of 124, and 7 of 107 for VIDE’s |
 
@@ -184,6 +184,7 @@ Voids clear of the edges, and in brackets the share that should be truly empty.
 - **Many voids are noise.** Of the large voids clear of the edges, one in three is not truly empty.
 - **The official mocks of `BGS20` and `SDSS` are weaker.** The faint galaxies of DESI’s simulated sample cluster 12% less than the real ones, in power. So the real voids are 2% to 5% larger than those in `abacus`. Against `r00` the sizes agree: 20.2 and 20.3 Mpc/h for `BGS20`, 18.0 and 18.7 for `SDSS`, which is within the scatter of so few voids.
 - **`p_empty` depends on how strongly the galaxies cluster.** For `SDSS`, `BGS20` and BOSS it was learned in `r00`, for the other samples in `abacus`, whose galaxies lose fibres as the real ones do. Learned in mocks whose galaxies cluster 8% to 12% too little, it would be 3 points higher for our voids and 3 to 5 for VIDE’s.
+- **The chances of BOSS’s voids are 1 to 2 points too high,** because the mocks they were learned in lose no galaxies to fibres. BOSS lost 4%, and 1.3% to failed redshifts. I measured this on 30 December ([how](final-method.md#boss-and-its-lost-galaxies)), and left the catalog as it is. Beyond z = 0.67 BOSS’s galaxies also have 18% more variance than those of `r00`.
 - **`LRG+ELG`:** beyond z = 0.9 the mocks’ galaxies cluster too strongly. These voids also have more matter in front of them than other places, probably because distant galaxies got fewer fibres where the sky is crowded. In the mocks this takes away 14% of their lensing.
 - **The real voids hold a few more galaxies near their centres** than those of the official mocks: the large ones 12% to 13% at z = 0.1 to 0.5, and 2% to 6% beyond. Against `r00`, and without the effect of the lost fibres, it is 6% for `BOSS1` and `LRG1`, 10% for `LRG2`, 3% fewer in `LRG+ELG`, and no difference in the other four. None of the fifteen recipes repairs all samples. The reason is not known.
 - **The fast mocks (`ez`, `patchy`) have other profiles than the real voids.** Don’t learn shapes from them.

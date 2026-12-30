@@ -10,7 +10,7 @@ could have tuned it to do so.
 
 **Learning pile.** Everything that was used so far, and what we will use to improve the method:
 
-- The galaxies and mocks of the assumed universe (AbacusSummit `c000`): all 25 official DESI mocks, our own surveys, and the halos of all 25 phases
+- The galaxies and mocks of the assumed universe (AbacusSummit `c000`): all 25 official DESI mocks, our own mocks, and the halos of all 25 phases
 - Its matter in phases 0 to 9
 - The universes `c001` to `c004` (read on 28 December), `c009` to `c020`, and `c100` to `c126`
 - The fast mocks of DESI (EZmocks) and BOSS, surveys without structure, and the real surveys
@@ -22,7 +22,7 @@ could have tuned it to do so.
 | 1. Hidden universes | 12 of the 52 simulations `c130` to `c181`, drawn by a program. Their matter density, dark energy and clumpiness differ from ours | Growth and stretch |
 | 2. Hidden galaxies | In each of them the galaxies are put into their halos by a recipe that is drawn at random, too | Whether the errors for the galaxies are large enough |
 | 3. New matter | The matter of the assumed universe in phases 10 to 14 | The chance of being truly empty, and the lensing |
-| 4. Galaxies made by others | The N-series mocks of the BOSS team: 84 surveys of the northern sky at redshifts 0.43 to 0.7, from another simulation code, another universe and another team's galaxies. We treat them like a real survey, and make our own surveys with their density, sky and clustering to say what to expect | Growth and stretch, from start to end |
+| 4. Galaxies made by others | The N-series mocks of the BOSS team: 84 surveys of the northern sky at redshifts 0.43 to 0.7, from another simulation code, another universe and another team's galaxies. We treat them like a real survey, and make our own mocks with their density, sky and clustering to say what to expect | Growth and stretch, from start to end |
 
 ## How the universes stay hidden
 
@@ -33,7 +33,7 @@ could have tuned it to do so.
 5. Only then is the truth opened. This happens once.
 
 One thing is no secret, and we use it: all 52 simulations start from the same random waves as phase 0 of the assumed universe. So the chance part of the misses is partly the same in all 12. To take it out, each hidden survey is also compared with
-its twin, the survey that the same observer sees in phase 0 with the galaxies of our own surveys. The twins belong to the learning pile.
+its twin, the survey that the same observer sees in phase 0 with the galaxies of our own mocks. The twins belong to the learning pile.
 
 ## What counts as passed
 
@@ -60,7 +60,7 @@ Written on 29 December, before the draw. Nothing above was changed, this only sa
 - **Rule 2.** For each universe the average of the seven samples, with the weights of the paper, over the four observers, less the same for the twins. Then the mean of the 12 misses against their scatter over the square root of 12, for growth and for
   stretch.
 - **Rule 3.** The rms of these 12 misses against what the errors say about them: the recipes, other universes, and the noise that is left between twins.
-- **Rule 4.** Our own surveys `r00` in phases 10 to 14, both in the maps of the catalogs and in flat ones.
+- **Rule 4.** Our own mocks `r00` in phases 10 to 14, both in the maps of the catalogs and in flat ones.
 - **Rule 5.** The same surveys and the matter of the same phases, all samples and both lensing maps together.
 - **Rule 6.** The mean over the 84 surveys. The total error is that of one survey for the parts that all of them share, and the scatter over the square root of 84 for chance.
 
@@ -83,7 +83,7 @@ The details of rule 6, added on 29 December when only the number, the sky, the r
 (`finder/nseries.py`, archive with SHA-256 `4b18c640d17ea552980104586c404e01db4e45305313be2ac06dfbe45bbee650`):
 
 - The 84 surveys are one more sample, `BOSSN`: the northern sky at z = 0.43 to 0.70, in flat maps, with both kinds of voids and the same rule for the edges.
-- What to expect comes from our own surveys with their sky and density, recipes `r00` to `r14` in phases 0 to 5, as for every other sample. The galaxies of the N-series cluster 1.051 ± 0.004 times as strongly (in power) as those that our
+- What to expect comes from our own mocks with their sky and density, recipes `r00` to `r14` in phases 0 to 5, as for every other sample. The galaxies of the N-series cluster 1.051 ± 0.004 times as strongly (in power) as those that our
   recipe for BOSS gave. So the number of satellites was set again, as we do it for a real survey.
 - The weights and the chance part of the error come from 400 of BOSS's own mocks, cut to the same sky and redshifts.
 - The error for other universes is that of `BOSS2`.
@@ -104,6 +104,8 @@ Five of the six rules passed. Rule 3 failed: the averages scatter more than our 
 | 4. Truly empty | All 40 cases. Closest to a limit: 0.094 in the worst tenth of the small `BGS` voids (usual maps), −0.041 for all large voids of `LRG+ELG` | 0.10 in a tenth, 0.05 in all | Passed |
 | 5. Lensing | 1.012 ± 0.017 | Twice the error | Passed |
 | 6. Galaxies made by others | Growth 0.972, true 1.003, miss −0.0305 ± 0.0404. Stretch −0.0083, true −0.0112, miss +0.0030 ± 0.0185 | Twice the error | Passed |
+
+**Why 1.3?** It was a round number that I wrote down without a reason, on 29 December, before the draw. If the errors were right, twelve universes would pass it by chance in 6% of all cases, so it is about as strict as the usual limit of two sigma. It only decided whether to act. The error that we added follows from the scatter alone, so any limit below 1.36 would have led to the same final errors.
 
 **What went wrong.** If our errors were right, chance would give such ratios in 1.3% and 3.5% of all cases. The errors of single samples are fine (rule 1). But in a wrong universe the samples miss together, more than we had assumed: the misses
 of two samples go together by 0.50 for the growth and 0.38 for the stretch, and our errors said 0.11 and 0.01. So the average of all samples gains less than we thought.
