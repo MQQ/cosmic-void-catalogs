@@ -1,7 +1,7 @@
 """Every number of the paper that comes from our results: paper/numbers.tex and the tables of the voids and of growth and geometry.
 
     python paper_numbers.py <lists> <statistics> <cosmology> <printed> <out>
-        lists: the real surveys' lists, such as data/v1.0/real. statistics: results.npz of statistics.py. cosmology: the numbers of cosmology.py, cross.py and supervoids.py, such as data/cosmology-v1.
+        lists: the real surveys' lists, such as data/v1.0/real. statistics: results.npz of statistics.py and chance_voids.npz of chance_voids.py. cosmology: the numbers of cosmology.py, cross.py and supervoids.py, such as data/cosmology-v1.
         printed: the folder with what the programs printed (finder/output). out: paper
 
 What a number means is said by its name in paper/voids.tex. Text that depends on the outcome is in paper/texts.tex, written by hand.
@@ -90,6 +90,15 @@ def lists(folder, statistics):
         put('n' + k.capitalize() + 'Once', whole((clear[k] & g(k, 'primary').astype(bool)).sum()))
     put('sumLarge', whole(round(p['large'][clear['large']].sum(), -2)))
     put('nSure', whole((clear['large'] & (p['large'] > 0.9)).sum()))
+    V = np.load(statistics + '/chance_voids.npz')
+    s, q = V['vide|sample'], V['vide|chance'] < 0.1
+    w = np.array(
+        [(clear['vide'] & (name['vide'] == str(n))).sum() / (s == i).sum() for i, n in enumerate(V['names'])]
+    )[
+        s
+    ]  # VIDE's voids with a low chance: how many the real surveys have, and how many of the simulated ones are truly empty
+    put('lowVide', per((p['vide'][clear['vide']] < 0.1).mean()))
+    put('lowVideTrue', per(w[q & (V['vide|rank'] < 0.1)].sum() / w[q].sum()))
     rows = []
     for n in SAMPLES:
         k = {q: clear[q] & (name[q] == n) for q in KINDS}

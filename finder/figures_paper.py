@@ -170,50 +170,115 @@ def slice_(P, out):
     save(fig, out, 'slice')
 
 
-def chance(P, out, width=0.04, least=200):
-    """top: how many voids are truly empty, against the probability that each one got, as a running share. Bottom: how the probabilities of the real voids are spread. Both are continuous, there are no steps in the probability"""
+def chance(P, out, many=3000, least=100):
+    """top: single voids of simulations that the model had not seen, the probability that each one got against the matter that is really around it. Middle: how many voids have which probability, in these simulations, truly empty or not, and
+    in the real surveys. Bottom: the share of truly empty voids in each tenth of the probability, sample by sample, with counting errors (the scatter from simulation to simulation is as large, chance_voids.py)
+    """
     from astropy.table import Table
 
-    C = np.load(P.stats + '/calibration.npz')
-    g = np.linspace(0, 1, 401)
+    C = np.load(P.stats + '/chance_voids.npz')
+    names = [str(x) for x in C['names']]
+    rng = np.random.default_rng(1)
+    DARK, LIGHT = '#2b2b2a', '#b3b1aa'
+    e = np.linspace(0, 1, 26)
+    mid = (e[1:] + e[:-1]) / 2
     fig, ax = plt.subplots(
-        2,
         3,
-        figsize=(WIDE, 3.35),
+        3,
+        figsize=(WIDE, 5.2),
         sharex=True,
         sharey='row',
-        gridspec_kw=dict(wspace=0.06, hspace=0.05, height_ratios=(1, 0.4)),
+        gridspec_kw=dict(wspace=0.06, hspace=0.09, height_ratios=(1.2, 0.55, 1.25)),
     )
-    for (a, b), k, t in zip(ax.T, ('large', 'small', 'vide'), ('Large voids', 'Small voids', 'VIDE')):
-        a.fill_between((0, 1), (-0.05, 0.95), (0.05, 1.05), color='#ececea', lw=0, zorder=0)
-        a.plot((0, 1), (0, 1), c=PALE, lw=0.8, zorder=1)
-        for n in RANGE:
-            m, s, y = C['%s|%s|clear' % (k, n)]
-            u = (np.arange(len(m)) + 0.5) / len(m)
-            K = np.exp(-0.5 * ((g[:, None] - u) / width) ** 2)
-            many = K @ m
-            q = many > least
-            c = look(n)[0]
-            a.plot((K @ s / many)[q], (K @ y / many)[q], c=c, lw=0.9, zorder=3 if c == BLUE else 4)
+    for (a, b, c), k, t in zip(ax.T, ('large', 'small', 'vide'), ('Large voids', 'Small voids', 'VIDE')):
         T = Table.read(P.lists + '/real/%s.fits' % k)
-        p = np.asarray(T['p_empty'], 'f8')[np.asarray(T['clear']).astype(bool)]
-        h, e = np.histogram(p, 50, (0, 1))
-        b.stairs(100 * h / h.sum(), e, fill=True, color='#c9c8c3', lw=0)
-        b.stairs(100 * h / h.sum(), e, color=GREY, lw=0.6)
-        tag(a, t)
-        a.set_xlim(0, 1)
-        a.set_ylim(0, 1)
-        a.set_yticks((0, 0.5, 1), ('0', '0.5', '1'))
-        a.set_yticks(np.arange(1, 10) / 10, minor=True)
-        b.set_xticks((0, 0.5, 1), ('0', '0.5', '1'))
-        b.set_xticks(np.arange(1, 10) / 10, minor=True)
-        print(k, len(p), 'voids, highest bin %.1f%%' % (100 * h.max() / h.sum()))
-    for c, l in ((BLUE, 'DESI'), (ORANGE, 'BOSS'), (AQUA, 'SDSS')):
-        ax[0, 2].plot([], [], c=c, lw=1.2, label=l)
-    ax[0, 2].legend(loc='lower right')
-    ax[1, 1].set_xlabel(r'Probability $p_{\rm empty}$ of a void')
-    ax[0, 0].set_ylabel('Share that is truly empty')
-    ax[1, 0].set_ylabel('Real voids (%)')
+        ok = np.asarray(T['clear']).astype(bool)
+        real = np.asarray(T['p_empty'], 'f8')[ok]
+        n = np.array([str(x).strip() for x in T['sample']])[ok]
+        s, p, m = C[k + '|sample'], C[k + '|chance'].astype('f8'), C[k + '|rank']
+        true = m < 0.1
+        w = np.array([(n == x).sum() / max((s == i).sum(), 1) for i, x in enumerate(names)])[s]
+        w /= w.sum()  # the simulated voids in the proportions of the real samples
+        j = rng.choice(len(p), many, False, w)
+        a.scatter(p[j], 100 * m[j], s=1.5, c=np.where(true[j], DARK, LIGHT), lw=0, zorder=2)
+        a.axhline(10, c=INK, lw=0.7, ls=(0, (4, 2)), zorder=4)
+        a.set_title(t, loc='left')
+        h = lambda v, u: 100 * np.histogram(v, e, weights=u)[0]
+        b.stairs(h(p, w), e, fill=True, color=LIGHT, lw=0)
+        b.stairs(h(p[true], w[true]), e, fill=True, color=DARK, lw=0)
+        b.plot(
+            mid,
+            h(real, np.full(len(real), 1 / len(real))),
+            'o',
+            c=INK,
+            ms=2.3,
+            mec='white',
+            mew=0.4,
+            zorder=3,
+        )
+        c.plot((0, 1), (0, 1), c=PALE, lw=0.8, zorder=1)
+        rows = []
+        for i, x in enumerate(names):
+            q = s == i
+            g = np.minimum((10 * p[q]).astype(int), 9)
+            u = np.bincount(g, minlength=10)
+            f = u >= least
+            o, y = np.bincount(g, p[q], 10)[f] / u[f], np.bincount(g, true[q], 10)[f] / u[f]
+            rows.append((np.sqrt(y * (1 - y) / u[f]).mean(), x, o, y, np.sqrt(y * (1 - y) / u[f])))
+        for z, (_, x, o, y, d) in enumerate(sorted(rows, key=lambda v: -v[0])):
+            c.errorbar(
+                o,
+                y,
+                d,
+                fmt=look(x)[1],
+                c=look(x)[0],
+                ms=2.7,
+                mec='white',
+                mew=0.3,
+                elinewidth=0.7,
+                zorder=3 + z,
+            )  # the most certain ones on top
+        low = p < 0.1
+        print(
+            '%s: %d simulated voids, %d dots; below 0.1: %.1f%% of the real voids, %.1f%% of the simulated ones, of which %.1f%% are truly empty (predicted %.1f%%)'
+            % (
+                k,
+                len(p),
+                many,
+                100 * (real < 0.1).mean(),
+                100 * w[low].sum(),
+                100 * w[low & true].sum() / w[low].sum(),
+                100 * (w * p)[low].sum() / w[low].sum(),
+            )
+        )
+    a, b, c = ax[:, 0]
+    a.set_yscale('log')
+    a.set_ylim(0.01, 130)
+    a.set_yticks((0.01, 0.1, 1, 10, 100), ('0.01', '0.1', '1', '10', '100'))
+    a.minorticks_off()
+    [
+        a.plot([], [], 'o', c=v, ms=3, mew=0, label=l)
+        for v, l in ((LIGHT, 'not truly empty'), (DARK, 'truly empty'))
+    ]
+    a.legend(loc='lower left', labelspacing=0.2, fontsize=6.5, handlelength=1.2)
+    c.set_xlim(0, 1)
+    c.set_ylim(0, 1)
+    c.set_xticks(np.arange(6) / 5, ('0', '0.2', '0.4', '0.6', '0.8', '1'))
+    c.set_yticks(np.arange(6) / 5, ('0', '0.2', '0.4', '0.6', '0.8', '1'))
+    b.stairs([0], [0, 0], fill=True, color=LIGHT, label='simulated, not truly empty')
+    b.stairs([0], [0, 0], fill=True, color=DARK, label='simulated, truly empty')
+    b.plot([], [], 'o', c=INK, ms=2.3, mec='white', mew=0.4, label='real surveys')
+    b.set_ylim(0)
+    b.set_yticks((0, 10, 20))
+    b.legend(loc='upper left', labelspacing=0.2, fontsize=6.5, handlelength=1.2)
+    for v, m, l in ((BLUE, 'o', 'DESI'), (ORANGE, 's', 'BOSS'), (AQUA, '^', 'SDSS')):
+        c.errorbar([], [], [], fmt=m, c=v, ms=2.7, mec='white', mew=0.3, elinewidth=0.7, label=l)
+    c.legend(loc='upper left', labelspacing=0.25)
+    a.set_ylabel('Places with less matter (%)')
+    b.set_ylabel('Voids (%)')
+    c.set_ylabel('Share that is truly empty')
+    ax[2, 1].set_xlabel(r'Probability $p_{\rm empty}$ of a void')
+    [x.yaxis.set_label_coords(-0.135, 0.5) for x in (a, b, c)]
     save(fig, out, 'chance')
 
 

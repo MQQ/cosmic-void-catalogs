@@ -57,7 +57,8 @@ Each explains itself in its first lines, and says how to run it.
 | `supervoids.py` | The cooling by low points of maps smoothed over 30 to 60 Mpc/h |
 | `figures_cosmology.py` | The figures of the documents about cosmology |
 | `figures_paper.py`, `paper_numbers.py` | The figures of the paper, and every number in it that comes from our results |
-| `calibration.py` | How often voids are truly empty along the whole scale of their chance, for Figure 2 of the paper |
+| `chance_voids.py` | Every single void of the simulations that test the chance: the chance that it got, and how much matter there really is around it. Figure 2 of the paper is drawn from it |
+| `calibration.py` | How often voids are truly empty along the whole scale of their chance. An earlier Figure 2 was drawn from it, nothing uses it now |
 | `paper_table.py` | The paper's machine-readable table: all large voids of the real surveys that are clear of the edges, in the journal's format |
 
 **Tests of the finder**
