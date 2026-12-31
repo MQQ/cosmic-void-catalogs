@@ -1,6 +1,6 @@
 # Cosmic voids from SDSS, BOSS and DESI DR1
 
-One set of void catalogs from the three large public galaxy redshift surveys, the same catalogs from their simulated surveys, and the code that made them. The paper: Q. Mao, *One Set of Cosmic Void Catalogs from the Sloan Digital Sky Survey and the Dark Energy Spectroscopic Instrument, with Five Tests of Cosmology* (link to be added).
+One set of void catalogs from the three large public galaxy redshift surveys, the same catalogs from their simulated surveys, and the code that made them. The paper: Q. Mao, *Which Cosmic Voids Are Real? One Catalog from Three Galaxy Surveys, and Five Tests of the Standard Model* (link to be added).
 
 - **26,355 large voids, 109,163 small ones, and 22,177 found by VIDE 2.0,** clear of the survey edges, at redshifts 0.02 to 1.1.
 - **Every void has a probability of being truly empty of matter,** `p_empty`, learned from simulations and tested on others.

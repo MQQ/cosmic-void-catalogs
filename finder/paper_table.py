@@ -51,7 +51,7 @@ COLUMNS = (
     ('Twin', 'twin', 'I1', '---', '[0,1]? 1 if a second survey sees the void, too (6)'),
 )
 NOTES = (
-    'Sample, side of the Galaxy (N or S), kind (L for large), and number, in the order of Rcore. In the literature the acronym CVC and a blank go before the name, such as CVC LRG2-N-L00017.',
+    'Sample, side of the Galaxy (N or S), kind (L for large), and number, in the order of Rcore. In the literature the acronym SBDV and a blank go before the name, such as SBDV LRG2-N-L00017.',
     'The samples are described in Table 1 of the article.',
     'Comoving, in units of Mpc/h with h = H_0_/(100 km/s/Mpc), in a flat universe with a matter density of 0.3152. Rhalf is blank for the few voids around which no sphere of 6 to 100 Mpc/h holds as few galaxies. Rcore and Rzone are 0 for the few voids to which the grid assigns no cell.',
     'That the matter within 20 Mpc/h of the center (10 Mpc/h for SDSS and BGS20) is among the emptiest 10% of all places. Learned from simulated surveys.',
