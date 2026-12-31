@@ -59,6 +59,8 @@ The full chain needs the public catalogs of the surveys, their simulated surveys
 
 The code and the void lists are under the [MIT license](LICENSE). The galaxies that they were made from belong to the surveys: SDSS and BOSS data are in the public domain, and DESI's Data Release 1 has the license CC BY 4.0. If you publish results from these voids, please cite the paper, and the surveys and simulations behind the samples that you use. Their texts are in [docs/acknowledgments.md](docs/acknowledgments.md).
 
-`setup/revolver.patch` changes the program REVOLVER, which has its own license (GPL-3). VIDE and the other finders are not part of this repository.
+The finder, `finder/voids.py`, is our own program, written from scratch. Its method is the grid method of [REVOLVER](https://github.com/seshnadathur/Revolver) ([Nadathur et al. 2019](https://arxiv.org/abs/1904.01030)), with five changes that the paper explains. With REVOLVER's own rules it returns 99.8% of REVOLVER's voids (`finder/test_rules.py`).
+
+`setup/revolver.patch` changes the program REVOLVER, which has its own license (GPL-3). It is needed only for the comparisons. REVOLVER, VIDE and the other finders are not part of this repository.
 
 The code was written by Claude (Anthropic) under the direction of the author, Qingqing Mao.

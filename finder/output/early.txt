@@ -1,0 +1,31 @@
+# python early.py real /data <v1.1>, and the same with flat
+BOSS1, large voids of the usual maps: galaxies over expected ones within 30 Mpc/h of their centres 0.297 in the early region (280 voids), 0.307 elsewhere (2573)
+BOSS2, large voids of the usual maps: galaxies over expected ones within 30 Mpc/h of their centres 0.273 in the early region (305 voids), 0.251 elsewhere (2556)
+BOSS1, small voids of the usual maps: galaxies over expected ones within 30 Mpc/h of their centres 0.620 in the early region (1224 voids), 0.636 elsewhere (10071)
+BOSS2, small voids of the usual maps: galaxies over expected ones within 30 Mpc/h of their centres 0.458 in the early region (1208 voids), 0.436 elsewhere (10136)
+BOSS1, northern sky: the early region is 0.099 of it. Galaxies over expected ones there, against the rest: 0.981 in the usual maps, 1.177 in the flattened ones
+BOSS2, northern sky: the early region is 0.099 of it. Galaxies over expected ones there, against the rest: 0.982 in the usual maps, 0.860 in the flattened ones
+BOSS1, large voids of the flattened maps: galaxies over expected ones within 30 Mpc/h of their centres 0.352 in the early region (260 voids), 0.307 elsewhere (2629)
+BOSS2, large voids of the flattened maps: galaxies over expected ones within 30 Mpc/h of their centres 0.253 in the early region (329 voids), 0.272 elsewhere (2644)
+BOSS1, small voids of the flattened maps: galaxies over expected ones within 30 Mpc/h of their centres 0.718 in the early region (1193 voids), 0.633 elsewhere (10172)
+BOSS2, small voids of the flattened maps: galaxies over expected ones within 30 Mpc/h of their centres 0.425 in the early region (1227 voids), 0.464 elsewhere (10337)
+
+# RULER=r00 python early.py read <out>
+BOSS1, 19 mocks in 10 simulations. The survey's own errors: growth 0.102, stretch 0.0278
+   published flattening less the repaired one                 growth -0.0115 +- 0.0014 (-0.11 of the error), stretch -0.0058 +- 0.0005 (-0.21)
+   published flattening less the same mock without the region growth -0.0086 +- 0.0029 (-0.08 of the error), stretch -0.0122 +- 0.0009 (-0.44)
+   repaired flattening less the same mock without the region  growth +0.0029 +- 0.0034 (+0.03 of the error), stretch -0.0064 +- 0.0008 (-0.23)
+BOSS2, 20 mocks in 10 simulations. The survey's own errors: growth 0.112, stretch 0.0348
+   published flattening less the repaired one                 growth -0.0194 +- 0.0023 (-0.17 of the error), stretch -0.0048 +- 0.0010 (-0.14)
+   published flattening less the same mock without the region growth -0.0218 +- 0.0051 (-0.19 of the error), stretch -0.0038 +- 0.0016 (-0.11)
+   repaired flattening less the same mock without the region  growth -0.0024 +- 0.0050 (-0.02 of the error), stretch +0.0010 +- 0.0014 (+0.03)
+
+# RULER=r00 python early.py chance /data <out>
+BOSS1, large voids in the early region, below z = 0.43: 716 in 4 mocks, chance 0.663, truly empty 0.649 +- 0.015
+BOSS1, large voids in the early region, above z = 0.43: 426 in 4 mocks, chance 0.722, truly empty 0.707 +- 0.018
+BOSS1, large voids elsewhere, below z = 0.43: 6362 in 4 mocks, chance 0.721, truly empty 0.715 +- 0.005
+BOSS1, large voids elsewhere, above z = 0.43: 3561 in 4 mocks, chance 0.729, truly empty 0.755 +- 0.006
+BOSS1, small voids in the early region, below z = 0.43: 2935 in 4 mocks, chance 0.448, truly empty 0.491 +- 0.007
+BOSS1, small voids in the early region, above z = 0.43: 1624 in 4 mocks, chance 0.531, truly empty 0.513 +- 0.009
+BOSS1, small voids elsewhere, below z = 0.43: 25000 in 4 mocks, chance 0.539, truly empty 0.547 +- 0.002
+BOSS1, small voids elsewhere, above z = 0.43: 14208 in 4 mocks, chance 0.549, truly empty 0.550 +- 0.003

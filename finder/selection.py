@@ -2,6 +2,7 @@
 numbers      how many galaxies at each redshift, real and ours, how dense the real sample is there (a sample cut by luminosity is complete if that stays the same), and how unequal the weights of the real ones are
 clustering   how much the maps vary, smoothed over 10 and 19 Mpc/h, in the near, middle and far third of each sample's redshifts (from the files of fields.py)
 fibers       how many galaxies SDSS and BOSS lost because two fibers can't be close: SDSS gives such a galaxy the redshift of its neighbor, BOSS gives its weight to the neighbor
+twice        (31 December) SDSS's sample holds these galaxies already, but our weight, one over the completeness of the sector, makes up for them again. By how much is the density wrong from sector to sector?
 
 python selection.py /data <surveys>          <surveys> holds r00/0000_SDSS.npz and so on, from recipes.py"""
 
@@ -116,9 +117,12 @@ def fibers(folder, ours):
     d = d[(d['Z'] > 0.02) & (d['Z'] < 0.106) & (d['ABSM'][:, 2] < -20) & (f > 0.5)]
     p = near(d['RA'], d['DEC'], 55)
     same = d['Z'][p[:, 0]] == d['Z'][p[:, 1]]
+    fixed = (
+        d['LETTER_MASK'] & 32
+    ) > 0  # bit 5 of the catalog's own mask: the redshift comes from fixing a collision
     print(
-        'SDSS: %d galaxies, %d pairs closer than 55 arcsec, %.3f of them with exactly the same redshift, so %.4f of the galaxies have that of their neighbor'
-        % (len(d), len(p), same.mean(), same.sum() / len(d))
+        'SDSS: %d galaxies, %.4f of them have the redshift of their neighbor, by the mark in the catalog (LETTER_FIXED); %d pairs closer than 55 arcsec, %.3f of them with exactly the same redshift'
+        % (len(d), fixed.mean(), len(p), same.mean())
     )
     print(
         '  is it complete? 99%% of the galaxies beyond z = .1 are brighter than r = %.2f (the limit of the sample is 17.6); fainter than M = -20.25: '
@@ -150,7 +154,47 @@ def fibers(folder, ours):
         )
 
 
+def twice(folder):
+    import fitsio
+
+    R = folder + '/raw/sdss/'
+    f = fitsio.read(R + 'lss_geometry.fits', columns=['FGOTMAIN'])['FGOTMAIN'].astype('f8')
+    g = fitsio.read(R + 'bright0.fits', columns=['ILSS', 'LETTER_MASK'])
+    fixed = (g['LETTER_MASK'] & 32) > 0
+    fg = f[g['ILSS']]
+    fr = f[np.concatenate([fitsio.read(R + 'ran%d.fits' % i, columns=['ILSS']) for i in range(10)])['ILSS']]
+    k, n = fg > 0.5, (fr > 0.5).sum()
+    print(
+        'SDSS, galaxies per random point over the mean, by the completeness of the sector: with spectra of their own | all in the sample | all, with our weight'
+    )
+    for a, b in (
+        (0.5, 0.8),
+        (0.8, 0.88),
+        (0.88, 0.91),
+        (0.91, 0.93),
+        (0.93, 0.95),
+        (0.95, 0.97),
+        (0.97, 0.99),
+        (0.99, 1.01),
+    ):
+        r = ((fr >= a) & (fr < b)).sum()
+        q = (fg >= a) & (fg < b)
+        if r:
+            print(
+                '  completeness %.2f to %.2f, %.3f of the area: %.3f | %.3f | %.3f'
+                % (
+                    a,
+                    min(b, 1),
+                    r / n,
+                    (q & ~fixed).sum() / r / ((k & ~fixed).sum() / n),
+                    q.sum() / r / (k.sum() / n),
+                    (1 / fg[q]).sum() / r / ((1 / fg[k]).sum() / n),
+                )
+            )
+
+
 if __name__ == '__main__':
     numbers(*sys.argv[1:3])
     clustering(sys.argv[1])
     fibers(*sys.argv[1:3])
+    twice(sys.argv[1])

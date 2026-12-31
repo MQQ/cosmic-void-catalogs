@@ -1,0 +1,12 @@
+SDSS   large: grid moved by 0.25 cells, 0.9964 of 555 voids come back within 1 Mpc/h (clear of the edges: 0.9962 of 522), and 1.0000 of the new 553 were there before
+SDSS   large: grid moved by 0.37 cells, 0.9982 of 555 voids come back within 1 Mpc/h (clear of the edges: 0.9981 of 522), and 1.0000 of the new 554 were there before
+SDSS   small: grid moved by 0.25 cells, 0.9905 of 2204 voids come back within 1 Mpc/h (clear of the edges: 0.9918 of 2073), and 0.9918 of the new 2201 were there before
+SDSS   small: grid moved by 0.37 cells, 0.9927 of 2204 voids come back within 1 Mpc/h (clear of the edges: 0.9942 of 2073), and 0.9982 of the new 2192 were there before
+BGS20  large: grid moved by 0.25 cells, 0.9986 of 4415 voids come back within 1 Mpc/h (clear of the edges: 0.9985 of 2609), and 0.9966 of the new 4424 were there before
+BGS20  large: grid moved by 0.37 cells, 0.9968 of 4415 voids come back within 1 Mpc/h (clear of the edges: 0.9969 of 2609), and 0.9971 of the new 4414 were there before
+BGS20  small: grid moved by 0.25 cells, 0.9931 of 17400 voids come back within 1 Mpc/h (clear of the edges: 0.9958 of 10620), and 0.9917 of the new 17424 were there before
+BGS20  small: grid moved by 0.37 cells, 0.9936 of 17400 voids come back within 1 Mpc/h (clear of the edges: 0.9955 of 10620), and 0.9932 of the new 17408 were there before
+LRG2   large: grid moved by 0.25 cells, 0.9976 of 2500 voids come back within 1 Mpc/h (clear of the edges: 0.9993 of 1420), and 0.9984 of the new 2498 were there before
+LRG2   large: grid moved by 0.37 cells, 0.9972 of 2500 voids come back within 1 Mpc/h (clear of the edges: 0.9993 of 1420), and 0.9984 of the new 2497 were there before
+LRG2   small: grid moved by 0.25 cells, 0.9965 of 9641 voids come back within 1 Mpc/h (clear of the edges: 0.9977 of 6101), and 0.9968 of the new 9638 were there before
+LRG2   small: grid moved by 0.37 cells, 0.9962 of 9641 voids come back within 1 Mpc/h (clear of the edges: 0.9969 of 6101), and 0.9978 of the new 9625 were there before

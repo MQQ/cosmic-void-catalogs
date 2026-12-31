@@ -1,0 +1,8 @@
+SDSS     0.030 (Gpc/h)^3, seen more than once: 0.000 +- 0.000 of it (scatter between the 40 observers 0.000)
+BGS20    0.395 (Gpc/h)^3, seen more than once: 0.000 +- 0.000 of it (scatter between the 40 observers 0.000)
+BGS      1.391 (Gpc/h)^3, seen more than once: 0.008 +- 0.001 of it (scatter between the 40 observers 0.008)
+BOSS1    2.710 (Gpc/h)^3, seen more than once: 0.100 +- 0.016 of it (scatter between the 40 observers 0.102)
+BOSS2    4.618 (Gpc/h)^3, seen more than once: 0.293 +- 0.015 of it (scatter between the 40 observers 0.093)
+LRG1     3.068 (Gpc/h)^3, seen more than once: 0.197 +- 0.013 of it (scatter between the 40 observers 0.079)
+LRG2     5.246 (Gpc/h)^3, seen more than once: 0.341 +- 0.009 of it (scatter between the 40 observers 0.059)
+LRG+ELG  10.031 (Gpc/h)^3, seen more than once: 0.594 +- 0.005 of it (scatter between the 40 observers 0.030)

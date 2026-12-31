@@ -53,9 +53,18 @@ Smoothed over 19 Mpc/h: variance of the density without the noise of the galaxie
   LRG2     all 0.977 +- 0.014 | near, middle, far 0.956 +- 0.030  0.987 +- 0.026  0.983 +- 0.022
   LRG+ELG  all 0.968 +- 0.012 | near, middle, far 0.999 +- 0.019  0.972 +- 0.016  0.929 +- 0.020
 Smoothed over 10 Mpc/h, 23 of 24 thirds agree within 8% or within the scatter of one mock
-SDSS: 132834 galaxies, 7313 pairs closer than 55 arcsec, 0.629 of them with exactly the same redshift, so 0.0346 of the galaxies have that of their neighbor
+SDSS: 132834 galaxies, 0.0616 of them have the redshift of their neighbor, by the mark in the catalog (LETTER_FIXED); 7313 pairs closer than 55 arcsec, 0.629 of them with exactly the same redshift
   is it complete? 99% of the galaxies beyond z = .1 are brighter than r = 17.52 (the limit of the sample is 17.6); fainter than M = -20.25: 0.303 at z 0.020 to 0.060, 0.284 at z 0.060 to 0.080, 0.277 at z 0.080 to 0.090, 0.277 at z 0.090 to 0.100, 0.285 at z 0.100 to 0.106
 BOSS, NGC: 864923 galaxies; for each of them 0.0429 lost to a neighbor's fiber and 0.0127 failed redshifts; lost, by redshift: 0.20 0.0127, 0.25 0.0160, 0.30 0.0189, 0.35 0.0196, 0.40 0.0256, 0.45 0.0559, 0.50 0.0635, 0.55 0.0577, 0.60 0.0461, 0.65 0.0384, 0.70 0.0311
 BOSS, SGC: 333081 galaxies; for each of them 0.0422 lost to a neighbor's fiber and 0.0165 failed redshifts; lost, by redshift: 0.20 0.0299, 0.25 0.0292, 0.30 0.0379, 0.35 0.0333, 0.40 0.0316, 0.45 0.0512, 0.50 0.0540, 0.55 0.0499, 0.60 0.0407, 0.65 0.0305, 0.70 0.0244
 Ours, SDSS: 0.0647 pairs closer than 55 arcsec per galaxy, 0.799 of them at the same place (redshifts within .003)
 Ours, BOSS: 0.0972 pairs closer than 62 arcsec per galaxy, 0.341 of them at the same place (redshifts within .003)
+SDSS, galaxies per random point over the mean, by the completeness of the sector: with spectra of their own | all in the sample | all, with our weight
+  completeness 0.50 to 0.80, 0.009 of the area: 0.958 | 1.024 | 1.238
+  completeness 0.80 to 0.88, 0.278 of the area: 1.002 | 1.046 | 1.110
+  completeness 0.88 to 0.91, 0.262 of the area: 0.914 | 0.931 | 0.947
+  completeness 0.91 to 0.93, 0.109 of the area: 0.899 | 0.894 | 0.885
+  completeness 0.93 to 0.95, 0.065 of the area: 0.981 | 0.955 | 0.924
+  completeness 0.95 to 0.97, 0.092 of the area: 1.134 | 1.087 | 1.029
+  completeness 0.97 to 0.99, 0.102 of the area: 1.180 | 1.124 | 1.044
+  completeness 0.99 to 1.00, 0.084 of the area: 1.043 | 0.984 | 0.897

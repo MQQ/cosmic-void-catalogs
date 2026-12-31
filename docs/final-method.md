@@ -129,3 +129,37 @@ Added on 30 December 2026, after the final reading: our own mocks lose no galaxi
 So the real growth from BOSS is probably 1% to 3% higher than what we give, and the stretch of BOSS2 1% lower. That is a third of the error at most, and a tenth of it in the averages of all samples. **We did not change the results,** because they had been read. The paper says so.
 
 The same day we checked how the galaxies of our mocks are selected (`finder/selection.py`, [output](../finder/output/selection.txt)): their number is right within 1%, and in 23 of 24 thirds of the samples' redshift ranges they cluster like the real ones within 8% or within the error. The exception is BOSS beyond z = 0.67, where the real ones have 18% more variance. That is a tenth of BOSS2's galaxies, so I expect about 1% on its growth.
+
+## BOSS and the part of the sky that was observed first
+
+Added on 31 December 2026, after the final reading. A tenth of BOSS's northern sky was observed first, by other rules for the nearer galaxies, and has fewer of them below z = 0.43. `surveys.py` gives this region its own curve of the density with redshift. But the step that flattens the maps (`surveys.flatten`) leaves that curve out. So the flattened maps, from which growth and geometry come, have the wrong number of galaxies there:
+
+| Galaxies over the expected number, in this region against the rest | BOSS1 | BOSS2 |
+|---|---|---|
+| Usual maps | 0.98 | 0.98 |
+| Flattened maps | 1.18 | 0.86 |
+
+All other samples have one curve for the whole sky. Our own mocks of BOSS don't have such a region at all, so neither they nor the test set could show the fault.
+
+`finder/early.py` puts the region into our mocks of BOSS in ten simulations, and measures everything again with the final method ([output](../finder/output/early.txt)):
+
+| | Growth | Stretch |
+|---|---|---|
+| BOSS1, maps flattened as published less those flattened correctly | −1.2% ± 0.1% | −0.6% ± 0.1% |
+| BOSS1, as published less mocks without the region, our ruler | −0.9% ± 0.3% (error of the sample: 11%) | −1.2% ± 0.1% (3.0%) |
+| BOSS2, maps flattened as published less those flattened correctly | −1.9% ± 0.2% | −0.5% ± 0.1% |
+| BOSS2, as published less mocks without the region, our ruler | −2.2% ± 0.5% (10%) | −0.4% ± 0.2% (3.6%) |
+
+The second line of each sample is what the results miss. In `BOSS1` half of the stretch is still missing when the flattening is right, because the ruler doesn't have the region.
+
+So BOSS's growth is probably 1% to 2% higher than what we give, and its stretch 0.4 to 1.2 points: 1.10 instead of 1.08, and +4.3% instead of +3.4%. With the lost galaxies of the section above it would be about 1.12 and +4.0%. The averages of all samples change by less than 0.01 in the growth and by 0.2 to 0.3 points in the stretch. **We did not change the results,** because they had been read. The paper says so.
+
+The chance of being truly empty comes from mocks without this region, too. In four mocks that have it, the chance of `BOSS1`'s large voids there is right (0.66, and 0.65 ± 0.02 are truly empty). That of the small ones is 4 points too low.
+
+## The grid of the matter
+
+Added on 31 December 2026, after the final reading. The matter of the simulations lies on a grid of 5 Mpc/h. That blurs the lensing maps that we make from it, so we expect too little: 1.0% in `LRG+ELG` to 3.1% in `BGS`, and more in the two dense samples, which hardly count (`finder/matter_grid.py`, [output](../finder/output/matter_grid.txt)). Without this the lensing would be 0.825 instead of 0.839 for all voids, 0.905 instead of 0.920 for DESI and 0.719 instead of 0.732 for BOSS. The gravity would be lower by the same part, and the cooling by 1%. That is a fifth of the error at most.
+
+The edges of the real lensing maps, which the expected signal doesn't know, work the other way. In the maps of one simulation they take away 0.7% of the lensing around the voids of our own mocks, and nothing around those of DESI's.
+
+**We did not change the results.** The paper says so.

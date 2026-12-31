@@ -1,0 +1,19 @@
+lensing, SDSS     half of the signal below multipole   69; the amplitude is too high by 31.3%, for the grid alone 31.6%
+lensing, BGS20    half of the signal below multipole   69; the amplitude is too high by 10.0%, for the grid alone 10.1%
+lensing, BGS      half of the signal below multipole   68; the amplitude is too high by 3.1%, for the grid alone 3.3%
+lensing, BOSS1    half of the signal below multipole   80; the amplitude is too high by 2.4%, for the grid alone 2.5%
+lensing, BOSS2    half of the signal below multipole   95; the amplitude is too high by 1.3%, for the grid alone 1.5%
+lensing, LRG1     half of the signal below multipole   97; the amplitude is too high by 2.0%, for the grid alone 2.2%
+lensing, LRG2     half of the signal below multipole  115; the amplitude is too high by 1.6%, for the grid alone 2.0%
+lensing, LRG+ELG  half of the signal below multipole  116; the amplitude is too high by 1.0%, for the grid alone 1.4%
+cooling, SDSS     half of the signal below multipole   18; the amplitude is too high by 3.9%, for the grid alone 3.9%
+cooling, BGS20    half of the signal below multipole   27; the amplitude is too high by 2.3%, for the grid alone 2.3%
+cooling, BGS      half of the signal below multipole   36; the amplitude is too high by 1.1%, for the grid alone 1.2%
+cooling, BOSS1    half of the signal below multipole   49; the amplitude is too high by 1.1%, for the grid alone 1.2%
+cooling, BOSS2    half of the signal below multipole   71; the amplitude is too high by 0.8%, for the grid alone 0.9%
+cooling, LRG1     half of the signal below multipole   69; the amplitude is too high by 1.1%, for the grid alone 1.2%
+cooling, LRG2     half of the signal below multipole   78; the amplitude is too high by 0.8%, for the grid alone 1.0%
+cooling, LRG+ELG  half of the signal below multipole   69; the amplitude is too high by 0.4%, for the grid alone 0.5%
+lensing, all: 0.825 instead of 0.839 +- 0.076
+lensing, DESI: 0.905 instead of 0.920 +- 0.099
+lensing, BOSS: 0.719 instead of 0.732 +- 0.103

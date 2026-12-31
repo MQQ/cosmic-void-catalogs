@@ -1,4 +1,5 @@
 """The void finder of this project. A void is a low point of the galaxy density, smoothed with a Gaussian and divided by the random points smoothed the same way.
+The method is the grid method of REVOLVER (Nadathur et al. 2019, arXiv:1904.01030, https://github.com/seshnadathur/Revolver), with five changes that the paper explains. The program is written from scratch.
 
     from voids import Sample
     v = Sample(gal, ran, w_gal, w_ran).find(1.)        # large voids: smoothed over one mean galaxy spacing

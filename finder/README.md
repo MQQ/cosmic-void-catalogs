@@ -77,6 +77,13 @@ Each explains itself in its first lines, and says how to run it.
 | `test_revolver.py` | How much do our voids differ from those of REVOLVER as published? |
 | `selection.py` | Are the galaxies of our own mocks selected like the real ones: their number at each redshift, their clustering in the near, middle and far part of each sample, and the galaxies lost to fibres? (30 December 2026) |
 | `lost.py` | What do BOSS's lost galaxies change in the growth, the stretch and the chance? (30 December 2026, after the final reading) |
+| `test_plain.py` | Does a second finder, written from the paper's description alone, see the same voids? And how many voids exist only because our Gaussian ends at four smoothing lengths? (this and the next six: 31 December 2026, after the final reading) |
+| `test_rules.py` | With REVOLVER's own rules, do our routines return REVOLVER's voids? |
+| `test_shift.py` | As `test_grid.py`, for samples that it does not have |
+| `early.py` | A fault in BOSS's flattened maps: how large it is, and what it does to growth, stretch and the chance |
+| `repeats.py` | How much of a survey's volume do the observers of our own mocks see more than once? |
+| `front.py` | Do DESI's voids at z = 0.8 to 1.1 have more galaxies in front of them than other places? |
+| `matter_grid.py` | How much of the expected lensing and cooling does the grid of the matter take away? |
 | `test_teachers.py` | Is the chance off in our own mocks because of the lost fibres, or because of the galaxies' places in their halos? |
 
 `test_truth.py`, `test_holes.py`, `test_edges.py`, `test_vide.py` and the first runs of `test_grid.py` use the simulated surveys of [benchmark/round3](../benchmark/round3/README.md), the others the real surveys and the
@@ -137,7 +144,7 @@ Six settings in the environment bring back earlier versions, or change the map:
 
 ## What the tests showed
 
-- **The voids no longer depend on the grid.** At least 99.5% of them come back within 1 Mpc/h when it moves by a part of a cell, in all six samples, and at least 99.3% of the
+- **The voids no longer depend on the grid.** At least 99.1% of the voids clear of the edges come back within 1 Mpc/h when it moves by a part of a cell, in all eight samples (`test_shift.txt` has the two dense ones), and at least 99.3% of the
   largest 300. The finder of round 3 brought back 70% to 88% within 5 Mpc/h when its grid moved by half a cell. Sizes measured on the grid (`r_core`, `r_zone`) change by 1% to 2%,
   and by 5% to 28% for the worst tenth.
 - **Random points are too noisy, so we use a smooth map.** The finder compares the galaxies with the number expected at each place. Random points give that number with noise: with two draws
@@ -201,7 +208,7 @@ Six settings in the environment bring back earlier versions, or change the map:
 - **What if the galaxies sit in their halos in another way?** (`truth.py recipes`, `truth_recipes.txt`) In our surveys with 14 other recipes the total of the chance is off by up to 5 points, and single tenths of the scale by up to 14.
   An earlier test with fewer recipes (`truth_recipe.txt`) had shown that the first chances of BOSS and of DESI's galaxies above −20, learned in mocks that cluster 8% to 12% too little, were too high.
 - **Two surveys see the same voids** (`pairs.py`, `pairs.txt`, `pairs_where.txt`): BOSS and DESI's red galaxies find 29% to 30% of each other's voids, the mocks predict 27%, and chance gives 2%. SDSS and DESI's faint
-  galaxies find 55% and 63% (mocks 54% and 51%, chance under 1%). DESI's red and
+  galaxies find 55% and 63% (mocks 53% and 51%, chance under 1%). DESI's red and
   emission-line galaxies find 13% to 14% of each other's, less than the mocks' 14% to 16%.
 - **Why less than the mocks?** (`fields.txt`, `test_sky.txt`) Mostly because the mocks' galaxies cluster too strongly at z = 0.8 to 1.1. The real red ones cluster 5% less, the emission-line ones 4%, and the
   product of the two real maps is 8% lower: 5% from the clustering, 3% an extra disagreement.

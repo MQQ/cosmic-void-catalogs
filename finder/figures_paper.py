@@ -293,11 +293,11 @@ def sizes(P, out):
         [x.set_xticks((0, 30, 60)) for x in (b, c0)]
         b.set_xticklabels([])
         [x.set_yticklabels([]) for x in ax[:, j] if j]
-    ax[0, 0].set_ylabel(r'$dn/d\ln R_{1/2}$  ($h^3\,$Gpc$^{-3}$)')
+    ax[0, 0].set_ylabel(r'$dn/d\ln R$  ($h^3\,$Gpc$^{-3}$)')
     ax[1, 0].set_ylabel('Galaxies / mean')
     ax[2, 0].set_ylabel('Real − simulated (%)')
     [a.yaxis.set_label_coords(-0.3, 0.5) for a in ax[:, 0]]
-    fig.text(0.532, 0.651, 'Size of the void $R_{1/2}$ (' + MPC + ')', ha='center', va='center')
+    fig.text(0.532, 0.651, 'Size of the void $R$ (' + MPC + ')', ha='center', va='center')
     fig.text(0.532, 0.022, 'Distance from the center of the void (' + MPC + ')', ha='center', va='center')
     a, b, c0 = ax[:, 5]
     [
