@@ -1,6 +1,6 @@
 # Cosmic voids from SDSS, BOSS and DESI DR1, version 1.2
 
-Cosmic voids from the three large public galaxy surveys, and the same lists from simulated surveys (mocks). One code, one cosmology, and the same measurements for every void. They belong to the paper: Q. Mao, *Which Cosmic Voids Are Real? One Catalog from Three Galaxy Surveys, and Five Tests of the Standard Model* (link to be added). [The programs](../finder/README.md) that made them are public, too.
+Cosmic voids from the three large public galaxy surveys, and the same lists from simulated surveys (mocks). One code, one cosmology, and the same measurements for every void. They belong to the paper: Q. Mao, *Which Cosmic Voids Are Real? One Catalog from Three Galaxy Surveys, and Five Tests of the Standard Model* (in preparation). [The programs](../finder/README.md) that made them are public, too.
 
 - **26,355 large voids, 109,163 small ones, and 22,177 found by VIDE 2.0,** clear of the survey edges, at z = 0.02 to 1.1. Where samples share space the same place counts twice in these numbers. Counted once, there are 23,599, 97,864 and 20,425.
 - **Every void has a chance of being truly empty of matter,** learned from simulations. It adds up to about 17,200 of the large voids, 51,600 of the small ones and 6,900 of VIDE’s.
