@@ -18,8 +18,9 @@ instead (ANSWERS=moved in the environment). But then the ends of a sample and it
 The answers are noisy, because only 25 simulations give them, and the weights must not take their noise for an answer (Reader). They also bend: a map stretched by 5% changes a little more or less than five times what 1% does.
 For universes near the assumed one that is far below the error.
 The reference must cluster like the real galaxies. It is the mean of our own surveys (recipes.py, set r00): galaxies placed in the halos of the AbacusSummit simulations so that they cluster like the real ones, seen with the sky and the density of
-the real survey. DESI's fibres can't reach every galaxy, and that changes the voids a little. Our surveys don't have this, so it is measured with DESI's own mocks, with and without it ('abacus' less 'whole'), and added. The answers to a change
-come from the same surveys. 14 other recipes (r01 to r14) say how much the numbers depend on how the galaxies sit in their halos. This is a part of the error, and it is in the weights, so that numbers which depend on it count less. The scatter
+the real survey. DESI's fibres can't reach every galaxy, and that changes the voids a little. Our surveys don't have this, so it is measured with DESI's own mocks, with and without it ('abacus' less 'whole'), and added. And a tenth of BOSS's
+northern sky, observed first, has its own density with redshift. Our surveys don't have this either, so the same surveys are made with it, too ('r00-early', early.py), and the difference is added (lack; EARLY=no in the environment leaves this out, as until
+version 1.1 of the catalogs). The answers to a change come from the same surveys. 14 other recipes (r01 to r14) say how much the numbers depend on how the galaxies sit in their halos. This is a part of the error, and it is in the weights, so that numbers which depend on it count less. The scatter
 is that of the fast mocks (SDSS and BGS20 have none: there it is that of DESI's AbacusSummit mocks).
 
 Until 28 December 2026 (RULER=c000 in the environment) the reference was the mean of DESI's AbacusSummit mocks, but for BOSS and BGS20 24 surveys of our own (universes.py), and the recipes were not in the errors. The first results of all
@@ -282,9 +283,17 @@ class Reader:
         s.new = {i: vector(x, q) for i, x in S.N.items()}
         W = {}
         [W.setdefault(i % 100, []).append(vector(x, q)) for i, x in S.W.items() if i % 100 in S.B]
-        s.fibres = np.array([vector(S.B[i], q) - np.mean(x, 0) for i, x in W.items()])
+        E = {}
+        [
+            E.setdefault(i // 10, []).append(x - s.new[i])
+            for i, x in s.X.get('-early', {}).items()
+            if i in s.new and os.environ.get('EARLY') != 'no'
+        ]
+        s.lack = np.array(
+            [vector(S.B[i], q) - np.mean(x, 0) for i, x in W.items()] or [np.mean(x, 0) for x in E.values()]
+        )
         s.ref = (
-            np.mean(list(s.new.values()), 0) + (s.fibres.mean(0) if len(W) else 0)
+            np.mean(list(s.new.values()), 0) + (s.lack.mean(0) if len(s.lack) else 0)
             if s.new
             else s.mean if s.cut is None else s.M.mean(0) + s.mean - s.cut.mean(0)
         )
@@ -320,11 +329,11 @@ class Reader:
         return out
 
     def parts(s, f):
-        """the error of one survey in five parts: the scatter of the fast mocks (chance), what the limit on h leaves open, the noise of the reference, that of the correction for the fibres, and how the galaxies sit in their halos"""
+        """the error of one survey in five parts: the scatter of the fast mocks (chance), what the limit on h leaves open, the noise of the reference, that of the correction for what our surveys lack (lost fibres, BOSS's early region), and how the galaxies sit in their halos"""
         few = lambda x: s(x, x.mean(0)).var(0, ddof=1) / len(x)
         none = np.zeros(len(s.R))
         open_ = sum(((s.R - np.eye(len(s.R)))[:, j] ** 2 / s.limit[j] for j in np.flatnonzero(s.limit)), none)
-        ref, lost = none, few(s.fibres) if len(s.fibres) > 1 else none
+        ref, lost = none, few(s.lack) if len(s.lack) > 1 else none
         if s.new:
             D = {}
             [D.setdefault(i // 10, []).append(s(x)[0]) for i, x in s.new.items()]
@@ -503,11 +512,14 @@ def test(S, name='main'):
                     + ', what is left %.1f'
                     % (r.left(np.mean([vector(S.H[w][i], r.q) - r.new[i] for i in ids], 0), 0 * r.ref)[0])
                 )
-    if len(r.fibres):
-        x = r(r.fibres, 0 * r.ref) - r.one
-        print("  DESI's fibres: " + line(r.names, r.one + x.mean(0), x.std(0, ddof=1) / len(x) ** 0.5))
+    if len(r.lack):
+        x = r(r.lack, 0 * r.ref) - r.one
+        print(
+            "  %s: " % ("DESI's fibres" if S.n in FIBRES else 'the region that BOSS observed first')
+            + line(r.names, r.one + x.mean(0), x.std(0, ddof=1) / len(x) ** 0.5)
+        )
     if S.H and S.B:
-        W = r.sims if S.n not in FIBRES else r.sims - r.fibres.mean(0) if len(r.fibres) else r.sims
+        W = r.sims if S.n not in FIBRES else r.sims - r.lack.mean(0) if len(r.lack) else r.sims
         x = r(W, np.mean(list(r.new.values()), 0))
         print(
             "  DESI's own mocks (%s), without the fibres' effect, read with our surveys: " % base(S.n)
@@ -550,11 +562,11 @@ def real(S, out):
                 k + 'sims': r.again(),
                 k + 'detailed': r(r.sims, r.mean),
                 k + 'halos': r.shifts(),
-                k + 'fibres': r(r.ref, r.ref - r.fibres.mean(0))[0] - r.one if len(r.fibres) else 0 * p,
+                k + 'lack': r(r.ref, r.ref - r.lack.mean(0))[0] - r.one if len(r.lack) else 0 * p,
             }
         )
         print(
-            '%-8s z = %.2f %-14s %s (correlation of b and e %+.2f) | what is left %.0f, in the mocks %.0f ± %.0f, %.2f of them worse | against the mean of the fast mocks: b %.3f, e %+.4f | with bent answers: b %.3f, e %+.4f | of the errors, recipes %.3f and %.4f; the fibres shift by %+.3f and %+.4f'
+            '%-8s z = %.2f %-14s %s (correlation of b and e %+.2f) | what is left %.0f, in the mocks %.0f ± %.0f, %.2f of them worse | against the mean of the fast mocks: b %.3f, e %+.4f | with bent answers: b %.3f, e %+.4f | of the errors, recipes %.3f and %.4f; what our surveys lack shifts by %+.3f and %+.4f'
             % (
                 S.n,
                 S.z,
@@ -569,7 +581,7 @@ def real(S, out):
                 o[1],
                 *r(x, bend=True)[0][:2],
                 *(r.shifts()[:, :2] ** 2).sum(0) ** 0.5,
-                *out[k + 'fibres'][:2],
+                *out[k + 'lack'][:2],
             ),
             flush=True,
         )

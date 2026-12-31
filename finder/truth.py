@@ -164,7 +164,7 @@ def clues(t):
     """what the chance is judged by. Nothing here depends on which survey it is, so what DESI's mocks teach can be used for BOSS"""
     g = lambda c: np.asarray(t[c], 'f8')
     s = t.meta['SPACING']
-    R = (10, 15, 20, 30, 45)
+    R = (10, 16, 20, 30, 44)
     out = [np.log((g('w%d' % r) + 1) / (g('e%d' % r) + 1)) for r in R] + [
         np.log(g('e20') + 1),
         np.minimum(np.nan_to_num(g('r_half'), nan=99.0), 99.0) / 20,

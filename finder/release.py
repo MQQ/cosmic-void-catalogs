@@ -1,9 +1,9 @@
 """The finished catalogs: one file per finder for the real surveys and for each mock, all samples and both caps together, with everything a user needs in the file.
 
     python release.py real /data                 -> /data/v1.0/real/large.fits, small.fits, vide.fits, confirmed.fits, profiles_large.fits ..., stacks.npz, and maps/ with what each survey has seen
-    python release.py mocks ez 1 100 /data [n]   -> /data/v1.1/mocks/ez/0001_large.fits ... and 0001_stacks.npz, n at a time
-    python release.py changed /data [n]          -> /data/v1.1/mocks/changed/abacus-slow/0000_stacks.npz ...: the stacks from the mocks with one thing changed
-    FLAT=64 python release.py real|mocks|changed ...   the second set, from the flat maps of the cosmology (job.py): lists and stacks, no profiles, and most mocks with the needed columns only (full)   -> /data/v1.1/flat/...
+    python release.py mocks ez 1 100 /data [n]   -> /data/v1.2/mocks/ez/0001_large.fits ... and 0001_stacks.npz, n at a time
+    python release.py changed /data [n]          -> /data/v1.2/mocks/changed/abacus-slow/0000_stacks.npz ...: the stacks from the mocks with one thing changed
+    FLAT=64 python release.py real|mocks|changed ...   the second set, from the flat maps of the cosmology (job.py): lists and stacks, no profiles, and most mocks with the needed columns only (full)   -> /data/v1.2/flat/...
     python release.py check /data                every file again: are the columns consistent, does anything stand out?
     python release.py sums /data                 checksums
 
@@ -24,7 +24,7 @@ import pairs
 from surveys import CAPS
 from growth import own
 
-VERSION = '1.1'
+VERSION = '1.2'
 CALLED = {'c000': 'halos'}
 SHORT = ('sample', 'cap', 'id', 'ra', 'dec', 'z', 'depth', 'r_half', 'cover', 'clear', 'p_empty', 'empty')
 PART = '/flat' if os.environ.get('FLAT') else ''
@@ -89,7 +89,7 @@ WHAT = dict(
     long_x='direction of the long axis, unit vector, no sign',
     short_x='direction of the short axis, unit vector, no sign',
 )
-for r in (10, 15, 20, 30, 45):
+for r in (10, 16, 20, 30, 44):
     WHAT.update(
         {
             'n%d' % r: 'galaxies within %d Mpc/h' % r,
@@ -490,7 +490,7 @@ def inspect(f):
     say(
         all(
             (np.asarray(t[a]) <= np.asarray(t[b]) + 1e-3).all()
-            for a, b in (('n10', 'n20'), ('n20', 'n30'), ('n30', 'n45'))
+            for a, b in (('n10', 'n16'), ('n16', 'n20'), ('n20', 'n30'), ('n30', 'n44'))
         ),
         'counts fall with radius',
     )
@@ -583,7 +583,7 @@ if __name__ == '__main__':
             for q in D
             if q[1].replace('+', '-').split('-')[0] in ('abacus', 'r00')
             and (
-                q[1].split('-')[-1] in ('slow', 'fast', 'weak', 'hot')
+                q[1].split('-')[-1] in ('slow', 'fast', 'weak', 'hot', 'early')
                 if '-' in q[1]
                 else q[1].split('+')[-1] in ('flat', 'tall', 'near', 'wide')
             )

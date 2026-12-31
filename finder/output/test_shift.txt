@@ -1,7 +1,7 @@
-SDSS   large: grid moved by 0.25 cells, 0.9964 of 555 voids come back within 1 Mpc/h (clear of the edges: 0.9962 of 522), and 1.0000 of the new 553 were there before
-SDSS   large: grid moved by 0.37 cells, 0.9982 of 555 voids come back within 1 Mpc/h (clear of the edges: 0.9981 of 522), and 1.0000 of the new 554 were there before
-SDSS   small: grid moved by 0.25 cells, 0.9905 of 2204 voids come back within 1 Mpc/h (clear of the edges: 0.9918 of 2073), and 0.9918 of the new 2201 were there before
-SDSS   small: grid moved by 0.37 cells, 0.9927 of 2204 voids come back within 1 Mpc/h (clear of the edges: 0.9942 of 2073), and 0.9982 of the new 2192 were there before
+SDSS   large: grid moved by 0.25 cells, 1.0000 of 553 voids come back within 1 Mpc/h (clear of the edges: 1.0000 of 522), and 1.0000 of the new 553 were there before
+SDSS   large: grid moved by 0.37 cells, 1.0000 of 553 voids come back within 1 Mpc/h (clear of the edges: 1.0000 of 522), and 1.0000 of the new 553 were there before
+SDSS   small: grid moved by 0.25 cells, 0.9891 of 2210 voids come back within 1 Mpc/h (clear of the edges: 0.9913 of 2073), and 0.9936 of the new 2200 were there before
+SDSS   small: grid moved by 0.37 cells, 0.9919 of 2210 voids come back within 1 Mpc/h (clear of the edges: 0.9932 of 2073), and 0.9973 of the new 2198 were there before
 BGS20  large: grid moved by 0.25 cells, 0.9986 of 4415 voids come back within 1 Mpc/h (clear of the edges: 0.9985 of 2609), and 0.9966 of the new 4424 were there before
 BGS20  large: grid moved by 0.37 cells, 0.9968 of 4415 voids come back within 1 Mpc/h (clear of the edges: 0.9969 of 2609), and 0.9971 of the new 4414 were there before
 BGS20  small: grid moved by 0.25 cells, 0.9931 of 17400 voids come back within 1 Mpc/h (clear of the edges: 0.9958 of 10620), and 0.9917 of the new 17424 were there before

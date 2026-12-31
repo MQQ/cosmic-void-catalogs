@@ -396,13 +396,24 @@ def boss(folder):
 
 
 def sdss(folder):
-    """the main galaxies brighter than M_r = -20, complete to z = 0.106"""
+    """the main galaxies brighter than M_r = -20, complete to z = 0.106. Galaxies that got no fiber are in the catalog, too, with the redshift of their neighbor. So the share of the galaxies that we have in a sector is that of the good spectra (FGOTMAIN)
+    times all galaxies over those with a spectrum of their own. Until version 1.1 of the catalogs our weight was one over FGOTMAIN alone, which made up for the lost fibers a second time
+    """
     import fitsio
 
     a, b = REACH['SDSS']
-    done = fitsio.read(folder + '/raw/sdss/lss_geometry.fits', columns=['FGOTMAIN'])['FGOTMAIN']
-    d = fitsio.read(folder + '/raw/sdss/bright0.fits', columns=['RA', 'DEC', 'Z', 'ILSS', 'ABSM'])
+    s = fitsio.read(folder + '/raw/sdss/lss_geometry.fits', columns=['FGOTMAIN', 'SECTOR'])
+    done = s['FGOTMAIN']
+    d = fitsio.read(
+        folder + '/raw/sdss/bright0.fits', columns=['RA', 'DEC', 'Z', 'ILSS', 'ABSM', 'LETTER_MASK']
+    )
     up = lambda q: (q['RA'] > 100) & (q['RA'] < 280)
+    at = s['SECTOR'][d['ILSS']]
+    lent = (d['LETTER_MASK'] & 32) > 0
+    own, more = (np.bincount(at[q], minlength=s['SECTOR'].max() + 1) for q in (~lent, lent))
+    have = np.minimum(
+        done * (1 + more / np.maximum(own, 1))[s['SECTOR']], 1.0
+    )  # lent: the catalog's own mark, LETTER_FIXED
     d = d[(d['Z'] > a) & (d['Z'] < b) & (d['ABSM'][:, 2] < -20) & (done[d['ILSS']] > 0.5)]
     r = np.concatenate(
         [fitsio.read(folder + '/raw/sdss/ran%d.fits' % i, columns=['RA', 'DEC', 'ILSS']) for i in range(10)]
@@ -410,7 +421,7 @@ def sdss(folder):
     r = r[done[r['ILSS']] > 0.5]
     return (
         [
-            [d['RA'][k], d['DEC'][k], d['Z'][k].astype('f8'), 1.0 / done[d['ILSS'][k]]]
+            [d['RA'][k], d['DEC'][k], d['Z'][k].astype('f8'), 1.0 / have[d['ILSS'][k]]]
             for k in (up(d), ~up(d))
         ],
         [weigh(r['RA'][k], r['DEC'][k]).astype('f8') for k in (up(r), ~up(r))],
@@ -422,7 +433,9 @@ def sdss(folder):
 
 
 def flatten(g, place, z0, z1, ns=32):
-    """weights that give every patch of the sky (1.8 degrees for ns = 32) the number of galaxies it should have between z0 and z1, so that no pattern on the sky is left, neither a flaw nor a real one"""
+    """weights that give every patch of the sky (1.8 degrees for ns = 32) the number of galaxies it should have between z0 and z1, so that no pattern on the sky is left, neither a flaw nor a real one. place: the number expected in each pixel, on any scale.
+    Until version 1.1 of the catalogs it was the weight of the pixel alone. That is wrong where a part of the sky has its own density with distance, as a tenth of BOSS's north does (early.py)
+    """
     f = hp.nest2ring(ns, hp.ring2nest(NS, np.arange(NPIX)) // (NS // ns) ** 2)
     half = halves()
     px = hp.ang2pix(ns, g[0], g[1], lonlat=True)
@@ -450,7 +463,19 @@ def load(name, cap, folder, margin=80.0, step=0.3):
     d0, d1 = max(d0, r0.max()), min(d1, r1.min())
     G, W, n, m = [], [], 0, 0
     if FLAT:
-        S = [dict(s, g=flatten(s['g'].astype('f8'), s['place'].astype('f8'), z0, z1, FLAT)) for s in S]
+        S = [
+            dict(
+                s,
+                g=flatten(
+                    s['g'].astype('f8'),
+                    s['place'].astype('f8') * (s['dens'] * shells((z0, z1))).sum(1)[s['region']],
+                    z0,
+                    z1,
+                    FLAT,
+                ),
+            )
+            for s in S
+        ]
     for s, a, b in zip(S, r0, r1):
         g = s['g']
         d = dist(g[2])

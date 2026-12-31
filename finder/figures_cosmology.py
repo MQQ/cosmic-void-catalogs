@@ -1,6 +1,6 @@
 """The figures of the cosmology tests, from the numbers of growth.py, cosmology.py, cross.py and supervoids.py.
 
-RULER=r00 python figures_cosmology.py data/cosmology-v1.1 docs/figures"""
+RULER=r00 python figures_cosmology.py data/cosmology-v1.2 docs/figures"""
 
 import sys
 import numpy as np

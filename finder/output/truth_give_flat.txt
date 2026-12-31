@@ -6,12 +6,12 @@ BGS_NGC_large.fits         1251 voids,    673 clear,    465 of these truly empty
 BGS_NGC_small.fits         4855 voids,   2785 clear,   1422 of these truly empty by the sum of their chances (0.511),   463 with a chance above 0.9
 BGS_SGC_large.fits          513 voids,    204 clear,    137 of these truly empty by the sum of their chances (0.671),    37 with a chance above 0.9
 BGS_SGC_small.fits         1938 voids,    818 clear,    388 of these truly empty by the sum of their chances (0.474),    98 with a chance above 0.9
-BOSS1_NGC_large.fits       3187 voids,   2939 clear,   2112 of these truly empty by the sum of their chances (0.719),   946 with a chance above 0.9
-BOSS1_NGC_small.fits      12410 voids,  11538 clear,   6263 of these truly empty by the sum of their chances (0.543),  2143 with a chance above 0.9
+BOSS1_NGC_large.fits       3203 voids,   2954 clear,   2111 of these truly empty by the sum of their chances (0.715),   940 with a chance above 0.9
+BOSS1_NGC_small.fits      12427 voids,  11551 clear,   6248 of these truly empty by the sum of their chances (0.541),  2137 with a chance above 0.9
 BOSS1_SGC_large.fits       1091 voids,    933 clear,    672 of these truly empty by the sum of their chances (0.720),   327 with a chance above 0.9
 BOSS1_SGC_small.fits       4303 voids,   3782 clear,   2046 of these truly empty by the sum of their chances (0.541),   782 with a chance above 0.9
-BOSS2_NGC_large.fits       3262 voids,   3024 clear,   1774 of these truly empty by the sum of their chances (0.586),   401 with a chance above 0.9
-BOSS2_NGC_small.fits      12653 voids,  11771 clear,   5856 of these truly empty by the sum of their chances (0.498),  1200 with a chance above 0.9
+BOSS2_NGC_large.fits       3262 voids,   3022 clear,   1770 of these truly empty by the sum of their chances (0.586),   403 with a chance above 0.9
+BOSS2_NGC_small.fits      12646 voids,  11758 clear,   5850 of these truly empty by the sum of their chances (0.498),  1207 with a chance above 0.9
 BOSS2_SGC_large.fits       1115 voids,    983 clear,    594 of these truly empty by the sum of their chances (0.604),   149 with a chance above 0.9
 BOSS2_SGC_small.fits       4405 voids,   3906 clear,   1979 of these truly empty by the sum of their chances (0.507),   463 with a chance above 0.9
 LRG+ELG_NGC_large.fits     8415 voids,   6273 clear,   3839 of these truly empty by the sum of their chances (0.612),  1042 with a chance above 0.9
@@ -26,7 +26,7 @@ LRG2_NGC_large.fits        3265 voids,   2255 clear,   1545 of these truly empty
 LRG2_NGC_small.fits       12863 voids,   9476 clear,   4762 of these truly empty by the sum of their chances (0.503),  1438 with a chance above 0.9
 LRG2_SGC_large.fits        1987 voids,   1190 clear,    754 of these truly empty by the sum of their chances (0.634),   199 with a chance above 0.9
 LRG2_SGC_small.fits        7445 voids,   4869 clear,   2289 of these truly empty by the sum of their chances (0.470),   451 with a chance above 0.9
-SDSS_NGC_large.fits         572 voids,    542 clear,    346 of these truly empty by the sum of their chances (0.638),   199 with a chance above 0.9
-SDSS_NGC_small.fits        2239 voids,   2114 clear,    874 of these truly empty by the sum of their chances (0.413),   475 with a chance above 0.9
+SDSS_NGC_large.fits         576 voids,    548 clear,    369 of these truly empty by the sum of their chances (0.673),   228 with a chance above 0.9
+SDSS_NGC_small.fits        2239 voids,   2113 clear,    924 of these truly empty by the sum of their chances (0.437),   534 with a chance above 0.9
 SDSS_SGC_large.fits           3 voids,      0 clear,      0 of these truly empty by the sum of their chances (nan),     0 with a chance above 0.9
 SDSS_SGC_small.fits          23 voids,      0 clear,      0 of these truly empty by the sum of their chances (nan),     0 with a chance above 0.9

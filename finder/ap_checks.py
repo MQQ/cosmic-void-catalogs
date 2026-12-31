@@ -72,6 +72,8 @@ def small(folder):
     out = surveys.source(folder)
     assert out != folder
     for k in ('SDSS', 'BGS20', 'BGS', 'BOSS', 'LRG', 'ELG'):
+        if k not in os.environ.get('ONLY', k).split(','):
+            continue
         if k == 'BOSS':
             surveys.save(out, k, *surveys.boss(folder))
             continue

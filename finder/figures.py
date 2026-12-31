@@ -1,8 +1,8 @@
 """The figures of the catalogs and their statistics.
 
 python figures.py slab /data                              on the machine: the galaxies near the plane of the celestial equator -> /data/slab.npz
-python figures.py draw data/v1.1 data/statistics-v1.1 finder/output/truth_learn.txt docs/figures
-                                                          from the lists of version 1.1, slab.npz, results.npz (results.py) and compare.npz (compare.py)
+python figures.py draw data/v1.2 data/statistics-v1.2 finder/output/truth_learn.txt docs/figures
+                                                          from the lists of version 1.2, slab.npz, results.npz (results.py) and compare.npz (compare.py)
 """
 
 import re

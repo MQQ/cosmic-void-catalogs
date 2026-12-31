@@ -14,7 +14,7 @@ Each explains itself in its first lines, and says how to run it.
 | `voids.py` | The finder. A grid suggests where to look, then every centre slides to the exact low point, summed over the galaxies themselves |
 | `outline.py` | The part of space a survey has seen, and how much of a sphere around a void lies inside it |
 | `surveys.py` | Reads SDSS main, BOSS DR12 and DESI DR1, makes the smooth map of the expected density, and cuts them into slices of redshift |
-| `mocks.py` | Fetches the official mocks and writes them in the same form as the real surveys. Also makes surveys without structure (`noise`), the stand-ins for BOSS and SDSS, and mocks with one thing changed |
+| `mocks.py` | Fetches the official mocks and writes them in the same form as the real surveys. Also makes surveys without structure (`noise`), the stand-ins for BOSS and SDSS, and mocks with one thing changed. `-early` gives our own mocks of BOSS the region that was observed first |
 | `catalog.py` | Runs our finder or VIDE 2.0 on one slice, and measures every void in the same way |
 | `stats.py` | Stacks the galaxies around the voids of one list, by size of the void, distance and angle |
 | `job.py`, `pilot.py`, `turns.py` | All lists of one survey or mock, many mocks at once on a large machine, and programs that take turns for its memory |
@@ -75,21 +75,21 @@ Each explains itself in its first lines, and says how to run it.
 | `test_sky.py` | Do DESI's red and emission-line galaxies agree on the sky as they should? |
 | `test_errors.py` | Do our own mocks scatter on the real maps of the CMB as much as the errors of the lensing and the cooling say? |
 | `test_revolver.py` | How much do our voids differ from those of REVOLVER as published? |
-| `selection.py` | Are the galaxies of our own mocks selected like the real ones: their number at each redshift, their clustering in the near, middle and far part of each sample, and the galaxies lost to fibres? (30 December 2026) |
+| `selection.py` | Are the galaxies of our own mocks selected like the real ones: their number at each redshift, their clustering in the near, middle and far part of each sample, and the galaxies lost to fibres? (30 December 2026.) `twice`: what SDSS's weights did wrong until version 1.1 |
 | `lost.py` | What do BOSS's lost galaxies change in the growth, the stretch and the chance? (30 December 2026, after the final reading) |
 | `test_plain.py` | Does a second finder, written from the paper's description alone, see the same voids? And how many voids exist only because our Gaussian ends at four smoothing lengths? (this and the next seven: 31 December 2026, after the final reading) |
 | `test_rules.py` | With REVOLVER's own rules, do our routines return REVOLVER's voids? |
 | `test_shift.py` | As `test_grid.py`, for samples that it does not have |
-| `early.py` | A fault in BOSS's flattened maps: how large it is, and what it does to growth, stretch and the chance |
+| `early.py` | A fault in BOSS's flattened maps until version 1.1, and a region that our own mocks lacked: how large both are, and what they do to growth, stretch and the chance. `growth.py` corrects for the region now |
 | `repeats.py` | How much of a survey's volume do the observers of our own mocks see more than once? |
 | `front.py` | Do DESI's voids at z = 0.8 to 1.1 have more galaxies in front of them than other places? |
-| `matter_grid.py` | How much of the expected lensing and cooling does the grid of the matter take away? |
+| `matter_grid.py` | How much of the expected lensing and cooling does the grid of the matter take away? `cross.py` puts it back now |
 | `cleaned.py` | Our own mocks use the halos of AbacusSummit as its halo finder left them. What changes with the cleaned ones, which its team recommends? |
 | `test_teachers.py` | Is the chance off in our own mocks because of the lost fibres, or because of the galaxies' places in their halos? |
 
 `test_truth.py`, `test_holes.py`, `test_edges.py`, `test_vide.py` and the first runs of `test_grid.py` use the simulated surveys of [benchmark/round3](../benchmark/round3/README.md). Start these five with `round3.py`, for example `python round3.py test_grid.py LRG2`:
 they need the module `mocks.py` of that folder, not the one with the same name here. The other tests use the real surveys and the
-official mocks. What all programs printed is in `output/`, and in `output/2026-12-28/` what the cosmology and the statistics printed on that day, before the final method. The catalogs were made on a machine with 192 cores.
+official mocks. What all programs printed is in `output/`, in `output/2026-12-29/` what they printed for version 1.1, with the final method but before the correction, and in `output/2026-12-28/` what the cosmology and the statistics printed on that day, before the final method. The catalogs were made on a machine with 192 cores.
 
 **From nothing to the results,** on a machine with the data disk at `/data`:
 
@@ -112,6 +112,7 @@ official mocks. What all programs printed is in `output/`, and in `output/2026-1
 
     FLAT=64 python job.py r00 12 /ram/w /data novide          # what observer 2 sees in phase 1, and the same for r01 to r14, r00-slow and the other changes, w001 and so on, ez, patchy, abacus and real
     FLAT=64 WHOLE=/ram/whole python job.py whole 3 /ram/w /data novide      # DESI's mocks as if its fibres could reach every galaxy (mocks.py whole makes them)
+    FLAT=64 python job.py r00-early 12 /ram/w /data novide    # the same for BOSS with the region that was observed first
     FLAT=64 python ap_checks.py map tall r00 12 LRG1 /ram/w /data           # stretched maps, as before
     python truth.py mark 0-9 /data/flat64      # then own r00, learn, recipes and give: the chance, learned in flat maps
     python growth.py forecast /data/flat64     # then test. cosmology.py bias
@@ -122,18 +123,18 @@ official mocks. What all programs printed is in `output/`, and in `output/2026-1
     python cross.py prepare /data              # then mocks, closed, recipes and desi: the lensing. mocks and closed with isw: the cooling. supervoids.py make for r00
     python cosmology.py results /data/flat64   # takes the growth from there and the lensing from /data
 
-**The catalogs, version 1.1,** come from both kinds of maps:
+**The catalogs, version 1.2,** come from both kinds of maps:
 
     AGAINST=r00 python results.py /data        # all statistics against our own mocks instead of DESI's mocks and the stand-ins, in /data/results_r00.npz
     python release.py real /data               # the main lists, then mocks, changed, check and sums
     FLAT=64 python release.py real /data       # the second set, from flat maps, in a folder flat/. The lists of the fast mocks have fewer columns
-    python catalog_numbers.py /data/v1.1/real /data/v1.1/flat/real    # the numbers for the documentation
+    python catalog_numbers.py /data/v1.2/real /data/v1.2/flat/real    # the numbers for the documentation
     python test_robust.py sets real 0 1 /data  # how many voids the two sets share
 
 Only after the freeze: the test set (`others.py read u`, `truth u` and `judge`, `nseries.py read` and `judge`, `truth.py fresh`, `cross.py fresh`), `others.py raise`, because one of its rules failed, and then `real` everywhere, also in `inside.py`.
-All of this happened once, on 29 December 2026, and is not to be repeated: the scripts are in [cloud/final](../cloud/final/README.md). With the real surveys came the checks on other versions of the lensing maps (`LENS=act-curl python cross.py mocks kappa` and `real kappa` for each, then `versions`), which should show nothing. Their rule is in [final-method.md](../docs/final-method.md).
+All of this happened once, on 29 December 2026: the scripts are in [cloud/final](../cloud/final/README.md). The test set is not to be read again. On 31 December three mistakes were repaired, and `real` ran once more everywhere, with the scripts in [cloud/v1.2](../cloud/v1.2/README.md). That was the last time. With the real surveys came the checks on other versions of the lensing maps (`LENS=act-curl python cross.py mocks kappa` and `real kappa` for each, then `versions`), which should show nothing. Their rule is in [final-method.md](../docs/final-method.md).
 
-Six settings in the environment bring back earlier versions, or change the map:
+Eight settings in the environment bring back earlier versions, or change the map:
 
 - `FLAT=64`: every patch of the sky of 0.9 degrees gets the number of galaxies that it should have. `job.py` and the others write to `/data/flat64`.
 - `RULER=c000`: what the voids are compared with until 28 December 2026: DESI's mocks, but for BOSS and DESI's galaxies above −20 the surveys of `universes.py`. The default is now `r00`.
@@ -142,6 +143,8 @@ Six settings in the environment bring back earlier versions, or change the map:
 - `ANSWERS=moved`: `growth.py` learns what a stretched map does from mocks whose galaxies were moved, as until the evening of 28 December 2026. That was wrong, as an appendix of the paper explains. The results are in `output/cosmology_moved.txt`. `ANSWERS=maps`:
   stretched maps, but DESI's mocks and `thin` for all samples. The default is `own`: stretched maps, made from the same surveys that are the ruler.
 - `LEVEL=fast`: `cross.py`, `parts.py` and `supervoids.py` subtract the mean of a CMB map at the voids of the fast mocks, as until 28 December 2026, and not at those of our own mocks.
+- `EARLY=no`: `growth.py` leaves out the correction for the region of BOSS that was observed first, as until version 1.1.
+- `GRID=no`: `cross.py` and `parts.py` leave the grid of the matter in the expected lensing and cooling, as until version 1.1.
 - `OM=0.27`: `surveys.py` and `job.py` make the map with this matter density, and write to `/data/om0.27`.
 
 ## What the tests showed
@@ -202,7 +205,7 @@ Six settings in the environment bring back earlier versions, or change the map:
   | BOSS (our own), 0.2 to 0.5 | 73% (63%) | 54% | 34% |
   | BOSS (our own), 0.5 to 0.75 | 58% (48%) | 49% | 33% |
 
-- **The chance** (`truth.py learn`) is a logistic regression on numbers that every void has: the galaxies within 10 to 45 Mpc/h against those expected, how many are expected, sizes in galaxy spacings, the
+- **The chance** (`truth.py learn`) is a logistic regression on numbers that every void has: the galaxies within 10 to 44 Mpc/h against those expected, how many are expected, sizes in galaxy spacings, the
   depth, and how much of the surroundings was seen. There is one model per sample and finder. Learned in some simulations and tested in others, it is off by 8 points at most for large voids, 2 for small and 9 for VIDE's. In the five simulations of the [test set](../docs/test-set.md) it was 9 at most.
 - **BOSS and SDSS have no mocks with known matter.** Their models, and that of DESI's galaxies above −20, come from our own mocks (`recipes.py`, set `r00`), whose galaxies cluster like the real ones. Learned from the other
   samples, the chance would be off by up to 11 points for BOSS's near half and 21 for its far one. Until version 1.0 SDSS's model came from a stand-in cut out of DESI's simulated galaxies, and was 9 points too high.
@@ -210,13 +213,13 @@ Six settings in the environment bring back earlier versions, or change the map:
 - **What if the galaxies sit in their halos in another way?** (`truth.py recipes`, `truth_recipes.txt`) In our surveys with 14 other recipes the total of the chance is off by up to 5 points, and single tenths of the scale by up to 14.
   An earlier test with fewer recipes (`truth_recipe.txt`) had shown that the first chances of BOSS and of DESI's galaxies above −20, learned in mocks that cluster 8% to 12% too little, were too high.
 - **Two surveys see the same voids** (`pairs.py`, `pairs.txt`, `pairs_where.txt`): BOSS and DESI's red galaxies find 29% to 30% of each other's voids, the mocks predict 27%, and chance gives 2%. SDSS and DESI's faint
-  galaxies find 55% and 63% (mocks 53% and 51%, chance under 1%). DESI's red and
+  galaxies find 57% and 63% (mocks 53% and 51%, chance under 1%). DESI's red and
   emission-line galaxies find 13% to 14% of each other's, less than the mocks' 14% to 16%.
 - **Why less than the mocks?** (`fields.txt`, `test_sky.txt`) Mostly because the mocks' galaxies cluster too strongly at z = 0.8 to 1.1. The real red ones cluster 5% less, the emission-line ones 4%, and the
   product of the two real maps is 8% lower: 5% from the clustering, 3% an extra disagreement.
   `pairs.py` has three controls. `weak` moves 4% of the mocks' galaxies to random places: the voids found again fall from 15.8% and 14.3% to 14.4% and 13.1% (real: 13.6% and 12.5%). `flat` takes every pattern off the sky, in the
   real survey and the mocks: 14.5% and 13.0% against 16.0% and 14.4%. `imaged` gives the mocks DESI's weights against uneven imaging, fitted to the mocks themselves: no change. The cause of the extra 3% is only partly known.
-- **The statistics** (`results.py`, `statistics.txt`): for large voids 8 of 134 tests give a probability below 1%, for small ones 25 of 124 and for VIDE's 7 of 107, not counting the emptiness itself. From z = 0.1 on, our voids have
+- **The statistics** (`results.py`, `statistics.txt`): for large voids 8 of 134 tests give a probability below 1%, for small ones 26 of 124 and for VIDE's 7 of 107, not counting the emptiness itself. From z = 0.1 on, our voids have
   more galaxies near their centres than the mocks', the large ones by 2% to 13%, the small ones by 1% to 11%. VIDE's don't, except at z = 0.8 to 1.1.
 - **The 2017 catalog** (`catalog_2017.py`, `catalog_2017.txt`): 46% of its 1,165 voids clear of the edges are truly empty.
 

@@ -1,5 +1,5 @@
 2704 files
-SDSS     large real        1 lists, voids      555 +-     0, clear      522 +-     0, mean chance 0.654
+SDSS     large real        1 lists, voids      553 +-     0, clear      522 +-     0, mean chance 0.691
 SDSS     large abacus     25 lists, voids      285 +-    18, clear      137 +-    10, mean chance 0.598
 SDSS     large noise      10 lists, voids     1201 +-    16, clear     1109 +-    18, mean chance 0.001
 SDSS     large r00        60 lists, voids      540 +-    26, clear      503 +-    23, mean chance 0.707
@@ -17,7 +17,7 @@ SDSS     large r11        12 lists, voids      539 +-    23, clear      503 +-  
 SDSS     large r12        12 lists, voids      544 +-    21, clear      507 +-    18, mean chance 0.708
 SDSS     large r13        12 lists, voids      545 +-    23, clear      508 +-    22, mean chance 0.703
 SDSS     large r14        12 lists, voids      545 +-    23, clear      509 +-    22, mean chance 0.704
-SDSS     small real        1 lists, voids     2204 +-     0, clear     2073 +-     0, mean chance 0.411
+SDSS     small real        1 lists, voids     2210 +-     0, clear     2073 +-     0, mean chance 0.440
 SDSS     small abacus     25 lists, voids     1110 +-    37, clear      578 +-    26, mean chance 0.355
 SDSS     small noise      10 lists, voids     5422 +-    41, clear     4978 +-    34, mean chance 0.000
 SDSS     small r00        60 lists, voids     2232 +-    77, clear     2082 +-    74, mean chance 0.435
@@ -35,7 +35,7 @@ SDSS     small r11        12 lists, voids     2223 +-    74, clear     2075 +-  
 SDSS     small r12        12 lists, voids     2259 +-    67, clear     2106 +-    65, mean chance 0.438
 SDSS     small r13        12 lists, voids     2232 +-    68, clear     2082 +-    62, mean chance 0.434
 SDSS     small r14        12 lists, voids     2233 +-    69, clear     2084 +-    64, mean chance 0.434
-SDSS     vide  real        1 lists, voids      650 +-     0, clear      242 +-     0, mean chance 0.221
+SDSS     vide  real        1 lists, voids      650 +-     0, clear      242 +-     0, mean chance 0.228
 SDSS     vide  abacus     25 lists, voids      508 +-    20, clear       13 +-     5, mean chance 0.069
 SDSS     vide  noise      10 lists, voids     2341 +-    24, clear     1365 +-    18, mean chance 0.002
 SDSS     vide  r00        60 lists, voids      623 +-    25, clear      215 +-    16, mean chance 0.257

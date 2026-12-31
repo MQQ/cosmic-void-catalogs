@@ -1,6 +1,6 @@
 """The machine-readable table of the paper (paper/tab3.txt, after the number of the paper's table of the columns): the large voids of the real surveys that are clear of the edges, in the format of the AAS journals (https://journals.aas.org/mrt-standards/).
 
-    python paper_table.py data/v1.1/real/large.fits paper/tab3.txt
+    python paper_table.py data/v1.2/real/large.fits paper/tab3.txt
 
 The title comes from voids.tex in the folder of the new file. The paper's table of the columns says in print what each one is. The file is read back with astropy and compared with the list, column by column.
 """

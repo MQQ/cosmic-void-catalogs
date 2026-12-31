@@ -1,6 +1,6 @@
 # The final method
 
-Written on 29 December 2026, before the real surveys were read with it. It says how the numbers of the paper on growth, geometry, lensing and gravity will be made, and what changes compared with the results of 28 December, which are the first version in the paper. After the freeze (git tag `method-final`) nothing here changes any more. The test of the method is in [test-set.md](test-set.md).
+Written on 29 December 2026, before the real surveys were read with it. It says how the numbers of the paper on growth, geometry, lensing and gravity will be made, and what changes compared with the results of 28 December, which are the first version in the paper. After the freeze (git tag `method-final`) nothing here changes any more, but for the repair of four mistakes on 31 December ([The correction](#the-correction-of-31-december-2026)). The test of the method is in [test-set.md](test-set.md).
 
 **What we knew when we wrote this:** the results of 28 December, the two failed checks of the geometry, and the first two answers about false patterns on the sky (`finder/patterns.py`). So this is not a blind analysis.
 What we can promise: the changes were decided for reasons that don't depend on what they do to the results, no result from the real surveys was read with them before, and both sets of results will be in the paper.
@@ -115,6 +115,49 @@ If one of them fails, we look for the reason before the freeze, and write here w
    **Done,** 15:55 UTC. All samples together: growth 1.02 ± 0.06 times the standard model's, stretch +0.7% ± 1.5%, lensing 0.84 ± 0.08, cooling 0.5 ± 0.9, gravity 0.84 (0.75 to 0.94), supervoids 1.3 ± 0.8. The rule for the seven lensing maps that should show nothing is met
 4. The two checks of the geometry (other maps, and across the sky) are repeated with the final method, by their old rules. **Done,** 16:00 UTC. The first passed: in maps for a matter density of 0.27 and 0.37 the average stretch moves by −0.2% ± 0.4% and +0.3% ± 0.3% (allowed: 0.65%). The second failed again: voids look 1.7% ± 0.7% longer from east to west than from north to south, 2.4 sigma. Between the two diagonals it is 0.2% ± 0.7%
 
+## The correction of 31 December 2026
+
+Written before the real surveys were read again. After the final reading every program was read once more, and four mistakes came out. Two of them are described in the sections that follow. I decided to repair them and to read the real surveys once more with the same method.
+The method itself stays frozen: the finder, the samples, the voids that count, the 34 numbers, the weights and how they are made, the parts of the errors, the lensing maps, the checks and their rules. The test set stays closed. What it added to the errors (0.030 for the growth, 0.0074 for the stretch) stays as it was found.
+
+| What was wrong | What is changed | What it touches |
+|---|---|---|
+| `surveys.flatten` forgot that a tenth of BOSS's northern sky has its own density with redshift | It uses that density. BOSS's northern flat maps are made and searched again, those of the real survey and of all 2,048 fast mocks | Growth and stretch of BOSS |
+| Our own mocks of BOSS lack this region | Made a second time with it (set `r00-early`, 40 mocks). The difference is added to what we expect, in the same way as the one for DESI's lost fibres | Growth and stretch of BOSS |
+| The matter of the simulated lensing maps lies on a grid of 5 Mpc/h, which weakens what we expect | The expected lensing and cooling are divided by the loss, worked out for the waves that each sample shows (`cross.grid`) | Lensing, cooling, gravity |
+| SDSS's weights made up twice for galaxies lost to fibres | They do it once | The voids of SDSS, 1% of the weight in the growth |
+| The columns named 15 and 45 hold spheres of 16 and 44 Mpc/h | They have their right names | Names only |
+
+**What we knew when we decided this:** the results of the first final reading, and from simulations in which direction each repair moves them. BOSS's growth goes up by 1% to 2% and its stretch by 0.4 to 1.2 points, the lensing goes down by 1.5%. No number of the repairs comes from what they do to the real results, and none can be tuned: each has one right answer.
+So this is a correction, not a new analysis. The paper gives both sets of values.
+
+**What is not repaired, only described:** BOSS's lost galaxies (the frozen method says that nothing is corrected for them), SDSS's error bars, the halos of our own mocks. The [sections](#boss-and-its-lost-galaxies) on them say what they would change.
+
+**The region in our mocks is not quite the real one.** A mock can only lose galaxies there, and its number at redshifts above 0.43 cannot rise as in the real survey (by 7% to 15%). So the region gets the right form of the curve, but 14% fewer galaxies in all. The flat maps give every patch its right number anyway, so only the noise there is a little larger.
+
+**The order:** the programs are changed and tested on simulations. A rehearsal with one of our own mocks in the place of the real survey must give growth 1, stretch 0, and lensing 0 within the errors. Then they are frozen (tag `method-final-corrected`, [frozen-3.sha](../cloud/v1.2/frozen-3.sha)), and the real surveys are read once. The five samples and the supervoids that no repair touches must come out as before.
+
+**Before the freeze** (31 December 2026, 10:17 UTC):
+
+- The tests with changed simulations, with the ten known universes and with the simulated lensing give the same answers as in the first final run, within a fifth of their errors.
+- The region that was observed first changes what we expect for the growth by +0.005 ± 0.004 and for the stretch by −0.5% ± 0.1% in BOSS1, and by −0.006 ± 0.004 and 0.0% ± 0.1% in BOSS2.
+- The rehearsal passed. One of our own mocks in the place of the real survey gives a growth of 1.015 ± 0.055, a stretch of −0.3% ± 1.5%, a lensing of 0.08 ± 0.08, and a cooling of 0.4 ± 0.9 by all voids and by supervoids. The last three must be zero, because the mock has no part in the real CMB.
+
+**The reading** (31 December 2026, 10:18 to 10:44 UTC). The real surveys were read once with the repaired programs:
+
+| | 29 December | 31 December |
+|---|---|---|
+| Growth, all / DESI / BOSS | 1.018 / 0.996 / 1.079 (± 0.055 / 0.059 / 0.079) | 1.025 / 0.996 / 1.102 (± 0.055 / 0.059 / 0.078) |
+| Stretch, all / DESI / BOSS | +0.65% / −0.73% / +3.37% (± 1.51% / 1.66% / 2.40%) | +0.80% / −0.73% / +4.12% (± 1.51% / 1.66% / 2.40%) |
+| Lensing, all / DESI / BOSS | 0.839 / 0.920 / 0.732 (± 0.076 / 0.099 / 0.103) | 0.823 / 0.905 / 0.720 (± 0.075 / 0.098 / 0.101) |
+| Gravity, all / DESI / BOSS | 0.84 / 0.94 / 0.70 | 0.81 / 0.93 / 0.67 |
+| Cooling, all voids | 0.53 ± 0.85 | 0.51 ± 0.85 |
+| Cooling, supervoids | 1.34 ± 0.78 | 1.34 ± 0.78 |
+
+- **What no repair touches came out the same:** the growth and the stretch of all five samples of DESI, and the supervoids, to the last digit.
+- **The rest moved as the simulations had said:** they had expected 1.10 and +4.3% for BOSS's growth and stretch, and 0.825 for the lensing of all voids.
+- **The checks give the same verdicts.** The seven lensing maps that should show nothing show nothing (1.3 sigma at most). In maps for a matter density of 0.27 and 0.37 the average stretch moves by −0.2% ± 0.4% and +0.4% ± 0.3% (allowed: 0.65%). The check across the sky fails again: voids look 1.7% ± 0.7% longer from east to west than from north to south, 2.3 sigma. Between the two diagonals it is 0.2% ± 0.7%.
+
 ## BOSS and its lost galaxies
 
 Added on 30 December 2026, after the final reading: our own mocks lose no galaxies to fibres. Two fibres of BOSS can't be closer than 62 arcseconds, so BOSS lost 4% of its galaxies in this way (2% below z = 0.45, 5% to 6% at 0.45 to 0.6) and 1.3% to failed redshifts. Its catalog gives their weight to a neighbour. For DESI we correct what the fibres do. For BOSS we did not.
@@ -132,7 +175,7 @@ The same day we checked how the galaxies of our mocks are selected (`finder/sele
 
 ## BOSS and the part of the sky that was observed first
 
-Added on 31 December 2026, after the final reading. A tenth of BOSS's northern sky was observed first, by other rules for the nearer galaxies, and has fewer of them below z = 0.43. `surveys.py` gives this region its own curve of the density with redshift. But the step that flattens the maps (`surveys.flatten`) leaves that curve out. So the flattened maps, from which growth and geometry come, have the wrong number of galaxies there:
+Added on 31 December 2026, after the final reading of 29 December, and repaired the same day ([The correction](#the-correction-of-31-december-2026)). This section describes the results of 29 December. A tenth of BOSS's northern sky was observed first, by other rules for the nearer galaxies, and has fewer of them below z = 0.43. `surveys.py` gives this region its own curve of the density with redshift. But the step that flattens the maps (`surveys.flatten`) leaves that curve out. So the flattened maps, from which growth and geometry come, have the wrong number of galaxies there:
 
 | Galaxies over the expected number, in this region against the rest | BOSS1 | BOSS2 |
 |---|---|---|
@@ -152,21 +195,21 @@ All other samples have one curve for the whole sky. Our own mocks of BOSS don't 
 
 The second line of each sample is what the results miss. In `BOSS1` half of the stretch is still missing when the flattening is right, because the ruler doesn't have the region.
 
-So BOSS's growth is probably 1% to 2% higher than what we give, and its stretch 0.4 to 1.2 points: 1.10 instead of 1.08, and +4.3% instead of +3.4%. With the lost galaxies of the section above it would be about 1.12 and +4.0%. The averages of all samples change by less than 0.01 in the growth and by 0.2 to 0.3 points in the stretch. **We did not change the results,** because they had been read. The paper says so.
+So BOSS's growth was 1% to 2% too low on 29 December, and its stretch 0.4 to 1.2 points. We expected 1.10 instead of 1.08 and +4.3% instead of +3.4%, and the repaired programs give 1.10 and +4.1%. With the lost galaxies of the section above it would be about 1.12 and +3.9%. The averages of all samples changed by 0.007 in the growth and by 0.15 points in the stretch.
+
+The repaired maps have 0.99 times the expected number of galaxies in this region, in both samples.
 
 The chance of being truly empty comes from mocks without this region, too. In four mocks that have it, the chance of `BOSS1`'s large voids there is right (0.66, and 0.65 ± 0.02 are truly empty). That of the small ones is 4 points too low.
 
 ## The grid of the matter
 
-Added on 31 December 2026, after the final reading. The matter of the simulations lies on a grid of 5 Mpc/h. That blurs the lensing maps that we make from it, so we expect too little: 1.0% in `LRG+ELG` to 3.1% in `BGS`, and more in the two dense samples, which hardly count (`finder/matter_grid.py`, [output](../finder/output/matter_grid.txt)). Without this the lensing would be 0.825 instead of 0.839 for all voids, 0.905 instead of 0.920 for DESI and 0.719 instead of 0.732 for BOSS. The gravity would be lower by the same part, and the cooling by 1%. That is a fifth of the error at most.
+Added on 31 December 2026, after the final reading of 29 December, and repaired the same day ([The correction](#the-correction-of-31-december-2026)). The matter of the simulations lies on a grid of 5 Mpc/h. That blurs the lensing maps that we make from it, so we expect too little: 1.0% in `LRG+ELG` to 3.1% in `BGS`, and more in the two dense samples, which hardly count (`finder/matter_grid.py`, [output](../finder/output/matter_grid.txt)). On 29 December this made the lensing too high: we estimated 0.825 instead of 0.839 for all voids, 0.905 instead of 0.920 for DESI and 0.719 instead of 0.732 for BOSS. The corrected reading gives 0.823, 0.905 and 0.720. The gravity is lower by the same part, and the cooling by 1%. That is a fifth of the error at most.
 
-The edges of the real lensing maps, which the expected signal doesn't know, work the other way. In the maps of one simulation they take away 0.7% of the lensing around the voids of our own mocks, and nothing around those of DESI's.
-
-**We did not change the results.** The paper says so.
+The edges of the real lensing maps, which the expected signal doesn't know, work the other way. In the maps of one simulation they take away 0.7% of the lensing around the voids of our own mocks, and nothing around those of DESI's. This is not corrected.
 
 ## The error bars of SDSS
 
-Added on 31 December 2026, after the final reading. The error from chance is the scatter of the fast mocks. SDSS has none, so it got the scatter of a stand-in, cut out of DESI's mocks. That covers 62% of SDSS's sky, with only 29% of the volume in which voids are clear of the edges. Our own 40 mocks have the whole sky of SDSS. They scatter 0.70 ± 0.08 times as much in the growth, and 1.4 ± 0.2 times as much in the stretch. So the growth from SDSS is known better than we say (0.30 ± 0.12 instead of ± 0.16), and its stretch worse (± 5.7% instead of ± 4.2%).
+Added on 31 December 2026, after the final reading. The error from chance is the scatter of the fast mocks. SDSS has none, so it got the scatter of a stand-in, cut out of DESI's mocks. That covers 62% of SDSS's sky, with only 29% of the volume in which voids are clear of the edges. Our own 40 mocks have the whole sky of SDSS. They scatter 0.70 ± 0.08 times as much in the growth, and 1.4 ± 0.2 times as much in the stretch. So the growth from SDSS is known better than we say (0.29 ± 0.12 instead of ± 0.16), and its stretch worse (± 5.7% instead of ± 4.2%).
 
 SDSS has 1% of the weight in the average growth and 8% in the average stretch. With the scatter of our own mocks these averages would move by less than 0.005 and 0.1 points. **We did not change the results.** The paper says which mocks the error bars come from.
 

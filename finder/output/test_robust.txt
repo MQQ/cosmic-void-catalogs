@@ -1,13 +1,13 @@
 === robust_SDSS
 --- SDSS NGC
-matter density 0.29                large:    522 voids clear, now    520 | found again within half a smoothing length 0.996, within a tenth 0.992 | the emptiest tenth 1.000 | typical move 0.02 Mpc/h | r_half changes by 0.4% (scatter), -0.1% on average | depth by 0.001
-matter density 0.29                small:   2073 voids clear, now   2077 | found again within half a smoothing length 0.991, within a tenth 0.989 | the emptiest tenth 1.000 | typical move 0.01 Mpc/h | r_half changes by 0.3% (scatter), 0.0% on average | depth by 0.001
-matter density 0.34                large:    522 voids clear, now    519 | found again within half a smoothing length 0.994, within a tenth 0.994 | the emptiest tenth 1.000 | typical move 0.02 Mpc/h | r_half changes by 0.4% (scatter), 0.1% on average | depth by 0.001
-matter density 0.34                small:   2073 voids clear, now   2077 | found again within half a smoothing length 0.993, within a tenth 0.990 | the emptiest tenth 0.990 | typical move 0.01 Mpc/h | r_half changes by 0.3% (scatter), -0.0% on average | depth by 0.001
-no weights at all                  large:    522 voids clear, now    520 | found again within half a smoothing length 0.987, within a tenth 0.920 | the emptiest tenth 0.943 | typical move 0.17 Mpc/h | r_half changes by 0.9% (scatter), 0.2% on average | depth by 0.006
-no weights at all                  small:   2073 voids clear, now   2069 | found again within half a smoothing length 0.984, within a tenth 0.956 | the emptiest tenth 0.986 | typical move 0.08 Mpc/h | r_half changes by 0.9% (scatter), 0.2% on average | depth by 0.004
-a tenth of the galaxies left out   large:    522 voids clear, now    461 | found again within half a smoothing length 0.799, within a tenth 0.303 | the emptiest tenth 0.774 | typical move 0.73 Mpc/h | r_half changes by 1.9% (scatter), -0.6% on average | depth by 0.018
-a tenth of the galaxies left out   small:   2073 voids clear, now   1909 | found again within half a smoothing length 0.748, within a tenth 0.353 | the emptiest tenth 0.726 | typical move 0.37 Mpc/h | r_half changes by 2.1% (scatter), -0.1% on average | depth by 0.019
+matter density 0.29                large:    522 voids clear, now    523 | found again within half a smoothing length 0.998, within a tenth 0.998 | the emptiest tenth 1.000 | typical move 0.02 Mpc/h | r_half changes by 0.4% (scatter), -0.1% on average | depth by 0.001
+matter density 0.29                small:   2073 voids clear, now   2077 | found again within half a smoothing length 0.992, within a tenth 0.990 | the emptiest tenth 0.990 | typical move 0.01 Mpc/h | r_half changes by 0.3% (scatter), 0.0% on average | depth by 0.001
+matter density 0.34                large:    522 voids clear, now    524 | found again within half a smoothing length 0.998, within a tenth 0.998 | the emptiest tenth 1.000 | typical move 0.02 Mpc/h | r_half changes by 0.3% (scatter), 0.1% on average | depth by 0.001
+matter density 0.34                small:   2073 voids clear, now   2068 | found again within half a smoothing length 0.992, within a tenth 0.989 | the emptiest tenth 0.986 | typical move 0.01 Mpc/h | r_half changes by 0.3% (scatter), -0.0% on average | depth by 0.001
+no weights at all                  large:    522 voids clear, now    520 | found again within half a smoothing length 0.989, within a tenth 0.969 | the emptiest tenth 0.981 | typical move 0.08 Mpc/h | r_half changes by 0.5% (scatter), 0.1% on average | depth by 0.004
+no weights at all                  small:   2073 voids clear, now   2069 | found again within half a smoothing length 0.990, within a tenth 0.984 | the emptiest tenth 0.990 | typical move 0.03 Mpc/h | r_half changes by 0.5% (scatter), 0.1% on average | depth by 0.002
+a tenth of the galaxies left out   large:    522 voids clear, now    466 | found again within half a smoothing length 0.805, within a tenth 0.299 | the emptiest tenth 0.792 | typical move 0.72 Mpc/h | r_half changes by 1.8% (scatter), -0.5% on average | depth by 0.018
+a tenth of the galaxies left out   small:   2073 voids clear, now   1921 | found again within half a smoothing length 0.756, within a tenth 0.353 | the emptiest tenth 0.716 | typical move 0.37 Mpc/h | r_half changes by 2.1% (scatter), -0.1% on average | depth by 0.020
 
 === robust_BGS20
 --- BGS20 SGC

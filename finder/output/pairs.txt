@@ -3,8 +3,8 @@
   voids of FAINT again      real    0.630   mocks    0.509 +- 0.061   by chance 0.004
   voids of FAINT again_big  real    0.652   mocks    0.602 +- 0.099   by chance 0.007
   voids of FAINT own        real    0.523   mocks    0.651 +- 0.032
-  voids of FAINT other      real    0.492   mocks    0.605 +- 0.048
-  voids of FAINT other_big  real    0.345   mocks    0.403 +- 0.058
+  voids of FAINT other      real    0.495   mocks    0.605 +- 0.048
+  voids of FAINT other_big  real    0.346   mocks    0.403 +- 0.058
   voids of FAINT empty            mocks 0.747 (10)
   voids of FAINT empty_again      mocks 0.862 (10)
   voids of FAINT empty_alone      mocks 0.631 (10)
@@ -12,11 +12,11 @@
   voids of FAINT empty_big_again  mocks 0.970 (10)
   voids of FAINT empty_big_alone  mocks 0.919 (10)
   voids of SDSS voids      real   56.000   mocks   51.500 +- 7.397
-  voids of SDSS again      real    0.554   mocks    0.535 +- 0.072   by chance 0.009
-  voids of SDSS again_big  real    0.536   mocks    0.593 +- 0.100   by chance 0.014
-  voids of SDSS own        real    0.528   mocks    0.566 +- 0.049
-  voids of SDSS other      real    0.578   mocks    0.635 +- 0.041
-  voids of SDSS other_big  real    0.417   mocks    0.470 +- 0.038
+  voids of SDSS again      real    0.571   mocks    0.535 +- 0.072   by chance 0.009
+  voids of SDSS again_big  real    0.571   mocks    0.593 +- 0.100   by chance 0.014
+  voids of SDSS own        real    0.525   mocks    0.566 +- 0.049
+  voids of SDSS other      real    0.573   mocks    0.635 +- 0.041
+  voids of SDSS other_big  real    0.416   mocks    0.470 +- 0.038
   voids of SDSS empty            mocks 0.757 (10)
   voids of SDSS empty_again      mocks 0.844 (10)
   voids of SDSS empty_alone      mocks 0.665 (10)

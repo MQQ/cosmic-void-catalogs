@@ -707,6 +707,7 @@ def like_boss(folder, i, variant=''):
 # An AbacusSummit mock with one thing changed, to see how the voids answer: abacus-slow, thin-tall and so on.
 # v: the galaxies' own motions times this. om: seen in a flat universe with this matter density. eps: a map stretched along the line of sight by 1 + eps against across, so F_AP = D_M / D_H is 1 + eps times that of the
 # assumed cosmology. wide: a map stretched the same way in all directions. hot: an extra random motion of every galaxy in km/s. weak: this share of the galaxies gets each other's redshifts, so the clustering is weaker
+# early: for our own mocks of BOSS, with the part of the northern sky that was observed first, whose density changes with redshift in its own way (early.py)
 VARIANTS = {
     '-slow': dict(v=0.8),
     '-fast': dict(v=1.2),
@@ -719,6 +720,7 @@ VARIANTS = {
     '-low': dict(om=0.27),
     '-high': dict(om=0.37),
     '-hot': dict(hot=200.0),
+    '-early': dict(early=True),
 }
 PIVOT = {'ELG': 'LRG'}  # samples that share a map must be stretched about the same distance
 
@@ -822,6 +824,13 @@ def small(which, i, work, folder, only=None):
     if base[0] in 'rwud' and base[1:].isdigit():  # our own surveys (recipes.py)
         import recipes
 
+        if variant == '-early':
+            import early
+            import surveys
+
+            return save(
+                work, 'BOSS', *early.region(folder, i, base, not surveys.FLAT), reach=recipes.SEEN['BOSS']
+            )
         for k in only or recipes.SEEN:
             g, m, r = recipes.survey(base, i, folder, k, variant)
             save(work, k, weaken(which, i, g), m, r, reach=recipes.SEEN[k])

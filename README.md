@@ -17,7 +17,7 @@ One set of void catalogs from the three large public galaxy redshift surveys, th
 | get the files | The lists of the real surveys are attached to the [release](../../releases). All lists, with those of the simulated surveys, are on Zenodo (address to be added) |
 | find voids in your own galaxies | [example.py](example.py): it makes a small universe, finds its voids, and shows the two functions you need |
 | check or repeat the paper | [finder/README.md](finder/README.md): every program in the order in which it ran, and what it printed |
-| know what was fixed in advance | [docs/final-method.md](docs/final-method.md) and [docs/test-set.md](docs/test-set.md), both written before the final results. [cloud/final](cloud/final/README.md) has the scripts of the last day, in their order |
+| know what was fixed in advance | [docs/final-method.md](docs/final-method.md) and [docs/test-set.md](docs/test-set.md), both written before the final results, with later additions that carry their date. [cloud/final](cloud/final/README.md) has the scripts of the final run in their order, and [cloud/v1.2](cloud/v1.2/README.md) those of the correction two days later |
 | know why we use this finder | [benchmark/README.md](benchmark/README.md): several public finders on the same simulated galaxies. [prototype/README.md](prototype/README.md) is the first version of ours |
 
 ## Using the voids
@@ -38,12 +38,12 @@ Weight the voids by `p_empty` instead of cutting them. Use the voids of the simu
 
 | Test | Result | Standard model |
 |---|---|---|
-| Growth of structure, f sigma8 over that of the standard model | 1.02 ± 0.06 | 1 |
-| Geometry, F_AP = D_M / D_H over that of the standard model | 1.007 ± 0.015 | 1 |
-| Matter density from the geometry | 0.32 ± 0.04 | 0.315 |
-| Lensing of the CMB by the voids, over that in the simulations | 0.84 ± 0.08 | 1 |
-| Gravity: lensing over the motions of the galaxies | 0.84 (+0.10, −0.09) | 1 |
-| Cooling of the CMB by all voids | 0.53 ± 0.85 | 1 |
+| Growth of structure, f sigma8 over that of the standard model | 1.025 ± 0.055 | 1 |
+| Geometry, F_AP = D_M / D_H over that of the standard model | 1.008 ± 0.015 | 1 |
+| Matter density from the geometry | 0.33 ± 0.04 | 0.315 |
+| Lensing of the CMB by the voids, over that in the simulations | 0.82 ± 0.08 | 1 |
+| Gravity: lensing over the motions of the galaxies | 0.81 (+0.10, −0.09) | 1 |
+| Cooling of the CMB by all voids | 0.51 ± 0.85 | 1 |
 | Cooling of the CMB by supervoids | 1.3 ± 0.8 | 1 |
 
 ## Running the programs
@@ -53,7 +53,7 @@ pip install -r requirements.txt
 python example.py                                # 15 seconds, no data needed
 ```
 
-The full chain needs the public catalogs of the surveys, their simulated surveys, and the halos and the matter of the AbacusSummit simulations. It kept a machine with 192 cores busy for about 29 hours, most of them for the simulated surveys. `setup/` installs the other public finders.
+The full chain needs the public catalogs of the surveys, their simulated surveys, and the halos and the matter of the AbacusSummit simulations. It kept a machine with 192 cores busy for about 33 hours, most of them for the simulated surveys. `setup/` installs the other public finders.
 
 ## License and credits
 

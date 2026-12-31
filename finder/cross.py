@@ -18,12 +18,14 @@ our own simulated surveys, which spread over the sky like the real ones but have
 The lists are those of the maps as the surveys give them, not of the flat ones: flat maps have lost all that is larger than a degree, where most of the cooling comes from (its error would be 2.6 times as large), and a false pattern in
 a map of galaxies has nothing to do with the CMB (docs/final-method.md).
 Maps: lensing from Planck PR4 (arXiv:2206.07773) and ACT DR6 (arXiv:2304.05203), temperature from Planck 2018 (Commander). The lensing maps show a little more (ACT, 1%) or less (Planck, 1% to 2%) lensing than there is.
-How much comes from the teams' own simulations (normal) and goes into what we expect. NORMAL=no in the environment leaves it out, as in the results of 28 December 2026.
+How much comes from the teams' own simulations (normal) and goes into what we expect. NORMAL=no in the environment leaves it out, as in the results of 28 December 2026. The simulations' matter lies on a grid, which takes away 1% to 3% of the
+lensing we expect, and more from the two nearest samples (grid). GRID=no leaves this out, as until version 1.1 of the catalogs.
 """
 
 import os
 import sys
 import glob
+import functools
 import numpy as np
 import healpy as hp
 from astropy.table import Table
@@ -468,10 +470,38 @@ def prepare(folder):
     np.savez(folder + '/cross/expect.npz', **out)
 
 
-class Filter:
-    """one real map (or the map of a mock), read at the voids of one sample, kind and class"""
+FAR = {
+    'SDSS': 209,
+    'BGS20': 479,
+    'BGS': 785,
+    'BOSS1': 1007,
+    'BOSS2': 1578,
+    'LRG1': 1337,
+    'LRG2': 1749,
+    'LRG+ELG': 2213,
+}  # distance of the large voids of the real surveys, Mpc/h (harmonic mean)
 
-    def __init__(s, name, folder):
+
+@functools.lru_cache(None)
+def grid(n, h=5.0):
+    """how much stronger the lensing and the cooling around the voids of a sample are, at each multipole, than the maps of our simulations show them. The matter lies on a grid of h Mpc/h (matter.py): every particle counts for the nearest cell, and
+    skymaps.py interpolates between the cells, so that along each axis a wave k is weakened by sinc(k h / 2) cubed (here its mean over all directions). And own divides by the window of the pixels, although skymaps.py takes the matter at the middle of a
+    pixel and not its mean, which gives back a little. The real maps have lost nothing to this. Found on 31 December 2026 (matter_grid.py)
+    """
+    if os.environ.get('GRID') == 'no':
+        return np.ones(LMAX + 1)
+    v = np.random.default_rng(1).normal(size=(400, 3))
+    v /= np.linalg.norm(v, axis=1)[:, None]
+    k = (np.arange(LMAX + 1) + 0.5) / FAR[n]
+    return hp.pixwin(512, lmax=LMAX) / np.where(
+        k < 0.5, np.mean([np.prod(np.sinc(k[:, None] * u * h / 2 / np.pi) ** 3, 1) for u in v], 0), 1.0
+    )
+
+
+class Filter:
+    """one real map (or the map of a mock), read at the voids of one sample, kind and class. mine: for maps of our simulations, which show all of the lensing, but have lost the same to their grid as what we expect"""
+
+    def __init__(s, name, folder, mine=False):
         s.name = name
         s.folder = folder
         s.alm, s.use, s.power = sky(name, folder)
@@ -482,9 +512,10 @@ class Filter:
         f = folder + '/cross/normal_%s.npz' % root(name)
         s.shows = (
             {n: float(v[0]) for n, v in np.load(f).items()}
-            if os.path.exists(f) and os.environ.get('NORMAL') != 'no'
+            if os.path.exists(f) and os.environ.get('NORMAL') != 'no' and not mine
             else {}
-        )  # how much of the lensing this map shows (normal)
+        )
+        s.mine = mine  # how much of the lensing this map shows (normal)
 
     def shape(s, n, k, j, leave=None, fibres=None):
         """filter F_l and expected value of the filtered map at a void. leave: without this mock. fibres: with what lost fibres do to it. The real surveys lost some, our own did not"""
@@ -501,6 +532,7 @@ class Filter:
         l = np.arange(LMAX + 1)
         a, b = RANGE[root(s.name)]
         ok = (l >= a) & (l <= b)
+        more = lambda x: (x * grid(n)).sum() / x.sum() if leave is None and not s.mine else 1.0
         if len(q) < 3:
             return np.zeros(LMAX + 1), 1.0  # too few voids of this class to say what to expect
         if s.what == 'isw':
@@ -511,9 +543,11 @@ class Filter:
             o = (l >= 8) & (l <= 300)
             b = np.polyval(np.polyfit(l[o] / 100, B[o] / K[o], 3, w=np.sqrt((2 * l[o] + 1) * K[o])), l / 100)
             F = np.where(ok, b * I / N[q].sum() / smooth(s.power, 0.05), 0)
-            return F, ((2 * l + 1) / 4 / np.pi * F * b * I / N[q].sum()).sum()
+            x = (2 * l + 1) / 4 / np.pi * F * b * I / N[q].sum()
+            return F, x.sum() * more(x)
         F = lambda q: np.where(ok, smooth((P[q] * N[q, None]).sum(0) / N[q].sum()) / smooth(s.power, 0.05), 0)
-        # the expected value: each simulation read with the filter of the others, so that their noise does not count as a pattern. The maps of our own simulations (leave) show all of the lensing, the real ones a little more or less
+        # the expected value: each simulation read with the filter of the others, so that their noise does not count as a pattern. The maps of our own simulations (leave, mine) show all of the lensing, the real ones a little more or less (shows), and the real ones
+        # have lost nothing to a grid (more)
         x = np.array(
             [((2 * l + 1) / 4 / np.pi * F([m for m in q if not same(n, m, i)]) * P[i]).sum() for i in q]
         )
@@ -529,7 +563,9 @@ class Filter:
                     for p in range(PH[sim(n)])
                 ]
             )  # by simulation: their scatter is the noise of what we expect
-        return F(q), e * (s.shows.get(n, 1.0) if leave is None else 1.0)
+        return F(q), e * (s.shows.get(n, 1.0) if leave is None else 1.0) * more(
+            (2 * l + 1) * F(q) * smooth((P[q] * N[q, None]).sum(0) / N[q].sum())
+        )
 
     def at(s, v, n, k, j, alm=None, leave=None, fibres=None):
         """the filtered map at these places, in units of the expected value, and which places can be used"""
@@ -639,17 +675,13 @@ def level(q, what, n, leave=-1, small=False):
 def hidden(i, folder, what):
     out = {}
     for name in MAPS[what]:
-        F = Filter(name, folder)
+        F = Filter(name, folder, True)
         for n in SAMPLES:
             a = own(num(n, i), folder, n)[what]
             e = np.array(
                 [
                     [
-                        (
-                            F.shape(n, k, j, i)[1] / F.shape(n, k, j, fibres=False)[1] * F.shows.get(n, 1.0)
-                            if k != 'vide'
-                            else 1.0
-                        )
+                        F.shape(n, k, j, i)[1] / F.shape(n, k, j, fibres=False)[1] if k != 'vide' else 1.0
                         for j in range(len(CUTS[what]) - 1)
                     ]
                     for k in KINDS
@@ -923,9 +955,8 @@ def newer(job):
     i, folder, new, what = job
     out = {}
     for name in MAPS[what]:
-        F = Filter(name, folder)
-        F.shows = {}
-        a = own(i, new, 'BGS')[what]  # a simulated map shows all of the lensing
+        F = Filter(name, folder, True)
+        a = own(i, new, 'BGS')[what]
         for n in SAMPLES:
             for tag, alm in (('alone', a), ('noisy', a + F.alm)):
                 F.maps = {}
@@ -1339,7 +1370,7 @@ def galaxies(folder, work, a=40, b=400):
             g = smooth(x[m, 1], 0.05)
             F = np.where(o, P / c / g, 0)
             D = ((2 * l + 1) * F * P).sum()
-            q = shows[m].get(n, 1.0)
+            q = shows[m].get(n, 1.0) * ((2 * l + 1) * F * P * grid(n)).sum() / D
             A = ((2 * l + 1) * F * x[m, 0]).sum() / D / q
             s = np.sqrt(((2 * l + 1) * c * x[m, 1] * F**2).sum()) / D / q
             t = ((2 * l + 1) * F * S[:, m, 0]).sum(1) / D
@@ -1403,7 +1434,7 @@ def around(job):
             ok = use[hp.vec2pix(512, *v.T)]
             v, p, z = v[ok], p[ok], z[ok]
         if len(z):
-            out = out + p.sum() * rings(v, z, p, alm, W, RINGS)
+            out = out + p.sum() * rings(v, z, p, alm, W * (grid(s) if mine else 1), RINGS)
             n += p.sum()
     return out / n
 

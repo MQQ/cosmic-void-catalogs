@@ -1,6 +1,6 @@
-# python test_plain.py keep /data
-SDSS    large:    555 voids, 0.9640 of them with a low point of their own | clear of the edges    522, 0.9636
-SDSS    small:   2204 voids, 0.8707 of them with a low point of their own | clear of the edges   2073, 0.8765
+# python test_plain.py keep /data        (SDSS here and below: with the weights of version 1.2 of the catalogs)
+SDSS    large:    553 voids, 0.9693 of them with a low point of their own | clear of the edges    522, 0.9693
+SDSS    small:   2210 voids, 0.8701 of them with a low point of their own | clear of the edges   2073, 0.8784
 BGS20   large:   4415 voids, 0.9690 of them with a low point of their own | clear of the edges   2609, 0.9751
 BGS20   small:  17400 voids, 0.8965 of them with a low point of their own | clear of the edges  10620, 0.9161
 BGS     large:   1704 voids, 0.9836 of them with a low point of their own | clear of the edges    840, 0.9833
@@ -15,14 +15,14 @@ LRG2    large:   5115 voids, 0.9844 of them with a low point of their own | clea
 LRG2    small:  19988 voids, 0.9586 of them with a low point of their own | clear of the edges  14022, 0.9695
 LRG+ELG large:  13226 voids, 0.9844 of them with a low point of their own | clear of the edges   9524, 0.9871
 LRG+ELG small:  52477 voids, 0.9595 of them with a low point of their own | clear of the edges  40551, 0.9690
-all     large:  36682 voids, 0.9814 of them with a low point of their own | clear of the edges  26355, 0.9833
-all     small: 144563 voids, 0.9474 of them with a low point of their own | clear of the edges 109163, 0.9567
+all     large:  36680 voids, 0.9814 of them with a low point of their own | clear of the edges  26355, 0.9834
+all     small: 144569 voids, 0.9474 of them with a low point of their own | clear of the edges 109163, 0.9568
 
 # python test_plain.py find /data <sample> <cap>
-SDSS    NGC large: this finder 510 voids (7 s), voids.py 552. Of this finder's, voids.py has 0.9863 (clear of the edges: 478, 0.9916). Of those of voids.py, this one has 0.9112 (522, 0.9100). Same void: 0.0362 smoothing lengths apart (median), depth -0.0114 (mean, voids.py less this one)
-SDSS    NGC small: this finder 1804 voids (14 s), voids.py 2180. Of this finder's, voids.py has 0.9590 (clear of the edges: 1720, 0.9593). Of those of voids.py, this one has 0.7936 (2073, 0.7974). Same void: 0.0601 smoothing lengths apart (median), depth -0.0099 (mean, voids.py less this one)
-SDSS    SGC large: this finder 4 voids (1 s), voids.py 3. Of this finder's, voids.py has 0.5000 (clear of the edges: 0, nan). Of those of voids.py, this one has 0.6667 (0, nan). Same void: 0.1820 smoothing lengths apart (median), depth -0.0061 (mean, voids.py less this one)
-SDSS    SGC small: this finder 25 voids (4 s), voids.py 24. Of this finder's, voids.py has 0.8400 (clear of the edges: 0, nan). Of those of voids.py, this one has 0.8750 (0, nan). Same void: 0.0181 smoothing lengths apart (median), depth -0.0054 (mean, voids.py less this one)
+SDSS    NGC large: this finder 513 voids (8 s), voids.py 550. Of this finder's, voids.py has 0.9883 (clear of the edges: 485, 0.9897). Of those of voids.py, this one has 0.9218 (522, 0.9215). Same void: 0.0361 smoothing lengths apart (median), depth -0.0114 (mean, voids.py less this one)
+SDSS    NGC small: this finder 1812 voids (18 s), voids.py 2185. Of this finder's, voids.py has 0.9614 (clear of the edges: 1727, 0.9612). Of those of voids.py, this one has 0.7977 (2073, 0.8037). Same void: 0.0605 smoothing lengths apart (median), depth -0.0100 (mean, voids.py less this one)
+SDSS    SGC large: this finder 4 voids (1 s), voids.py 3. Of this finder's, voids.py has 0.5000 (clear of the edges: 0, nan). Of those of voids.py, this one has 0.6667 (0, nan). Same void: 0.1805 smoothing lengths apart (median), depth -0.0062 (mean, voids.py less this one)
+SDSS    SGC small: this finder 22 voids (4 s), voids.py 25. Of this finder's, voids.py has 0.8636 (clear of the edges: 0, nan). Of those of voids.py, this one has 0.7600 (0, nan). Same void: 0.0195 smoothing lengths apart (median), depth -0.0061 (mean, voids.py less this one)
 BGS     SGC large: this finder 480 voids (5 s), voids.py 515. Of this finder's, voids.py has 0.9729 (clear of the edges: 189, 0.9894). Of those of voids.py, this one has 0.9068 (201, 0.9254). Same void: 0.0197 smoothing lengths apart (median), depth -0.0110 (mean, voids.py less this one)
 BGS     SGC small: this finder 1783 voids (17 s), voids.py 1913. Of this finder's, voids.py has 0.9484 (clear of the edges: 762, 0.9869). Of those of voids.py, this one has 0.8840 (820, 0.9220). Same void: 0.0375 smoothing lengths apart (median), depth -0.0134 (mean, voids.py less this one)
 BGS20   SGC large: this finder 1180 voids (15 s), voids.py 1260. Of this finder's, voids.py has 0.9661 (clear of the edges: 581, 0.9948). Of those of voids.py, this one has 0.9048 (632, 0.9146). Same void: 0.0336 smoothing lengths apart (median), depth -0.0113 (mean, voids.py less this one)

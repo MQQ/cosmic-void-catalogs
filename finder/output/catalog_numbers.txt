@@ -1,8 +1,8 @@
-large 36,682 in all, 26,355 clear of the edges, counted once 23,599 | truly empty, from the sum of the chances: 17,166 | version 1.1
-small 144,563 in all, 109,163 clear of the edges, counted once 97,864 | truly empty, from the sum of the chances: 51,560 | version 1.1
-vide  51,878 in all, 22,177 clear of the edges, counted once 20,425 | truly empty, from the sum of the chances: 6,928 | version 1.1
+large 36,680 in all, 26,355 clear of the edges, counted once 23,599 | truly empty, from the sum of the chances: 17,185 | version 1.2
+small 144,569 in all, 109,163 clear of the edges, counted once 97,864 | truly empty, from the sum of the chances: 51,621 | version 1.2
+vide  51,878 in all, 22,177 clear of the edges, counted once 20,425 | truly empty, from the sum of the chances: 6,929 | version 1.2
 
-| `SDSS` | 522 (65%) | 2,073 (41%) | 242 (22%) |
+| `SDSS` | 522 (69%) | 2,073 (44%) | 242 (23%) |
 | `BGS20` | 2,609 (73%) | 10,620 (51%) | 1,087 (24%) |
 | `BGS` | 840 (69%) | 3,521 (52%) | 409 (28%) |
 | `BOSS1` | 3,814 (73%) | 15,242 (55%) | 3,022 (35%) |
@@ -11,14 +11,14 @@ vide  51,878 in all, 22,177 clear of the edges, counted once 20,425 | truly empt
 | `LRG2` | 3,325 (68%) | 14,022 (51%) | 2,866 (33%) |
 | `LRG+ELG` | 9,524 (60%) | 40,551 (40%) | 9,590 (29%) |
 
-large 37,465 in all, 26,950 clear of the edges, counted once 24,119 | truly empty, from the sum of the chances: 17,258 | version 1.1
-small 146,185 in all, 110,528 clear of the edges, counted once 99,009 | truly empty, from the sum of the chances: 51,389 | version 1.1
+large 37,485 in all, 26,969 clear of the edges, counted once 24,139 | truly empty, from the sum of the chances: 17,276 | version 1.2
+small 146,195 in all, 110,527 clear of the edges, counted once 99,015 | truly empty, from the sum of the chances: 51,418 | version 1.2
 
-| `SDSS` | 542 (64%) | 2,114 (41%) |
+| `SDSS` | 548 (67%) | 2,113 (44%) |
 | `BGS20` | 2,629 (72%) | 10,771 (50%) |
 | `BGS` | 877 (69%) | 3,603 (50%) |
-| `BOSS1` | 3,872 (72%) | 15,320 (54%) |
-| `BOSS2` | 4,007 (59%) | 15,677 (50%) |
+| `BOSS1` | 3,887 (72%) | 15,333 (54%) |
+| `BOSS2` | 4,005 (59%) | 15,664 (50%) |
 | `LRG1` | 1,876 (68%) | 7,884 (50%) |
 | `LRG2` | 3,445 (67%) | 14,345 (49%) |
 | `LRG+ELG` | 9,702 (59%) | 40,814 (40%) |

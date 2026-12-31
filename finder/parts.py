@@ -128,6 +128,10 @@ def show(folder):
     if 'lost' in q.files:
         for a, n in enumerate(FIBRES if len(q['lost']) else ()):
             S[C.SAMPLES.index(n)] += q['lost'][a]  # our own surveys lose no galaxies, DESI does
+    real = [[C.Filter(m, folder).shows.get(n, 1.0) * C.grid(n) for m in MAPS] for n in C.SAMPLES]
+    S[:, :, :, :, 1] *= np.array(real)[
+        :, None, None
+    ]  # a real map shows a little more or less lensing, and has lost nothing to the grid of our matter
     E = S[:, :, :, :, 1].mean(1)
     G = S[:, :, :, :, 2].mean(1)
     l = np.arange(L)
@@ -151,7 +155,7 @@ def show(folder):
             o = (l >= a) & (l < min(b, 400))
             num = den = var = 0
             for m in range(len(MAPS)):
-                P = C.smooth(t[:, m, 0].mean(0))
+                P = C.smooth(t[:, m, 0].mean(0)) * real[i][m]
                 c = C.smooth(g['power'][m], 0.05)
                 F = np.where(o, P / c / C.smooth(x[m, 1], 0.05), 0)
                 num += ((2 * l + 1) * F * x[m, 0]).sum()

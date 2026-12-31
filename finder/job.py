@@ -30,7 +30,7 @@ SETS = (
         'whole': ('BGS20',) + DESI,
     }
     | {'c%03d' % c: ('BGS20', 'BOSS1', 'BOSS2') * (c == 0) + ('LRG1', 'LRG2') for c in range(5)}
-    | {'c000s': ('BGS20',)}
+    | {'c000s': ('BGS20',), 'r00-early': ('BOSS1', 'BOSS2')}
 )
 BIG = int(os.environ.get('BIG', 16))  # so many of the largest samples at once
 
@@ -39,7 +39,7 @@ def samples(which):
     """the samples of a set of surveys. Those in other universes (w, u) don't show SDSS"""
     b = which.partition('-')[0]
     own = b[0] in 'rwud' and b[1:].isdigit()
-    return SETS.get(
+    return SETS.get(which) or SETS.get(
         b, SETS['real'][1:] if own and b[0] != 'r' else SETS['real'] if own or b == 'noise' else DESI
     )
 

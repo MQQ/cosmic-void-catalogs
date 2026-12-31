@@ -1,37 +1,37 @@
-isw 1 done
-isw 7 done
-isw 3 done
-isw 2 done
-isw 8 done
-isw 4 done
-isw 5 done
-isw 0 done
 isw 6 done
+isw 2 done
+isw 7 done
 isw 9 done
+isw 4 done
+isw 8 done
+isw 5 done
+isw 3 done
+isw 1 done
+isw 0 done
+isw 16 done
+isw 15 done
+isw 13 done
+isw 14 done
+isw 17 done
+isw 10 done
 isw 11 done
 isw 19 done
-isw 17 done
-isw 15 done
 isw 12 done
-isw 16 done
 isw 18 done
-isw 14 done
-isw 10 done
-isw 13 done
-isw    SDSS     amplitude, should be 1 | alone: large 0.08 ± 0.81, small 0.15 ± 0.96, vide too few | noisy: large -0.46 ± 2.43, small 1.74 ± 2.79, vide too few
-isw    BGS20    amplitude, should be 1 | alone: large 0.28 ± 0.98, small 0.25 ± 1.11, vide 4.07 ± 4.17 | noisy: large 1.05 ± 1.97, small 1.39 ± 1.58, vide -4.13 ± 12.58
-isw    BGS      amplitude, should be 1 | alone: large 0.27 ± 0.37, small 0.38 ± 0.53, vide -1.31 ± 1.13 | noisy: large -0.04 ± 0.61, small 0.35 ± 1.06, vide 2.59 ± 5.00
-isw    BOSS1    amplitude, should be 1 | alone: large 0.85 ± 0.10, small 1.05 ± 0.16, vide 0.73 ± 0.11 | noisy: large 1.07 ± 0.36, small 0.82 ± 0.43, vide 2.60 ± 0.74
-isw    BOSS2    amplitude, should be 1 | alone: large 1.02 ± 0.04, small 1.14 ± 0.10, vide 0.03 ± 0.40 | noisy: large 0.49 ± 0.57, small 0.92 ± 0.45, vide -0.10 ± 0.96
-isw    LRG1     amplitude, should be 1 | alone: large 0.87 ± 0.25, small 0.79 ± 0.26, vide 1.01 ± 1.27 | noisy: large 1.90 ± 1.41, small 1.08 ± 1.08, vide 3.05 ± 1.73
-isw    LRG2     amplitude, should be 1 | alone: large 0.99 ± 0.23, small 0.60 ± 0.38, vide 1.18 ± 1.56 | noisy: large 0.30 ± 0.78, small 0.42 ± 0.64, vide 3.04 ± 2.05
-isw    LRG+ELG  amplitude, should be 1 | alone: large 0.72 ± 0.21, small 0.42 ± 0.41, vide -0.98 ± 1.29 | noisy: large 0.77 ± 1.23, small 1.15 ± 0.72, vide 2.83 ± 3.14
-all maps, large and small, SDSS     alone 0.11 ± 0.80, noisy 0.47 ± 4.66, error of one survey 25.56
-all maps, large and small, BGS20    alone 0.26 ± 1.05, noisy 1.24 ± 1.84, error of one survey 4.29
-all maps, large and small, BGS      alone 0.34 ± 0.48, noisy 0.22 ± 0.95, error of one survey 2.37
-all maps, large and small, BOSS1    alone 0.96 ± 0.13, noisy 0.93 ± 0.42, error of one survey 1.50
-all maps, large and small, BOSS2    alone 1.09 ± 0.07, noisy 0.76 ± 0.51, error of one survey 1.78
-all maps, large and small, LRG1     alone 0.82 ± 0.14, noisy 1.37 ± 1.22, error of one survey 3.46
-all maps, large and small, LRG2     alone 0.68 ± 0.26, noisy 0.39 ± 0.68, error of one survey 2.56
+isw    SDSS     amplitude, should be 1 | alone: large 0.08 ± 0.81, small 0.15 ± 0.96, vide too few | noisy: large -0.47 ± 2.43, small 1.74 ± 2.79, vide too few
+isw    BGS20    amplitude, should be 1 | alone: large 0.28 ± 0.98, small 0.25 ± 1.11, vide 4.07 ± 4.17 | noisy: large 0.95 ± 1.97, small 1.29 ± 1.58, vide -1.48 ± 12.57
+isw    BGS      amplitude, should be 1 | alone: large 0.27 ± 0.37, small 0.38 ± 0.53, vide -1.31 ± 1.13 | noisy: large -0.06 ± 0.61, small 0.32 ± 1.06, vide 2.51 ± 5.00
+isw    BOSS1    amplitude, should be 1 | alone: large 0.85 ± 0.10, small 1.05 ± 0.16, vide 0.73 ± 0.11 | noisy: large 1.09 ± 0.36, small 0.84 ± 0.43, vide 2.64 ± 0.74
+isw    BOSS2    amplitude, should be 1 | alone: large 1.02 ± 0.04, small 1.14 ± 0.10, vide 0.03 ± 0.40 | noisy: large 0.51 ± 0.57, small 0.94 ± 0.45, vide -0.11 ± 0.96
+isw    LRG1     amplitude, should be 1 | alone: large 0.87 ± 0.25, small 0.79 ± 0.26, vide 1.01 ± 1.27 | noisy: large 1.92 ± 1.41, small 1.09 ± 1.08, vide 3.09 ± 1.73
+isw    LRG2     amplitude, should be 1 | alone: large 0.99 ± 0.23, small 0.60 ± 0.38, vide 1.18 ± 1.56 | noisy: large 0.31 ± 0.78, small 0.42 ± 0.64, vide 3.06 ± 2.05
+isw    LRG+ELG  amplitude, should be 1 | alone: large 0.72 ± 0.21, small 0.42 ± 0.41, vide -0.98 ± 1.29 | noisy: large 0.77 ± 1.23, small 1.15 ± 0.72, vide 2.86 ± 3.14
+all maps, large and small, SDSS     alone 0.11 ± 0.80, noisy 0.46 ± 4.60, error of one survey 25.12
+all maps, large and small, BGS20    alone 0.26 ± 1.05, noisy 1.14 ± 1.84, error of one survey 4.26
+all maps, large and small, BGS      alone 0.34 ± 0.48, noisy 0.20 ± 0.95, error of one survey 2.37
+all maps, large and small, BOSS1    alone 0.96 ± 0.13, noisy 0.95 ± 0.42, error of one survey 1.49
+all maps, large and small, BOSS2    alone 1.09 ± 0.07, noisy 0.78 ± 0.51, error of one survey 1.77
+all maps, large and small, LRG1     alone 0.82 ± 0.14, noisy 1.38 ± 1.22, error of one survey 3.44
+all maps, large and small, LRG2     alone 0.68 ± 0.26, noisy 0.40 ± 0.68, error of one survey 2.56
 all maps, large and small, LRG+ELG  alone 0.45 ± 0.39, noisy 1.12 ± 0.82, error of one survey 2.16
-all samples together, by the inverse squares of their errors: alone 0.774 ± 0.178, noisy 0.813 ± 0.274
+all samples together, by the inverse squares of their errors: alone 0.774 ± 0.178, noisy 0.818 ± 0.274

@@ -23,7 +23,13 @@ import surveys
 from surveys import CAPS, SLICES, dist, redshift, load, sky
 
 STEP, FAR = 2.0, 100.0  # galaxies are counted in shells of 2 Mpc/h out to 100
-SPHERES = (10.0, 15.0, 20.0, 30.0, 45.0)
+SPHERES = (
+    10.0,
+    16.0,
+    20.0,
+    30.0,
+    44.0,
+)  # whole shells. Until version 1.1 the second and the last were called 15 and 45, and held 16 and 44
 
 
 def measure(p, c, s):

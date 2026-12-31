@@ -1,28 +1,28 @@
 --- growth: the misses, less the twins
-w001  BGS20 +0.038  BGS -0.055  BOSS1 +0.054  BOSS2 +0.057  LRG1 +0.070  LRG2 -0.022  LRG+ELG +0.017  | average +0.021, the truth between +0.939 and +0.966
-w002  BGS20 -0.012  BGS -0.049  BOSS1 -0.018  BOSS2 +0.035  LRG1 -0.040  LRG2 -0.000  LRG+ELG -0.022  | average -0.009, the truth between +1.020 and +1.032
+w001  BGS20 +0.038  BGS -0.055  BOSS1 +0.055  BOSS2 +0.056  LRG1 +0.070  LRG2 -0.022  LRG+ELG +0.017  | average +0.021, the truth between +0.939 and +0.966
+w002  BGS20 -0.012  BGS -0.049  BOSS1 -0.016  BOSS2 +0.035  LRG1 -0.040  LRG2 -0.000  LRG+ELG -0.022  | average -0.008, the truth between +1.020 and +1.032
 w003  BGS20 +0.006  BGS -0.023  BOSS1 -0.059  BOSS2 +0.006  LRG1 -0.023  LRG2 -0.007  LRG+ELG -0.020  | average -0.013, the truth between +1.022 and +1.034
-w004  BGS20 -0.037  BGS +0.014  BOSS1 +0.039  BOSS2 +0.028  LRG1 +0.043  LRG2 +0.034  LRG+ELG -0.026  | average +0.006, the truth between +0.928 and +0.929
-w014  BGS20 -0.061  BGS -0.011  BOSS1 +0.110  BOSS2 +0.036  LRG1 +0.093  LRG2 +0.029  LRG+ELG +0.058  | average +0.040, the truth between +0.958 and +0.993
-w102  BGS20 +0.001  BGS +0.038  BOSS1 -0.068  BOSS2 +0.034  LRG1 -0.052  LRG2 +0.019  LRG+ELG -0.005  | average +0.002, the truth between +0.997 and +1.011
-w103  BGS20 -0.003  BGS -0.061  BOSS1 +0.059  BOSS2 -0.015  LRG1 +0.028  LRG2 -0.007  LRG+ELG -0.001  | average -0.001, the truth between +0.988 and +1.003
+w004  BGS20 -0.037  BGS +0.014  BOSS1 +0.039  BOSS2 +0.027  LRG1 +0.043  LRG2 +0.034  LRG+ELG -0.026  | average +0.006, the truth between +0.928 and +0.929
+w014  BGS20 -0.061  BGS -0.011  BOSS1 +0.110  BOSS2 +0.033  LRG1 +0.093  LRG2 +0.029  LRG+ELG +0.058  | average +0.040, the truth between +0.958 and +0.993
+w102  BGS20 +0.001  BGS +0.038  BOSS1 -0.068  BOSS2 +0.035  LRG1 -0.052  LRG2 +0.019  LRG+ELG -0.005  | average +0.002, the truth between +0.997 and +1.011
+w103  BGS20 -0.003  BGS -0.061  BOSS1 +0.060  BOSS2 -0.015  LRG1 +0.028  LRG2 -0.007  LRG+ELG -0.001  | average -0.001, the truth between +0.988 and +1.003
 w108  BGS20 +0.007  BGS -0.057  BOSS1 +0.009  BOSS2 -0.009  LRG1 -0.021  LRG2 +0.016  LRG+ELG +0.020  | average +0.006, the truth between +1.010 and +1.019
 w109  BGS20 +0.017  BGS -0.010  BOSS1 +0.004  BOSS2 -0.042  LRG1 -0.029  LRG2 -0.039  LRG+ELG -0.001  | average -0.017, the truth between +0.981 and +0.987
-w116  BGS20 -0.066  BGS -0.075  BOSS1 -0.012  BOSS2 +0.034  LRG1 -0.081  LRG2 +0.008  LRG+ELG -0.025  | average -0.016, the truth between +1.072 and +1.072
-rms   BGS20 +0.034  BGS +0.045  BOSS1 +0.053  BOSS2 +0.033  LRG1 +0.054  LRG2 +0.022  LRG+ELG +0.025  | average +0.017
+w116  BGS20 -0.066  BGS -0.075  BOSS1 -0.012  BOSS2 +0.032  LRG1 -0.081  LRG2 +0.008  LRG+ELG -0.025  | average -0.017, the truth between +1.072 and +1.072
+rms   BGS20 +0.034  BGS +0.045  BOSS1 +0.054  BOSS2 +0.033  LRG1 +0.054  LRG2 +0.022  LRG+ELG +0.025  | average +0.017
 noise BGS20 +0.029  BGS +0.050  BOSS1 +0.022  BOSS2 +0.025  LRG1 +0.039  LRG2 +0.032  LRG+ELG +0.016  | average +0.009
-the error that this adds: BGS20 +0.017  BGS +0.000  BOSS1 +0.049  BOSS2 +0.021  LRG1 +0.037  LRG2 +0.000  LRG+ELG +0.019 with correlation 0.60 | average +0.015, mean miss +0.002
+the error that this adds: BGS20 +0.017  BGS +0.000  BOSS1 +0.049  BOSS2 +0.020  LRG1 +0.037  LRG2 +0.000  LRG+ELG +0.019 with correlation 0.60 | average +0.015, mean miss +0.002
 --- stretch: the misses, less the twins
-w001  BGS20 +0.0013  BGS -0.0142  BOSS1 +0.0072  BOSS2 +0.0306  LRG1 +0.0164  LRG2 -0.0158  LRG+ELG -0.0013  | average +0.0030, the truth between -0.0206 and -0.0054
-w002  BGS20 -0.0140  BGS +0.0022  BOSS1 +0.0028  BOSS2 -0.0019  LRG1 -0.0100  LRG2 -0.0161  LRG+ELG -0.0020  | average -0.0076, the truth between +0.0209 and +0.0293
-w003  BGS20 +0.0150  BGS +0.0208  BOSS1 -0.0046  BOSS2 +0.0067  LRG1 +0.0026  LRG2 +0.0043  LRG+ELG -0.0031  | average +0.0062, the truth between -0.0093 and -0.0025
-w004  BGS20 +0.0010  BGS +0.0226  BOSS1 +0.0042  BOSS2 +0.0029  LRG1 +0.0184  LRG2 +0.0033  LRG+ELG -0.0187  | average +0.0013, the truth between +0.0000 and +0.0000
-w014  BGS20 +0.0093  BGS +0.0065  BOSS1 +0.0187  BOSS2 +0.0098  LRG1 +0.0053  LRG2 -0.0081  LRG+ELG +0.0113  | average +0.0075, the truth between -0.0270 and -0.0070
-w102  BGS20 +0.0120  BGS +0.0186  BOSS1 -0.0195  BOSS2 +0.0124  LRG1 -0.0117  LRG2 +0.0171  LRG+ELG -0.0087  | average +0.0040, the truth between +0.0031 and +0.0112
-w103  BGS20 -0.0063  BGS -0.0165  BOSS1 +0.0111  BOSS2 -0.0148  LRG1 -0.0076  LRG2 -0.0060  LRG+ELG -0.0019  | average -0.0053, the truth between -0.0109 and -0.0029
-w108  BGS20 +0.0028  BGS -0.0153  BOSS1 -0.0043  BOSS2 -0.0001  LRG1 -0.0090  LRG2 +0.0040  LRG+ELG +0.0201  | average +0.0027, the truth between +0.0102 and +0.0192
-w109  BGS20 +0.0018  BGS -0.0262  BOSS1 +0.0091  BOSS2 -0.0254  LRG1 -0.0111  LRG2 -0.0161  LRG+ELG +0.0032  | average -0.0061, the truth between -0.0184 and -0.0104
-w116  BGS20 -0.0035  BGS -0.0201  BOSS1 +0.0007  BOSS2 +0.0074  LRG1 -0.0034  LRG2 +0.0093  LRG+ELG -0.0017  | average -0.0003, the truth between +0.0000 and +0.0000
-rms   BGS20 +0.0085  BGS +0.0177  BOSS1 +0.0103  BOSS2 +0.0147  LRG1 +0.0107  LRG2 +0.0114  LRG+ELG +0.0099  | average +0.0050
-noise BGS20 +0.0099  BGS +0.0148  BOSS1 +0.0086  BOSS2 +0.0112  LRG1 +0.0134  LRG2 +0.0109  LRG+ELG +0.0093  | average +0.0046
-the error that this adds: BGS20 +0.0000  BGS +0.0097  BOSS1 +0.0056  BOSS2 +0.0095  LRG1 +0.0000  LRG2 +0.0033  LRG+ELG +0.0035 with correlation 0.16 | average +0.0021, mean miss +0.0006
+w001  BGS20 +0.0013  BGS -0.0142  BOSS1 +0.0073  BOSS2 +0.0301  LRG1 +0.0164  LRG2 -0.0158  LRG+ELG -0.0013  | average +0.0029, the truth between -0.0206 and -0.0054
+w002  BGS20 -0.0140  BGS +0.0022  BOSS1 +0.0030  BOSS2 -0.0018  LRG1 -0.0100  LRG2 -0.0161  LRG+ELG -0.0020  | average -0.0076, the truth between +0.0209 and +0.0293
+w003  BGS20 +0.0150  BGS +0.0208  BOSS1 -0.0044  BOSS2 +0.0067  LRG1 +0.0026  LRG2 +0.0043  LRG+ELG -0.0031  | average +0.0062, the truth between -0.0093 and -0.0025
+w004  BGS20 +0.0010  BGS +0.0226  BOSS1 +0.0041  BOSS2 +0.0026  LRG1 +0.0184  LRG2 +0.0033  LRG+ELG -0.0187  | average +0.0013, the truth between +0.0000 and +0.0000
+w014  BGS20 +0.0093  BGS +0.0065  BOSS1 +0.0189  BOSS2 +0.0089  LRG1 +0.0053  LRG2 -0.0081  LRG+ELG +0.0113  | average +0.0074, the truth between -0.0270 and -0.0070
+w102  BGS20 +0.0120  BGS +0.0186  BOSS1 -0.0195  BOSS2 +0.0127  LRG1 -0.0117  LRG2 +0.0171  LRG+ELG -0.0087  | average +0.0041, the truth between +0.0031 and +0.0112
+w103  BGS20 -0.0063  BGS -0.0165  BOSS1 +0.0110  BOSS2 -0.0147  LRG1 -0.0076  LRG2 -0.0060  LRG+ELG -0.0019  | average -0.0053, the truth between -0.0109 and -0.0029
+w108  BGS20 +0.0028  BGS -0.0153  BOSS1 -0.0043  BOSS2 +0.0001  LRG1 -0.0090  LRG2 +0.0040  LRG+ELG +0.0201  | average +0.0027, the truth between +0.0102 and +0.0192
+w109  BGS20 +0.0018  BGS -0.0262  BOSS1 +0.0091  BOSS2 -0.0253  LRG1 -0.0111  LRG2 -0.0161  LRG+ELG +0.0032  | average -0.0061, the truth between -0.0184 and -0.0104
+w116  BGS20 -0.0035  BGS -0.0201  BOSS1 +0.0006  BOSS2 +0.0071  LRG1 -0.0034  LRG2 +0.0093  LRG+ELG -0.0017  | average -0.0004, the truth between +0.0000 and +0.0000
+rms   BGS20 +0.0085  BGS +0.0177  BOSS1 +0.0103  BOSS2 +0.0145  LRG1 +0.0107  LRG2 +0.0114  LRG+ELG +0.0099  | average +0.0050
+noise BGS20 +0.0099  BGS +0.0148  BOSS1 +0.0086  BOSS2 +0.0113  LRG1 +0.0134  LRG2 +0.0109  LRG+ELG +0.0093  | average +0.0046
+the error that this adds: BGS20 +0.0000  BGS +0.0097  BOSS1 +0.0056  BOSS2 +0.0091  LRG1 +0.0000  LRG2 +0.0033  LRG+ELG +0.0035 with correlation 0.17 | average +0.0021, mean miss +0.0005

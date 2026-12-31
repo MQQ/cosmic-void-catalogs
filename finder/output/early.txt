@@ -29,3 +29,15 @@ BOSS1, small voids in the early region, below z = 0.43: 2935 in 4 mocks, chance 
 BOSS1, small voids in the early region, above z = 0.43: 1624 in 4 mocks, chance 0.531, truly empty 0.513 +- 0.009
 BOSS1, small voids elsewhere, below z = 0.43: 25000 in 4 mocks, chance 0.539, truly empty 0.547 +- 0.002
 BOSS1, small voids elsewhere, above z = 0.43: 14208 in 4 mocks, chance 0.549, truly empty 0.550 +- 0.003
+
+# Version 1.2, after the repair of `surveys.flatten` (31 December 2026): python early.py real /data <v1.2> flat, and the same without flat
+BOSS1, northern sky: the early region is 0.099 of it. Galaxies over expected ones there, against the rest: 0.981 in the usual maps, 0.990 in the flattened ones, 1.177 in those of version 1.1
+BOSS2, northern sky: the early region is 0.099 of it. Galaxies over expected ones there, against the rest: 0.982 in the usual maps, 0.994 in the flattened ones, 0.860 in those of version 1.1
+BOSS1, large voids of the flattened maps: galaxies over expected ones within 30 Mpc/h of their centres 0.316 in the early region (284 voids), 0.313 elsewhere (2624)
+BOSS2, large voids of the flattened maps: galaxies over expected ones within 30 Mpc/h of their centres 0.280 in the early region (319 voids), 0.269 elsewhere (2653)
+BOSS1, small voids of the flattened maps: galaxies over expected ones within 30 Mpc/h of their centres 0.635 in the early region (1218 voids), 0.644 elsewhere (10159)
+BOSS2, small voids of the flattened maps: galaxies over expected ones within 30 Mpc/h of their centres 0.476 in the early region (1201 voids), 0.456 elsewhere (10354)
+BOSS1, large voids of the usual maps: galaxies over expected ones within 30 Mpc/h of their centres 0.297 in the early region (280 voids), 0.307 elsewhere (2573)
+BOSS2, large voids of the usual maps: galaxies over expected ones within 30 Mpc/h of their centres 0.273 in the early region (305 voids), 0.251 elsewhere (2556)
+BOSS1, small voids of the usual maps: galaxies over expected ones within 30 Mpc/h of their centres 0.620 in the early region (1224 voids), 0.636 elsewhere (10071)
+BOSS2, small voids of the usual maps: galaxies over expected ones within 30 Mpc/h of their centres 0.458 in the early region (1208 voids), 0.436 elsewhere (10136)

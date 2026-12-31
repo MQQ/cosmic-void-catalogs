@@ -40,8 +40,8 @@ LRG2_NGC_vide.fits         5143 voids,   2315 clear,    764 of these truly empty
 LRG2_SGC_large.fits        1930 voids,   1119 clear,    733 of these truly empty by the sum of their chances (0.655),   207 with a chance above 0.9
 LRG2_SGC_small.fits        7346 voids,   4758 clear,   2297 of these truly empty by the sum of their chances (0.483),   476 with a chance above 0.9
 LRG2_SGC_vide.fits         2485 voids,    551 clear,    178 of these truly empty by the sum of their chances (0.323),    18 with a chance above 0.9
-SDSS_NGC_large.fits         552 voids,    522 clear,    342 of these truly empty by the sum of their chances (0.654),   208 with a chance above 0.9
-SDSS_NGC_small.fits        2180 voids,   2073 clear,    852 of these truly empty by the sum of their chances (0.411),   475 with a chance above 0.9
-SDSS_NGC_vide.fits          650 voids,    242 clear,     53 of these truly empty by the sum of their chances (0.221),    16 with a chance above 0.9
+SDSS_NGC_large.fits         550 voids,    522 clear,    361 of these truly empty by the sum of their chances (0.691),   231 with a chance above 0.9
+SDSS_NGC_small.fits        2185 voids,   2073 clear,    913 of these truly empty by the sum of their chances (0.440),   534 with a chance above 0.9
+SDSS_NGC_vide.fits          650 voids,    242 clear,     55 of these truly empty by the sum of their chances (0.228),    16 with a chance above 0.9
 SDSS_SGC_large.fits           3 voids,      0 clear,      0 of these truly empty by the sum of their chances (nan),     0 with a chance above 0.9
-SDSS_SGC_small.fits          24 voids,      0 clear,      0 of these truly empty by the sum of their chances (nan),     0 with a chance above 0.9
+SDSS_SGC_small.fits          25 voids,      0 clear,      0 of these truly empty by the sum of their chances (nan),     0 with a chance above 0.9

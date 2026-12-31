@@ -189,13 +189,13 @@ def cosmology(folder):
     )
     Q = R['main|parts'] if 'main|parts' in R.files else np.zeros((8, 2))
     m = R['main']
-    put('gAll', math(pm(m[0], m[1])))
-    put('gAllFull', pm(m[0], m[1]))
+    put('gAll', math(pm(m[0], m[1], 3)))
+    put('gAllFull', pm(m[0], m[1], 3))
     put('fAll', math(pm(1 + m[3], m[4], 3)))
     put('fAllFull', pm(1 + m[3], m[4], 3))
     put('omAll', updown(m[6:9]))
     for t in ('DESI', 'BOSS'):
-        put('g' + t, math(pm(*R[t][:2])))
+        put('g' + t, math(pm(*R[t][:2], 3)))
         put('f' + t, math(pm(1 + R[t][3], R[t][4], 3)))
     rows = [
         '%s & %.2f & $%s$ & %.3f & $%s$ & %.3f'

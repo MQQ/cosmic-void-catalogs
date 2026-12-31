@@ -1,15 +1,16 @@
-"""A fault in BOSS's flattened maps, and what it does to growth and stretch. Found on 31 December 2026, after the real surveys had been read with the final method.
+"""The part of BOSS's northern sky that was observed first. It is a tenth, and has its own curve of the density with redshift (regions 1 and 2 of surveys.boss). Two things were wrong with it until version 1.1, found on 31 December 2026, after the real
+surveys had been read with the final method.
 
-surveys.flatten scales the galaxies in every patch of 0.9 degrees to the number that the survey should have there. For that number it takes the weight of each place on the sky alone. But a tenth of BOSS's northern sky, observed first, has its own
-curve of the density with redshift (regions 1 and 2 of surveys.boss), and flatten leaves that curve out. So the flattened maps have 18% too many galaxies there in BOSS1 and 14% too few in BOSS2. All other samples have one curve for the whole
-sky, and our own mocks of BOSS have no such region. So neither the other samples nor the test set are touched, and the mocks could not show the fault.
+1. surveys.flatten scales the galaxies in every patch of 0.9 degrees to the number that the survey should have there. For that number it took the weight of each place on the sky alone and left out that curve. So the flattened maps had 18% too many
+   galaxies there in BOSS1 and 14% too few in BOSS2. All other samples have one curve for the whole sky. So neither the other samples nor the test set were touched, and our own mocks could not show the fault: they had no such region.
+2. That our mocks of BOSS have no such region is the second fault. The voids there look a little different, also in a right map. Since version 1.2 mocks.py makes the same mocks with it (r00-early), and growth.py adds the difference to what we expect.
 
-    python early.py real /data <v1.1> [flat]                              galaxies over expected ones around the voids of the real lists, in this region and outside. flat: the lists of the flattened maps, and all galaxies of both maps
-    python early.py make /data <old|new|usual> <i> <BOSS1|BOSS2> <out>    mock i of r00 with such a region: there it loses galaxies until their number changes with redshift as in the real survey. Then the maps are flattened, as published (old)
+    python early.py real /data <v1.2> [flat]                              galaxies over expected ones around the voids of the real lists, in this region and outside. flat: the lists of the flattened maps, and all galaxies of both maps
+    python early.py make /data <old|new|usual> <i> <BOSS1|BOSS2> <out>    mock i of r00 with such a region. The maps are flattened as in version 1.1 (old)
                                                                           or with the region's own curve (new), or not at all (usual), and searched. SURVEYS holds the mocks' galaxies, from recipes.py
     RULER=r00 python early.py chance /data <out>                          is the chance of being truly empty right there? For BOSS1 in the usual maps, in the mocks of simulation 0 (made with usual 0 to 3)
     RULER=r00 python early.py weights /data/flat64 <out>                  the weights with which the final method reads the two samples, and what it reads in the published mocks
-    RULER=r00 python early.py read <out>                                  growth and stretch in the mocks: old, new, and published (base)
+    RULER=r00 python early.py read <out>                                  growth and stretch in the mocks: old, new, and as published in version 1.1 (base)
 """
 
 import os
@@ -37,9 +38,15 @@ def real(folder, lists, flat=''):
         want = (q['dens'] * surveys.shells((a, b))).sum(1) * area
         k = (g[2] > a) & (g[2] < b)
         r = lambda w: (lambda x: x[2] / x[0])(np.bincount(at[k], w[k], 3) / want)
+        curve = (q['dens'] * surveys.shells((a, b))).sum(1)[region]
         print(
-            '%s, northern sky: the early region is %.3f of it. Galaxies over expected ones there, against the rest: %.3f in the usual maps, %.3f in the flattened ones'
-            % (n, area[2] / area.sum(), r(g[3]), r(surveys.flatten(g, place, a, b, 64)[3]))
+            '%s, northern sky: the early region is %.3f of it. Galaxies over expected ones there, against the rest: %.3f in the usual maps, %.3f in the flattened ones, %.3f in those of version 1.1'
+            % (
+                n,
+                area[2] / area.sum(),
+                r(g[3]),
+                *(r(surveys.flatten(g, p, a, b, 64)[3]) for p in (place * curve, place)),
+            )
         )
     for k in ('large', 'small'):
         t = Table.read('%s/%s/%s.fits' % (lists, 'flat/real' if flat else 'real', k))
@@ -63,31 +70,15 @@ def real(folder, lists, flat=''):
             )
 
 
-def make(folder, how, i, name, out, caps=('NGC', 'SGC')):
-    os.environ['FLAT'] = '0' if how == 'usual' else '64'
+def region(folder, i, base='r00', usual=False):
+    """BOSS as our mock i shows it (both caps), with this part of the sky: there it loses galaxies at random until their number changes with redshift as in the real survey. Flattened maps give the region back its mean density, so there only the form of the
+    curve counts. usual: for maps that are not flattened, where the density counts, too (it can only go down)
+    """
     import surveys as S
-    import catalog
-    import stats
     import recipes
 
-    if how == 'new':
-        t = inspect.getsource(S.load)
-        a = "s['place'].astype('f8'), z0, z1, FLAT"
-        assert a in t
-        exec(
-            t.replace(
-                a,
-                "s['place'].astype('f8') * (s['dens'] * shells((z0, z1))).sum(1)[s['region']], z0, z1, FLAT",
-            ),
-            S.__dict__,
-        )
-        catalog.load = S.load
-    t0 = time.time()
-    i = int(i)
-    work = '%s/work_%s_%04d_%s' % (out, how, i, name)
-    shutil.rmtree(work, ignore_errors=True)
-    g, place, _ = recipes.survey('r00', i, folder, 'BOSS')
-    q = np.load(folder + '/small/BOSS_NGC.npz')
+    g, place, _ = recipes.survey(base, i, folder, 'BOSS')
+    q = np.load(S.source(folder) + '/small/BOSS_NGC.npz')
     region, D = q['region'], q['dens']
     area = np.bincount(region, place[0], 3)
     mean = (D * area[:, None]).sum(0) / area.sum()
@@ -100,7 +91,7 @@ def make(folder, how, i, name, out, caps=('NGC', 'SGC')):
         c = D[r] / np.maximum(mean, 1e-30)
         k = at == r
         keep[k] = np.interp(
-            d[k], S.MID, np.clip(c / (1.0 if how == 'usual' else c[far].max()), 0, 1)
+            d[k], S.MID, np.clip(c / (1.0 if usual else c[far].max()), 0, 1)
         )  # the share of the galaxies that the region keeps at each distance
     use = np.random.default_rng([i, 5]).random(len(d)) < keep
     sky = place[0].copy()
@@ -109,7 +100,28 @@ def make(folder, how, i, name, out, caps=('NGC', 'SGC')):
             at == r
         ].mean()  # the map weight goes down by the share that is lost, as in the real survey's random points
     g[0] = [y[use] for y in x]
-    S.save(work, 'BOSS', g, [sky, place[1]], region, reach=recipes.SEEN['BOSS'])
+    return g, [sky, place[1]], region
+
+
+def make(folder, how, i, name, out, caps=('NGC', 'SGC')):
+    os.environ['FLAT'] = '0' if how == 'usual' else '64'
+    import surveys as S
+    import catalog
+    import stats
+    import recipes
+
+    if how == 'old':
+        t = inspect.getsource(S.load)
+        a = " * (s['dens'] * shells((z0, z1))).sum(1)[s['region']]"
+        assert a in t
+        exec(t.replace(a, ''), S.__dict__)
+        catalog.load = S.load  # the fault again
+    t0 = time.time()
+    i = int(i)
+    work = '%s/work_%s_%04d_%s' % (out, how, i, name)
+    shutil.rmtree(work, ignore_errors=True)
+    g, place, r = region(folder, i, usual=how == 'usual')
+    S.save(work, 'BOSS', g, place, r, reach=recipes.SEEN['BOSS'])
     s = catalog.spacing(name, work)
     to = '%s/%s/mocks/r00/%04d' % (out, how, i)
     os.makedirs(to, exist_ok=True)

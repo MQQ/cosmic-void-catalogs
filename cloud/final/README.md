@@ -23,3 +23,4 @@ Some of these scripts went on after a step that failed. On 31 December 2026 all 
 
 **The proof of the order:** `frozen.sha` has the checksums of all programs at the moment of the freeze (git tag `method-final`), `frozen-2.sha` those after the errors were raised (tag `method-final-raised`, without the programs that only draw figures or fill in the paper).
 The tags belong to our working repository. The programs in this one have the same content in an ordinary layout, so their checksums differ.
+On 31 December twelve of these programs were changed to repair three mistakes, and the real surveys were read once more. [cloud/v1.2](../v1.2/README.md) has the scripts of that day and the new list.

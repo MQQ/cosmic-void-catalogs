@@ -262,7 +262,7 @@ def results(folder, choice='main', save=True):
         T[n]['parts'] = np.vstack([V, (f(p[0]) * sc / c / 2 / std, 0)])
         tf, te = np.hypot(sf, ag[names.index(n)] * std), np.hypot(
             s[1], ae[names.index(n)]
-        )  # tf, te: with the error for other universes. parts: chance, random speeds, the noise of our surveys, that of the correction for the fibres, clustering
+        )  # tf, te: with the error for other universes. parts: chance, random speeds, the noise of our surveys, that of the correction for what they lack (growth.py), clustering
         T[n]['errors'] = tf, te, T[n]['chance'] * std, d[1]
         print(
             '%-8s z = %.2f | b %.3f ± %.3f | f sigma8 %.3f ± %.3f, standard model %.3f (%+.1f sigma) | stretch %+.4f ± %.4f, F_AP %.4f ± %.4f, standard model %.4f (%+.1f sigma) | matter density from it %.2f, %.2f to %.2f | contrast of the galaxies around the voids %.3f of the simulation'
@@ -387,7 +387,7 @@ def results(folder, choice='main', save=True):
                         'chance',
                         'random speeds',
                         'our surveys',
-                        'fibres',
+                        'what they lack',
                         'clustering',
                         'recipes',
                         'other universes',

@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use the catalogs or the code, please cite the paper."
 title: "Cosmic voids from SDSS, BOSS and DESI DR1"
 type: dataset
-version: "1.1"
+version: "1.2"
 license: MIT
 repository-code: "https://github.com/MQQ/cosmic-void-catalogs"
 authors:

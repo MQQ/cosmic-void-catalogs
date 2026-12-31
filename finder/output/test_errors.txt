@@ -1,12 +1,12 @@
-lensing by sample, the scatter of our surveys over the error from chance: SDSS 1.11 BGS20 0.91 BGS 0.84 BOSS1 0.95 BOSS2 0.83 LRG1 0.89 LRG2 0.87 LRG+ELG 0.96
-lensing, all      our surveys scatter by 0.075, the error from chance is 0.076, ratio 0.98 ± 0.11
-lensing, DESI     our surveys scatter by 0.091, the error from chance is 0.099, ratio 0.93 ± 0.10
-lensing, BOSS     our surveys scatter by 0.093, the error from chance is 0.103, ratio 0.91 ± 0.10
-lensing, z < 0.4  our surveys scatter by 0.339, the error from chance is 0.447, ratio 0.76 ± 0.09
-lensing, z > 0.4  our surveys scatter by 0.075, the error from chance is 0.077, ratio 0.98 ± 0.11
-cooling by sample, the scatter of our surveys over the error from chance: SDSS 0.55 BGS20 1.18 BGS 0.89 BOSS1 1.00 BOSS2 0.87 LRG1 1.17 LRG2 0.90 LRG+ELG 1.11
-cooling, all      our surveys scatter by 0.796, the error from chance is 0.852, ratio 0.94 ± 0.11
-cooling, DESI     our surveys scatter by 1.341, the error from chance is 1.146, ratio 1.17 ± 0.13
-cooling, BOSS     our surveys scatter by 1.091, the error from chance is 1.143, ratio 0.96 ± 0.11
-cooling, z < 0.4  our surveys scatter by 1.949, the error from chance is 1.950, ratio 1.00 ± 0.11
-cooling, z > 0.4  our surveys scatter by 0.819, the error from chance is 0.933, ratio 0.88 ± 0.10
+lensing by sample, the scatter of our surveys over the error from chance: SDSS 1.08 BGS20 0.91 BGS 0.83 BOSS1 0.96 BOSS2 0.83 LRG1 0.89 LRG2 0.87 LRG+ELG 0.96
+lensing, all      our surveys scatter by 0.073, the error from chance is 0.075, ratio 0.98 ± 0.11
+lensing, DESI     our surveys scatter by 0.090, the error from chance is 0.097, ratio 0.93 ± 0.10
+lensing, BOSS     our surveys scatter by 0.092, the error from chance is 0.101, ratio 0.91 ± 0.10
+lensing, z < 0.4  our surveys scatter by 0.321, the error from chance is 0.427, ratio 0.75 ± 0.08
+lensing, z > 0.4  our surveys scatter by 0.074, the error from chance is 0.075, ratio 0.98 ± 0.11
+cooling by sample, the scatter of our surveys over the error from chance: SDSS 0.59 BGS20 1.18 BGS 0.89 BOSS1 1.00 BOSS2 0.87 LRG1 1.17 LRG2 0.90 LRG+ELG 1.11
+cooling, all      our surveys scatter by 0.794, the error from chance is 0.848, ratio 0.94 ± 0.11
+cooling, DESI     our surveys scatter by 1.338, the error from chance is 1.143, ratio 1.17 ± 0.13
+cooling, BOSS     our surveys scatter by 1.088, the error from chance is 1.139, ratio 0.96 ± 0.11
+cooling, z < 0.4  our surveys scatter by 1.929, the error from chance is 1.935, ratio 1.00 ± 0.11
+cooling, z > 0.4  our surveys scatter by 0.816, the error from chance is 0.930, ratio 0.88 ± 0.10

@@ -1,12 +1,12 @@
-# Cosmic voids from SDSS, BOSS and DESI, version 1.1
+# Cosmic voids from SDSS, BOSS and DESI, version 1.2
 
-> Frozen on 29 December 2026. The code that made it carries the tag `catalog-v1.1` in the folder `finder` of our repository.
+> Frozen on 31 December 2026. The code that made it carries the tag `catalog-v1.2` in the folder `finder` of our repository.
 >
-> **New since version 1.0** (28 December 2026): the voids are the same, their chances of being truly empty are new, there is a second set of lists from flattened maps, and there are many more simulated surveys. See [What changed](#what-changed-since-version-10).
+> **New since version 1.1** (29 December 2026): three mistakes are repaired. They changed the voids of `SDSS` a little, those of BOSS's north in the flat set, and the names of six columns. All other lists are the same. See [What changed](#what-changed-since-version-11).
 
 One set of void catalogs from the three large public galaxy surveys, and catalogs from their mocks made with the same code. One code, one cosmology, and the same measurements for every void.
 
-> **Checked again on 31 December 2026,** by reading every program anew and by rewriting the finder from its description. The voids hold. What was wrong or missing on this page is corrected here, and [Known faults](#known-faults) lists what is wrong in the lists themselves.
+> **Checked on 31 December 2026,** by reading every program anew and by rewriting the finder from its description. The finder holds, and is unchanged. [Known faults](#known-faults) lists what is left.
 
 - **26,355 large voids, 109,163 small ones, and 22,177 found by VIDE 2.0,** clear of the survey edges, at z = 0.02 to 1.1. Where samples share space the same place counts twice in these numbers. Counted once, there are 23,599, 97,864 and 20,425.
 - **Every void has a chance of being truly empty of matter,** learned from simulations. It adds up to about 17,200 of the large voids, 51,600 of the small ones and 6,900 of VIDE’s.
@@ -40,7 +40,7 @@ The lists come in 24 packages, 34 GB in all and 50 GB when unpacked. **Most peop
 | `mocks-changed`, `flat-changed` | 0.3 GB, 0.4 GB | Stacks of the changed surveys |
 | `flat-draws`, `flat-universes`, `flat-ns` | 0.8 GB, 0.8 GB, 76 MB | `d01` to `d23`; the other universes `w` and `u`; the N-series mocks |
 
-Unpack all of them in the same folder. `PACKAGES.sha256` has their checksums, `SHA256SUMS` those of the 15,822 files inside.
+Unpack all of them in the same folder. `PACKAGES.sha256` has their checksums, `SHA256SUMS` those of the 15,862 files inside.
 
 ## The files
 
@@ -63,11 +63,11 @@ A mock without any void of a sample simply has no rows for it. That happens only
 
 **The main set comes from the maps as they are,** with the weights that the surveys' teams give. Use it unless you have a reason not to.
 
-**The second set, `flat/`, comes from flattened maps.** In every patch of 0.9 degrees the weights of the galaxies are scaled until the patch holds the number of galaxies that the survey should have there, over the whole range of redshift of the sample. No pattern on the sky survives that, neither a flaw of the images nor a real structure, as long as it is the same at all distances. (In a tenth of BOSS’s northern sky the number was wrong, see [Known faults](#known-faults).) We use this set for the cosmology in the paper, because BOSS's map has a false pattern along the lines in which the camera of SDSS scanned the sky. It has its own mocks, treated in the same way. Never compare a real list of one set with mocks of the other.
+**The second set, `flat/`, comes from flattened maps.** In every patch of 0.9 degrees the weights of the galaxies are scaled until the patch holds the number of galaxies that the survey should have there, over the whole range of redshift of the sample. No pattern on the sky survives that, neither a flaw of the images nor a real structure, as long as it is the same at all distances. We use this set for the cosmology in the paper, because BOSS's map has a false pattern along the lines in which the camera of SDSS scanned the sky. It has its own mocks, treated in the same way. Never compare a real list of one set with mocks of the other.
 
-The two sets share most voids: 60% to 83% of the large ones, depending on the sample, and 74% to 91% of the small ones have a counterpart in the other set within half a smoothing length. That is about what one galaxy in ten, left out at random, changes too. Of the voids with a chance above 0.8 it is 70% to 93%, and 91% to 97%.
+The two sets share most voids: 58% to 83% of the large ones, depending on the sample, and 74% to 91% of the small ones have a counterpart in the other set within half a smoothing length. That is about what one galaxy in ten, left out at random, changes too. Of the voids with a chance above 0.8 it is 67% to 93%, and 91% to 97%.
 
-The flat set has 26,950 large voids and 110,528 small ones clear of the edges.
+The flat set has 26,969 large voids and 110,527 small ones clear of the edges.
 
 ## The samples
 
@@ -75,7 +75,7 @@ Voids clear of the edges, and in brackets the share that should be truly empty.
 
 | `sample` | Galaxies | Redshift | Number | Spacing, Mpc/h | Large voids | Small voids | VIDE |
 |---|---|---|---|---|---|---|---|
-| `SDSS` | SDSS main (DR7), above −20 | 0.02 to 0.106 | 132,834 | 5.7 | 522 (65%) | 2,073 (41%) | 242 (22%) |
+| `SDSS` | SDSS main (DR7), above −20 | 0.02 to 0.106 | 132,834 | 5.7 | 522 (69%) | 2,073 (44%) | 242 (23%) |
 | `BGS20` | DESI bright, above −20 | 0.02 to 0.24 | 996,226 | 6.6 | 2,609 (73%) | 10,620 (51%) | 1,087 (24%) |
 | `BGS` | DESI bright, above −21.5 | 0.1 to 0.4 | 300,043 | 15.6 | 840 (69%) | 3,521 (52%) | 409 (28%) |
 | `LRG1` | DESI red | 0.4 to 0.6 | 506,911 | 16.0 | 1,861 (70%) | 7,751 (51%) | 1,554 (33%) |
@@ -86,7 +86,7 @@ Voids clear of the edges, and in brackets the share that should be truly empty.
 
 - The **spacing** is the mean distance between neighbouring galaxies. It sets the smoothing, so a denser sample has smaller voids.
 - **Samples share space.** SDSS and DESI’s two bright samples do, and so do BOSS and DESI. Rows with `primary` have no better sample of similar density over the same place. That counts each place nearly once: the two dense samples have an order of their own, so a void of `BGS20` and one of `BGS` can still mark the same place.
-- The lists also hold the voids near an edge: 36,682 large ones, 144,563 small ones and 51,878 of VIDE’s in all.
+- The lists also hold the voids near an edge: 36,680 large ones, 144,569 small ones and 51,878 of VIDE’s in all.
 - North and south of the Milky Way (`cap` NGC and SGC) are separate patches of sky.
 
 ## How a void is found
@@ -97,7 +97,7 @@ Voids clear of the edges, and in brackets the share that should be truly empty.
 
 - **The Gaussian ends smoothly at four smoothing lengths,** because one that is cut would make false low points. Where it reaches no galaxy (less than 0.00001 of the expected density), it is drawn again out to six, and then to eight. In deep voids the last galaxies in reach decide where the lowest point is, so this matters: with a Gaussian out to seven smoothing lengths, 1.7% of the large voids and 4.3% of the small ones clear of the edges would have no low point of their own (12% in the small ones of `SDSS`, 8% in `BGS20`). The mocks have the same.
 - **Where even eight smoothing lengths reach no galaxy, there is no void in the list.** That costs a few of the deepest: without this rule there would be 11 more small voids, all in `SDSS` and `BGS20`.
-- **A few voids are listed twice.** In flat ground the slide from the grid to the low point can stop at two places. 54 pairs of large voids and 836 pairs of small ones lie closer than one smoothing length, 37 and 428 of them clear of the edges.
+- **A few voids are listed twice.** In flat ground the slide from the grid to the low point can stop at two places. 54 pairs of large voids and 836 pairs of small ones lie closer than one smoothing length, 37 and 429 of them clear of the edges.
 
 **VIDE 2.0,** unchanged, in its survey mode. It builds voids from the cells around the galaxies. Holes and gaps narrower than 2.5 galaxy spacings are hidden from it, because it would otherwise throw away nearly every void next to one.
 
@@ -113,9 +113,9 @@ Voids clear of the edges, and in brackets the share that should be truly empty.
 | `x_mpch`, `y_mpch`, `z_mpch` | The same in comoving Mpc/h. We sit at the origin, z points north |
 | `spacing`, `sigma` | The mean distance between galaxies of this sample, and the smoothing length |
 | `depth` | The smoothed galaxy contrast at the centre: −1 means no galaxies |
-| `r_half` | Radius of the largest sphere around the centre that holds half the expected number of galaxies. **The size to use:** it is defined the same way for every finder. For 16% of the large voids and 31% of VIDE’s, smaller spheres reach half as well. None for 7 large voids, 28 small ones and 3,907 of VIDE’s, nearly all because they hold more than half already within 10 Mpc/h |
+| `r_half` | Radius of the largest sphere around the centre that holds half the expected number of galaxies. **The size to use:** it is defined the same way for every finder. For 16% of the large voids and 31% of VIDE’s, smaller spheres reach half as well. None for 6 large voids, 28 small ones and 3,909 of VIDE’s, nearly all because they hold more than half already within 10 Mpc/h |
 | `r_core`, `r_zone` | Radius of a sphere with the volume of the valley: its part below the mean density, and all of it. **Rough numbers,** counted in cells of the grid: when the grid moves by a quarter of a cell, they change by more than a factor of two for 8% of the small voids. 26 large and 217 small voids have a `r_core` of 0 |
-| `n20`, `w20`, `e20` | Galaxies within 20 Mpc/h, their summed weights, and the number expected. Also for 10, 15, 30 and 45. **Careful:** the columns with 15 and 45 in their names hold spheres of 16 and 44 Mpc/h, because the shells are 2 Mpc/h wide |
+| `n20`, `w20`, `e20` | Galaxies within 20 Mpc/h, their summed weights, and the number expected. Also for 10, 16, 30 and 44. The galaxies are counted in shells of 2 Mpc/h, hence 16 and 44. Until version 1.1 these columns had 15 and 45 in their names |
 | `cover`, `cover20`, `cover30` | Share of a sphere inside the survey: with a radius of two spacings, of 20 and of 30 Mpc/h. Measured with random points, so good to about 0.01 |
 | `clear` | **Clear of the edges:** `cover` is at least 0.9. For VIDE’s voids: and `vide_edge` is 0 |
 | `p_empty` | **The chance that the void is truly empty** |
@@ -123,7 +123,7 @@ Voids clear of the edges, and in brackets the share that should be truly empty.
 | `twin` | Large voids of the real surveys only: does another survey see it too? 1 yes, 0 no, −1 not tested |
 | `in_large`, `in_small`, `in_vide` | Row of the nearest void of the same sample in the other lists, if it lies within one galaxy spacing. −1 if there is none. Rows count from 0 |
 | `long_x` to `long_z`, `short_x` to `short_z` | Direction of the long and of the short axis, as unit vectors without a sign |
-| `curve1` to `curve3`, `mu1` to `mu3` | How fast the logarithm of the density rises along the long, the middle and the short axis, per sigma², and how close each axis lies to the line of sight (1 along it, 0 across). In places almost without galaxies the first three get very large: `curve3` is above 10 for 10,133 small voids. Use them as an order, not as a size |
+| `curve1` to `curve3`, `mu1` to `mu3` | How fast the logarithm of the density rises along the long, the middle and the short axis, per sigma², and how close each axis lies to the line of sight (1 along it, 0 across). In places almost without galaxies the first three get very large: `curve3` is above 10 for 10,138 small voids. Use them as an order, not as a size |
 | `r_vide`, `vide_edge`, `vide_galaxies`, `vide_contrast`, `vide_central`, `vide_ellipticity` | VIDE’s own radius, edge flag (0 is clean), number of galaxies, contrast between rim and lowest point, density in the middle, and elongation |
 | `delta10`, `delta20`, `delta30` | Mocks with a simulation behind them: the true contrast of the matter within that distance |
 | `rank10`, `rank20`, `rank30`, `empty` | The same mocks: the share of all places with less matter within that distance, and whether the void is truly empty |
@@ -171,6 +171,7 @@ Voids clear of the edges, and in brackets the share that should be truly empty.
 | `+near`, `+wide` | The map, by −3% and +3% in all directions |
 | `-weak` | One galaxy in ten gets another one’s redshift, so the clustering is 10% weaker |
 | `-hot` | 200 km/s of extra random motion |
+| `-early` | Only `r00`, BOSS, 40 surveys: with the part of the northern sky that was observed first, which has its own density with redshift |
 
 ## What was tested
 
@@ -178,20 +179,20 @@ Voids clear of the edges, and in brackets the share that should be truly empty.
 |---|---|
 | Do the voids depend on the grid? | No. At least 99% of the voids clear of the edges come back within 1 Mpc/h when it moves (99.1% to 99.9%, fewest among the small voids of `SDSS`), and a run from scratch gives the same list. With another number of processor cores `r_core` changes for six voids in ten thousand, and with it the order of a few rows |
 | Does another program find the same voids? | Yes. A second finder, written from the description alone and sharing no routine with ours, was run on 11 of the 16 maps. Of its voids clear of the edges ours has 98.9% to 99.8% (large) and 95.6% to 99.4% (small, fewest in `SDSS` and `BGS20`). It misses 6% to 9% of our large voids and 8% to 20% of the small ones: low points that its coarser search skips, and those that exist only because our Gaussian ends ([above](#how-a-void-is-found)). With the rules of [REVOLVER](https://github.com/seshnadathur/Revolver), whose method we use, our routines give 99.8% of REVOLVER’s own voids at the same place |
-| On the assumed universe? | Hardly. With a matter density of 0.29 or 0.34 instead of 0.3152, 97% to 99.6% come back within half a smoothing length. Their sizes change by 1.6% at most |
+| On the assumed universe? | Hardly. With a matter density of 0.29 or 0.34 instead of 0.3152, 97% to 99.8% come back within half a smoothing length. Their sizes change by 1.6% at most |
 | On the weights of the galaxies? | Without the weights against uneven imaging, 95% to 100% of the large voids come back. Without any weights, which also repair missing redshifts, it is 61% to 80% in DESI, 89% to 94% in BOSS and 99% in SDSS |
-| On single galaxies? | Yes. With one galaxy in ten left out, 69% to 81% of the large voids come back, and 66% to 75% of the small ones. That is the noise of sparse galaxies, and the reason for `p_empty` |
+| On single galaxies? | Yes. With one galaxy in ten left out, 69% to 81% of the large voids come back, and 66% to 76% of the small ones. That is the noise of sparse galaxies, and the reason for `p_empty` |
 | Are they empty of matter? | In the simulations, 58% to 75% of the large voids clear of the edges are truly empty, 41% to 57% of the small ones, and 24% to 34% of VIDE’s. Any place: 10% |
 | Is the chance right? | In simulations that it had not seen, voids with the same chance were off by 8 points at most for the large ones, 2 for the small ones and 9 for VIDE’s. In the test set, which was opened once after everything was frozen, it was 9 at most for our own voids. When the galaxies sit in their halos by another recipe, the total is off by up to 5 points, and voids with the same chance by up to 14 |
 | Do we miss voids? | Of the deepest 1% of the low points in the matter, smoothed like our large voids, we find 59% to 85%. By chance it would be 1% to 3%. Of the shallower half we find 38% to 57% |
-| Do two surveys see the same voids? | Two of four pairs do as often as the mocks predict. BOSS and DESI’s red galaxies: 29% and 30% (mocks 27%, chance 2%). SDSS and DESI’s fainter galaxies: 55% and 63% (mocks 53% and 51%, chance under 1%). The others agree less often. BOSS and DESI’s bright galaxies: 27% and 23% (mocks 32% and 34%, with fewer than 200 voids in each). DESI’s red and emission-line galaxies: 13.6% and 12.5% (mocks 15.8% and 14.3%). In both large pairs the agreement rises with `p_empty` as in the mocks, from 14% below 0.2 to 37% above 0.8 for BOSS and DESI’s red galaxies |
+| Do two surveys see the same voids? | Two of four pairs do as often as the mocks predict. BOSS and DESI’s red galaxies: 29% and 30% (mocks 27%, chance 2%). SDSS and DESI’s fainter galaxies: 57% and 63% (mocks 53% and 51%, chance under 1%). The others agree less often. BOSS and DESI’s bright galaxies: 27% and 23% (mocks 32% and 34%, with fewer than 200 voids in each). DESI’s red and emission-line galaxies: 13.6% and 12.5% (mocks 15.8% and 14.3%). In both large pairs the agreement rises with `p_empty` as in the mocks, from 14% below 0.2 to 37% above 0.8 for BOSS and DESI’s red galaxies |
 | Does an independent catalog agree? | Yes. 97% of our large `BGS20` voids lie inside a void of [DESIVAST](https://arxiv.org/abs/2411.00148)’s VoidFinder list (random places: 68%). Of its 74 largest spheres, 70 hold one of our centres (29% by chance) |
-| Do they look like the mocks’ voids? | Mostly. Of 134 comparisons of the large voids’ numbers, sizes, profiles, shapes and clustering, 8 have a probability below 1%, three of them for `BGS20`. For the small ones it is 25 of 124, and 7 of 107 for VIDE’s |
+| Do they look like the mocks’ voids? | Mostly. Of 134 comparisons of the large voids’ numbers, sizes, profiles, shapes and clustering, 8 have a probability below 1%, three of them for `BGS20`. For the small ones it is 26 of 124, and 7 of 107 for VIDE’s |
 
 ## What to be careful with
 
 - **Many voids are noise.** Of the large voids clear of the edges, one in three is not truly empty.
-- **The official mocks of `BGS20` and `SDSS` are weaker.** The faint galaxies of DESI’s simulated sample cluster 12% less than the real ones, in power. So the real voids are 2% to 5% larger than those in `abacus`. Against `r00` the sizes agree: 20.2 and 20.3 Mpc/h for `BGS20`, 18.0 and 18.7 for `SDSS`, which is within the scatter of so few voids.
+- **The official mocks of `BGS20` and `SDSS` are weaker.** The faint galaxies of DESI’s simulated sample cluster 12% less than the real ones, in power. So the real voids are 2% to 5% larger than those in `abacus`. Against `r00` the sizes agree: 20.2 and 20.3 Mpc/h for `BGS20`, 17.9 and 18.7 for `SDSS`, which is within the scatter of so few voids.
 - **`p_empty` drifts a little inside `LRG+ELG`:** it is 3 points too high near z = 0.8 and 2 points too low near z = 1.1.
 - **`p_empty` depends on how strongly the galaxies cluster.** For `SDSS`, `BGS20` and BOSS it was learned in `r00`, for the other samples in `abacus`, whose galaxies lose fibres as the real ones do. Learned in mocks whose galaxies cluster 8% to 12% too little, it would be 3 points higher for our voids and 3 to 5 for VIDE’s.
 - **The chances of BOSS’s voids are 1 to 2 points too high,** because the mocks they were learned in lose no galaxies to fibres. BOSS lost 4%, and 1.3% to failed redshifts. I measured this on 30 December ([how](final-method.md#boss-and-its-lost-galaxies)), and left the catalog as it is. The same must be expected for `BGS20`, whose chances were learned in the same mocks: in `BGS`, whose galaxies are the brighter ones of the same survey, lost fibres alone make such a chance 1 to 2 points too high. Beyond z = 0.67 BOSS’s galaxies also have 18% more variance than those of `r00`.
@@ -207,13 +208,20 @@ Voids clear of the edges, and in brackets the share that should be truly empty.
 
 ## Known faults
 
-Found on 31 December 2026, when every program was read again and tested against programs written anew. None of them changes a result of the paper by more than a part of its error. The lists are as they were.
+Found on 31 December 2026, when every program was read again and tested against programs written anew. Three larger ones are repaired in this version ([What changed](#what-changed-since-version-11)). These are left:
 
-- **The columns with 15 and 45 in their names hold spheres of 16 and 44 Mpc/h.** The counts come in shells of 2 Mpc/h. The chance uses the same spheres in the mocks and in the surveys, so it is right.
-- **`SDSS` makes up twice for galaxies that lost their fibre.** Its sample holds 8,200 galaxies with the redshift of their neighbour (6.2%), and our weight, one over the completeness of the sector, counts them again. So the expected density is wrong by 4% from sector to sector, and by 2% when smoothed over one degree. With the right weights 99% of the voids clear of the edges are the same ([the numbers](../finder/output/selection.txt)).
-- **The flat set of BOSS is wrong in a tenth of the northern sky.** This part was observed first, and has fewer galaxies below z = 0.43. The step that flattens the maps didn’t know it, and put 18% too many galaxies there into `BOSS1` and 14% too few into `BOSS2`. The main set is right. What the fault does to growth and geometry is in [the final method](final-method.md#boss-and-the-part-of-the-sky-that-was-observed-first).
-- **Our own mocks of BOSS don’t have this region.** So the chances there come from mocks with too many galaxies below z = 0.43. It concerns 239 large voids and 1,006 small ones clear of the edges. In mocks with the region, the chance of the large ones is still right, and that of the small ones 4 points too low.
+- **Our own mocks of BOSS don’t have the region that was observed first,** a tenth of the northern sky, with fewer galaxies below z = 0.43. So the chances there come from mocks with too many of them. It concerns 239 large voids and 1,006 small ones clear of the edges. In mocks with the region, the chance of the large ones is still right, and that of the small ones 4 points too low.
 - **Some small things:** 751 of the 1.9 million galaxies of `LRG+ELG` are in it twice, once as red and once as emission-line galaxies. The magnitudes of `SDSS` have no correction for evolution, those of `BGS20` do; with one, `SDSS` would have 5.5% more galaxies. `BGS20` has no weights against uneven imaging, because DESI’s team gives none.
+
+## What changed since version 1.1
+
+Version 1.1 is of 29 December 2026. Two days later every program was read again, and three mistakes came out that touch the lists. They are repaired, and nothing else is changed. The finder is the same.
+
+- **`SDSS`: weights.** The catalog of the galaxies gives a galaxy without a fibre the redshift of its neighbour (8,200 galaxies, 6.2%). Our weight, one over the completeness of the sector, made up for these a second time. Now it doesn’t. The voids were searched again in both sets. In the main set there are as many as before, and 98% to 99% of those clear of the edges lie at the same place within 1 Mpc/h. **Their chances rose:** 69% of the large ones are truly empty instead of 65%, and 44% of the small ones instead of 41%. With the old weights the sample had looked denser than the mocks that teach the chance.
+- **`BOSS1` and `BOSS2`, flat set, north.** A tenth of the northern sky was observed first and has fewer galaxies below z = 0.43. The step that flattens the maps didn’t know it, and put 18% too many galaxies there into `BOSS1` and 14% too few into `BOSS2`. The real survey and all 2,048 fast mocks were searched again. 91% of the real large voids of the north and 98% to 99% of the small ones are the same. The main set was right and has not changed.
+- **The columns with 15 and 45 in their names** hold spheres of 16 and 44 Mpc/h, and are called so now: `n16`, `w16`, `e16`, `n44`, `w44`, `e44`.
+
+New are the stacks of our mocks of BOSS with the region that was observed first (`r00-early`, in `flat/mocks/changed`). All other lists have the same rows and the same numbers as in version 1.1. If you used `BOSS`, `DESI` or the mocks of the main set, nothing changes for you but the names of these columns.
 
 ## What changed since version 1.0
 
