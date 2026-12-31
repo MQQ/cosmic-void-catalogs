@@ -21,6 +21,10 @@ which finders suit DESI, and the current recommendation rests on it.
 | `output/` | What the scripts printed on 24 and 25 December 2026. `final.txt` is the main table |
 | `finder_scores.csv` | The main table as data |
 
+**Every universe draws its galaxies with the same random numbers,** because `gal.c` always starts from the same first seed. So different universes share a part of their noise: 62% of it at k = 0.03 h/Mpc and 12% at 0.25, and 5% of their large voids coincide where
+chance gives 3%. The two samples of one universe have different seeds, so "found again" is right. The errors of the AP test in `round2/` don't change either: by −4% ± 5% for the large voids and 0.2% ± 0.9% for the small ones, measured on 31 December 2026.
+For new universes, give each one a first seed of its own.
+
 The two simulated universes take 8 GB and are not here. The lists in `res/` are enough to recompute "found again" on any
 computer. "Truly empty" needs the matter, so the universes have to be made again first.
 

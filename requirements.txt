@@ -6,3 +6,7 @@ scikit-learn==1.10.0
 astropy==7.2.4
 healpy==1.19.0
 matplotlib==3.11.2
+# Only for the full chain, which reads the original files of the surveys and of AbacusSummit:
+#   fitsio==1.4.2, and the program aria2c for the downloads
+#   abacusutils==2.1.2 with asdf==6.0.0, in an environment of their own, because they need a newer numpy (finder/matter.py, and "fetch" in finder/universes.py and finder/cleaned.py)
+#   VIDE 2.0 and the other finders: setup/

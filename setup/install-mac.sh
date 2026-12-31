@@ -18,7 +18,8 @@ get() {   # clone finders/<name> at the tested version
 [ "$(uname -sm)" = "Darwin arm64" ] || { echo "This script is for a Mac with Apple silicon. On Ubuntu use setup/install-ubuntu.sh" >&2; exit 1; }
 mkdir -p finders build
 
-if [ ! -x env/bin/python ]; then
+if [ ! -x env/bin/python ] || [ -e build/env.unfinished ]; then      # the mark stays when a step fails, and then the next run starts this part again
+  touch build/env.unfinished
   say "Python packages and compilers"
   "$(command -v mamba || command -v conda)" create -y -q -p "$E" -c conda-forge --override-channels \
     python=3.12 numpy=1.26.4 scipy=1.12.0 numba scikit-learn astropy healpy matplotlib h5py psutil cython=3.0 pyfftw \
@@ -28,6 +29,7 @@ if [ ! -x env/bin/python ]; then
   env/bin/python -m pip install -q --no-deps pyvide==1.0.0 pysif==0.6.1 bitvf==0.2.0 otswap==0.5.0 multivoro==0.1.3
   # some wheels bring their own copy of the OpenMP library, and two copies in one program crash: make them all use env/'s
   find env/lib/python3.12/site-packages -name libomp.dylib -type f | while read -r f; do mv "$f" "$f.orig"; ln -s "$E/lib/libomp.dylib" "$f"; done
+  rm build/env.unfinished
 fi
 
 get Revolver; get vide_public

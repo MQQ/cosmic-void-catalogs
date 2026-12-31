@@ -10,7 +10,7 @@ of 1,024 Mpc/h.
 | `g1`, `g2` | DESI's red galaxies below z = 0.8 | 3.6e-4 | 2.0 | 24 |
 | `b1`, `b2` | DESI's bright galaxies | 3e-3 | 1.46 | 4 |
 
-The two samples of a universe follow the same matter.
+The two samples of a universe follow the same matter. Samples with the same name in different universes share a part of their noise ([why](../README.md#what-is-here), and why it does no harm).
 
 For the AP test, seeds 101 to 108 also exist with another matter density than 0.3111. They keep the random waves and today's sigma8.
 

@@ -19,5 +19,7 @@ They ran on our machine at Amazon on 29 December 2026, from `/data/work`. Togeth
 | `rel11.sh` | The simulated surveys' lists for version 1.1 of the catalogs |
 | `after.sh` | After the real surveys: the statistics with the final chances, and the rest of version 1.1 |
 
+Some of these scripts went on after a step that failed. On 31 December 2026 all their logs were searched: every step that had failed was repeated before anything used it, and no step of the test set or of the real surveys failed. The logs are in our storage, in `tar-r/results-final.tar.gz`.
+
 **The proof of the order:** `frozen.sha` has the checksums of all programs at the moment of the freeze (git tag `method-final`), `frozen-2.sha` those after the errors were raised (tag `method-final-raised`, without the programs that only draw figures or fill in the paper).
 The tags belong to our working repository. The programs in this one have the same content in an ordinary layout, so their checksums differ.

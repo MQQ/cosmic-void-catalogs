@@ -163,3 +163,26 @@ Added on 31 December 2026, after the final reading. The matter of the simulation
 The edges of the real lensing maps, which the expected signal doesn't know, work the other way. In the maps of one simulation they take away 0.7% of the lensing around the voids of our own mocks, and nothing around those of DESI's.
 
 **We did not change the results.** The paper says so.
+
+## The error bars of SDSS
+
+Added on 31 December 2026, after the final reading. The error from chance is the scatter of the fast mocks. SDSS has none, so it got the scatter of a stand-in, cut out of DESI's mocks. That covers 62% of SDSS's sky, with only 29% of the volume in which voids are clear of the edges. Our own 40 mocks have the whole sky of SDSS. They scatter 0.70 ± 0.08 times as much in the growth, and 1.4 ± 0.2 times as much in the stretch. So the growth from SDSS is known better than we say (0.30 ± 0.12 instead of ± 0.16), and its stretch worse (± 5.7% instead of ± 4.2%).
+
+SDSS has 1% of the weight in the average growth and 8% in the average stretch. With the scatter of our own mocks these averages would move by less than 0.005 and 0.1 points. **We did not change the results.** The paper says which mocks the error bars come from.
+
+## The halos of our own mocks
+
+Added on 31 December 2026, after the final reading. Our own mocks put galaxies into the halos of AbacusSummit as its halo finder left them. The team of these simulations [recommends](https://abacusutils.readthedocs.io/en/latest/compaso.html) a second version, which was cleaned afterwards: a halo that had been part of a larger one before is given back to it. DESI's own mocks use that one. We noticed it only now. It gives back 2% to 6% of the halos that are heavy enough for a galaxy, and 1% to 2% of those above 10^13 solar masses.
+
+`finder/cleaned.py` makes our mocks again from the cleaned halos, tunes them until they cluster like the real galaxies, searches them, and reads them with the final method ([output](../finder/output/cleaned.txt)). What we would expect of the real surveys then changes by:
+
+| | Growth | Stretch |
+|---|---|---|
+| All samples | −0.006 ± 0.004 (error of the result: 0.06) | +0.05% ± 0.12% (1.5%) |
+| DESI | −0.014 ± 0.004 (0.06) | −0.03% ± 0.19% (1.7%) |
+| BOSS | +0.011 ± 0.005 (0.08) | +0.30% ± 0.15% (2.4%) |
+| The largest change in one sample, over its error | −0.38 (`LRG+ELG`) | +0.14 (`BOSS2`) |
+
+These come from eight or nine of the ten simulations, because Amazon took a machine back before the last one was searched. The chance of being truly empty, learned in the published mocks, is right in the new ones, too, within one point for the large voids and the small ones of all four samples. The matter inside the voids is the same within 1% (`SDSS`: 2%, within the noise), so the lensing we expect stays as it is. **We did not change the results.** The paper says so.
+
+The same test shows that the whole chain can be repeated: with the halos as we had used them, the mocks of the first simulation, made again from the public files and searched again, give the published numbers within 0.000001 in 31 of 32 cases. In the last there is one void more or less.

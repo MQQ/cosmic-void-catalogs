@@ -27,7 +27,8 @@ fi
 
 [ "$(uname)" = Linux ] || { echo "This script installs with apt, and was only tested on Ubuntu 24.04." >&2; exit 1; }
 mkdir -p finders build
-if [ ! -x env/bin/python ]; then
+if [ ! -x env/bin/python ] || [ -e build/env.unfinished ]; then      # the mark stays when a step fails, and then the next run starts this part again
+  touch build/env.unfinished; rm -rf env
   say "system packages"
   $SUDO apt-get update -qq
   apt_get build-essential gfortran git patch libgsl-dev libcgal-dev libfftw3-dev libgmp-dev libmpfr-dev
@@ -35,6 +36,7 @@ if [ ! -x env/bin/python ]; then
   say "Python packages"
   uv venv -q --python 3.12 env
   pip_ -r setup/requirements.txt
+  rm build/env.unfinished
 fi
 
 if [ "${1:-}" = versus ]; then

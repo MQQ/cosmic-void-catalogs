@@ -77,16 +77,18 @@ Each explains itself in its first lines, and says how to run it.
 | `test_revolver.py` | How much do our voids differ from those of REVOLVER as published? |
 | `selection.py` | Are the galaxies of our own mocks selected like the real ones: their number at each redshift, their clustering in the near, middle and far part of each sample, and the galaxies lost to fibres? (30 December 2026) |
 | `lost.py` | What do BOSS's lost galaxies change in the growth, the stretch and the chance? (30 December 2026, after the final reading) |
-| `test_plain.py` | Does a second finder, written from the paper's description alone, see the same voids? And how many voids exist only because our Gaussian ends at four smoothing lengths? (this and the next six: 31 December 2026, after the final reading) |
+| `test_plain.py` | Does a second finder, written from the paper's description alone, see the same voids? And how many voids exist only because our Gaussian ends at four smoothing lengths? (this and the next seven: 31 December 2026, after the final reading) |
 | `test_rules.py` | With REVOLVER's own rules, do our routines return REVOLVER's voids? |
 | `test_shift.py` | As `test_grid.py`, for samples that it does not have |
 | `early.py` | A fault in BOSS's flattened maps: how large it is, and what it does to growth, stretch and the chance |
 | `repeats.py` | How much of a survey's volume do the observers of our own mocks see more than once? |
 | `front.py` | Do DESI's voids at z = 0.8 to 1.1 have more galaxies in front of them than other places? |
 | `matter_grid.py` | How much of the expected lensing and cooling does the grid of the matter take away? |
+| `cleaned.py` | Our own mocks use the halos of AbacusSummit as its halo finder left them. What changes with the cleaned ones, which its team recommends? |
 | `test_teachers.py` | Is the chance off in our own mocks because of the lost fibres, or because of the galaxies' places in their halos? |
 
-`test_truth.py`, `test_holes.py`, `test_edges.py`, `test_vide.py` and the first runs of `test_grid.py` use the simulated surveys of [benchmark/round3](../benchmark/round3/README.md), the others the real surveys and the
+`test_truth.py`, `test_holes.py`, `test_edges.py`, `test_vide.py` and the first runs of `test_grid.py` use the simulated surveys of [benchmark/round3](../benchmark/round3/README.md). Start these five with `round3.py`, for example `python round3.py test_grid.py LRG2`:
+they need the module `mocks.py` of that folder, not the one with the same name here. The other tests use the real surveys and the
 official mocks. What all programs printed is in `output/`, and in `output/2026-12-28/` what the cosmology and the statistics printed on that day, before the final method. The catalogs were made on a machine with 192 cores.
 
 **From nothing to the results,** on a machine with the data disk at `/data`:

@@ -50,6 +50,8 @@ same files. The other three universes were not made again.
 
 - `patchy.py` gives every spot the average completeness for its number of visits. Real fibres miss more galaxies in crowded spots.
 - One simulated universe per survey sample, repeated to fill the volume, at z = 0.5 or 0.95. Nothing changes along the line of sight.
+- The galaxies' motions shift them along one axis of the cube, not along the line of sight. That does not matter for counting voids, but don't use the shapes.
+- "Volume clear of the edges" in `samples.txt` counts each place by the density of its galaxies.
 - The simulated BOSS has 11% to 13% more galaxies than the real one, and the DESI samples are within 1% to 10% of theirs.
 - The flag inside `fastvoid.py` guesses the survey's outline from the random points, and calls too many voids clear of the edges. Use
   `mocks.cover`, which takes the true outline.

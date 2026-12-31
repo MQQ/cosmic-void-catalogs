@@ -1,6 +1,6 @@
 """AP and growth errors by finder. ap_table.py [short]
 Data: monopole and quadrupole of centre-galaxy correlation, 0-120 Mpc/h (galaxy pairs from 24). Free: AP stretch, growth, dilation, amplitude.
-Derivatives are cross-multiplied between different universes only, so their noise does not add fake information. Errors on the errors: leave one universe out.
+Derivatives are cross-multiplied between different universes only, so that their noise adds no fake information. (The universes share a part of their random numbers, see ../README.md. It changes these errors by -4% +- 5% for the large voids, 0.2% +- 0.9% for the small ones.) Errors on the errors: leave one universe out.
 """
 
 from ap_read import *

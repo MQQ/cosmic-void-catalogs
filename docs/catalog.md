@@ -49,7 +49,7 @@ Unpack all of them in the same folder. `PACKAGES.sha256` has their checksums, `S
 | `real/large.fits`, `small.fits`, `vide.fits` | The voids of all samples, one row each |
 | `real/confirmed.fits` | Voids that two surveys see independently |
 | `real/profiles_large.fits`, `_small`, `_vide` | Galaxies, and galaxies expected, in shells of 2 Mpc/h out to 100 around every void. Row i belongs to row i of the list |
-| `real/stacks.npz` | Galaxies around all voids together, by size of the void, distance and angle to the line of sight |
+| `real/stacks.npz` | Galaxies around all voids together, by size of the void, distance and angle to the line of sight. Voids without a size `r_half` are left out: 737 of VIDE’s that are clear of the edges, hardly any of ours |
 | `maps/<sample>_<cap>.fits` | What each survey has seen: its outline, and the density of galaxies expected at each place and distance |
 | `mocks/<set>/<number>_large.fits` and so on | The same lists from the mocks. Those with a simulation behind them also say what matter really lies around each void |
 | `mocks/<set>/<number>_stacks.npz` | The same stacks from the mocks |
@@ -101,7 +101,7 @@ Voids clear of the edges, and in brackets the share that should be truly empty.
 
 **VIDE 2.0,** unchanged, in its survey mode. It builds voids from the cells around the galaxies. Holes and gaps narrower than 2.5 galaxy spacings are hidden from it, because it would otherwise throw away nearly every void next to one.
 
-**Truly empty** has one meaning everywhere here: the matter within 20 Mpc/h of the centre is among the emptiest tenth of all places in the universe. For the two dense samples, `SDSS` and `BGS20`, whose voids are half as large, it is the matter within 10 Mpc/h.
+**Truly empty** has one meaning everywhere here: the matter within 20 Mpc/h of the centre is among the emptiest tenth of all places in the universe. For the two dense samples, `SDSS` and `BGS20`, whose voids are half as large, it is the matter within 10 Mpc/h. (Strictly it is a little less than a tenth: 9.3% to 9.8% of random places pass, because the limit comes from the cells of a grid, and the matter at a void is interpolated between them.)
 
 ## The columns
 
@@ -194,11 +194,12 @@ Voids clear of the edges, and in brackets the share that should be truly empty.
 - **The official mocks of `BGS20` and `SDSS` are weaker.** The faint galaxies of DESI’s simulated sample cluster 12% less than the real ones, in power. So the real voids are 2% to 5% larger than those in `abacus`. Against `r00` the sizes agree: 20.2 and 20.3 Mpc/h for `BGS20`, 18.0 and 18.7 for `SDSS`, which is within the scatter of so few voids.
 - **`p_empty` drifts a little inside `LRG+ELG`:** it is 3 points too high near z = 0.8 and 2 points too low near z = 1.1.
 - **`p_empty` depends on how strongly the galaxies cluster.** For `SDSS`, `BGS20` and BOSS it was learned in `r00`, for the other samples in `abacus`, whose galaxies lose fibres as the real ones do. Learned in mocks whose galaxies cluster 8% to 12% too little, it would be 3 points higher for our voids and 3 to 5 for VIDE’s.
-- **The chances of BOSS’s voids are 1 to 2 points too high,** because the mocks they were learned in lose no galaxies to fibres. BOSS lost 4%, and 1.3% to failed redshifts. I measured this on 30 December ([how](final-method.md#boss-and-its-lost-galaxies)), and left the catalog as it is. Beyond z = 0.67 BOSS’s galaxies also have 18% more variance than those of `r00`.
+- **The chances of BOSS’s voids are 1 to 2 points too high,** because the mocks they were learned in lose no galaxies to fibres. BOSS lost 4%, and 1.3% to failed redshifts. I measured this on 30 December ([how](final-method.md#boss-and-its-lost-galaxies)), and left the catalog as it is. The same must be expected for `BGS20`, whose chances were learned in the same mocks: in `BGS`, whose galaxies are the brighter ones of the same survey, lost fibres alone make such a chance 1 to 2 points too high. Beyond z = 0.67 BOSS’s galaxies also have 18% more variance than those of `r00`.
 - **`LRG+ELG`:** beyond z = 0.9 the mocks’ galaxies cluster too strongly. These voids also have more matter in front of them than other places, probably because distant galaxies got fewer fibres where the sky is crowded. In the mocks this takes away almost a quarter of their lensing.
 - **The real voids hold a few more galaxies near their centres** than those of the official mocks: the large ones 12% to 13% at z = 0.1 to 0.5, and 2% to 6% beyond. Against `r00`, and without the effect of the lost fibres, it is 6% for `BOSS1` and `LRG1`, 10% for `LRG2`, 3% fewer in `LRG+ELG`, and no difference in the other four. None of the fifteen recipes repairs all samples. The reason is not known.
 - **The fast mocks (`ez`, `patchy`) have other profiles than the real voids.** Don’t learn shapes from them.
 - **`r00` rests on one recipe** for placing galaxies in halos, tuned until they were as numerous and clustered as strongly as the real ones. `r01` to `r14` show what other recipes change.
+- **Our own mocks use the halos of AbacusSummit as its halo finder left them,** and not the cleaned version that its team recommends. I noticed it on 31 December and made the mocks again from the cleaned halos: the chances stay right within one point, and what we expect of growth and geometry changes by a tenth of the errors ([the numbers](final-method.md#the-halos-of-our-own-mocks)).
 - **The SDSS stand-in** covers 62% of SDSS’s sky and has far more edges than SDSS itself: the volume in which its voids are clear of them is only 29% of SDSS’s. So take `r00` for SDSS, not `abacus`.
 - **Some of our own mocks see a place twice.** A survey that is larger than the cube of its simulation sees some of it from two sides: 10% of the volume of `BOSS1`, 29% of `BOSS2`, 20% of `LRG1`, 34% of `LRG2` and 59% of `LRG+ELG`. So these mocks have fewer independent waves than their volume says.
 - **The simulations that teach the chance share one cosmology.** In another universe it could be off.
