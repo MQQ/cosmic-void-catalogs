@@ -54,6 +54,7 @@ Each explains itself in its first lines, and says how to run it.
 | `cosmology.py` | Turns the measurements into the growth of structure, the matter density, and the test of gravity |
 | `skymaps.py` | What the matter of the ten simulations does to the CMB: lensing and cooling |
 | `cross.py`, `parts.py` | The lensing and the cooling of the CMB by our voids, against the simulations, and the lensing taken apart |
+| `same_sky.py` | Do BOSS and DESI's red galaxies lens the CMB alike where both see the same sky? (31 December 2026, after the final reading) |
 | `supervoids.py` | The cooling by low points of maps smoothed over 30 to 60 Mpc/h |
 | `figures_cosmology.py` | The figures of the documents about cosmology |
 | `figures_paper.py`, `paper_numbers.py` | The figures of the paper, and every number in it that comes from our results |

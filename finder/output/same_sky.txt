@@ -1,0 +1,51 @@
+python same_sky.py mocks <work> /data: our own mocks, before the real surveys were read for this
+
+--- galaxies, z = 0.4 to 0.75, 6321 square degrees
+mocks on the real maps: level, scatter         BOSS -0.005 ± 0.062, DESI -0.013 ± 0.062, BOSS less DESI +0.008 ± 0.041
+the same scatter from the power of the maps    BOSS 0.081, DESI 0.080, BOSS less DESI 0.043, correlation of both 0.86
+should be 1, 1 and 0: without noise            BOSS 0.999 ± 0.006, DESI 0.999 ± 0.007, BOSS less DESI +0.000 ± 0.003
+with the noise of the real maps                BOSS 1.019 ± 0.013, DESI 1.020 ± 0.012, BOSS less DESI -0.001 ± 0.007
+   one such survey scatters by                 BOSS 0.059, DESI 0.051, BOSS less DESI 0.048
+lost fibres change the lensing at DESI's galaxies by +0.012 ± 0.005. How much the scales count: 40-70 0.26, 70-110 0.32, 110-180 0.33, 180-400 0.09
+--- galaxies, z = 0.4 to 0.6, 6321 square degrees
+mocks on the real maps: level, scatter         BOSS 0.002 ± 0.077, DESI -0.013 ± 0.078, BOSS less DESI +0.015 ± 0.050
+the same scatter from the power of the maps    BOSS 0.100, DESI 0.102, BOSS less DESI 0.051, correlation of both 0.87
+should be 1, 1 and 0: without noise            BOSS 0.997 ± 0.008, DESI 0.996 ± 0.009, BOSS less DESI +0.001 ± 0.006
+with the noise of the real maps                BOSS 1.029 ± 0.015, DESI 1.028 ± 0.017, BOSS less DESI +0.001 ± 0.010
+   one such survey scatters by                 BOSS 0.073, DESI 0.077, BOSS less DESI 0.062
+lost fibres change the lensing at DESI's galaxies by +0.011 ± 0.007. How much the scales count: 40-70 0.26, 70-110 0.32, 110-180 0.33, 180-400 0.09
+--- galaxies, z = 0.6 to 0.75, 6321 square degrees
+mocks on the real maps: level, scatter         BOSS -0.021 ± 0.109, DESI -0.015 ± 0.110, BOSS less DESI -0.005 ± 0.092
+the same scatter from the power of the maps    BOSS 0.131, DESI 0.119, BOSS less DESI 0.081, correlation of both 0.79
+should be 1, 1 and 0: without noise            BOSS 1.003 ± 0.011, DESI 1.003 ± 0.010, BOSS less DESI +0.000 ± 0.009
+with the noise of the real maps                BOSS 0.995 ± 0.021, DESI 1.001 ± 0.030, BOSS less DESI -0.006 ± 0.024
+   one such survey scatters by                 BOSS 0.123, DESI 0.129, BOSS less DESI 0.098
+lost fibres change the lensing at DESI's galaxies by +0.014 ± 0.006. How much the scales count: 40-70 0.26, 70-110 0.32, 110-180 0.33, 180-400 0.09
+--- voids
+mocks on the real maps: level, scatter         BOSS -0.026 ± 0.127, DESI 0.012 ± 0.152, BOSS less DESI -0.039 ± 0.127
+should be 1, 1 and 0: without noise            BOSS 1.026 ± 0.016, DESI 1.019 ± 0.022, BOSS less DESI +0.007 ± 0.015
+
+python same_sky.py real /data: the real surveys, once (31 December 2026, after the final reading)
+
+--- z = 0.4 to 0.75: 6321 square degrees, DESI has 0.34 of BOSS's galaxies there, too
+lensing at the galaxies                        BOSS 0.754 ± 0.083, DESI 0.809 ± 0.081, BOSS less DESI -0.055 ± 0.047
+                                               -1.2 errors | both as one: 0.785 ± 0.079
+   by scale: 40-70 BOSS 0.60 ± 0.15, DESI 0.62 ± 0.14, difference -0.02 ± 0.06 | 70-110 BOSS 0.66 ± 0.12, DESI 0.77 ± 0.12, difference -0.11 ± 0.08 | 110-180 BOSS 0.92 ± 0.10, DESI 0.95 ± 0.12, difference -0.02 ± 0.09 | 180-400 BOSS 0.94 ± 0.10, DESI 1.03 ± 0.09, difference -0.09 ± 0.09
+   power of the maps of galaxies over the mocks: 40-70 BOSS 1.10 ± 0.08, DESI 0.97 ± 0.07, BOSS times DESI 1.02 ± 0.07 | 70-110 BOSS 1.02 ± 0.05, DESI 0.97 ± 0.05, BOSS times DESI 1.01 ± 0.04 | 110-180 BOSS 1.11 ± 0.04, DESI 0.99 ± 0.03, BOSS times DESI 1.09 ± 0.03 | 180-400 BOSS 1.04 ± 0.02, DESI 0.85 ± 0.03, BOSS times DESI 1.09 ± 0.02
+   correlation of the two maps: 40-70 1.022, mocks 1.035 ± 0.006, from the galaxies that both have 0.05 | 70-110 1.066, mocks 1.050 ± 0.007, from the galaxies that both have 0.07 | 110-180 1.132, mocks 1.087 ± 0.008, from the galaxies that both have 0.11 | 180-400 1.412, mocks 1.213 ± 0.009, from the galaxies that both have 0.23
+--- z = 0.4 to 0.6: 6321 square degrees, DESI has 0.33 of BOSS's galaxies there, too
+lensing at the galaxies                        BOSS 0.708 ± 0.102, DESI 0.804 ± 0.105, BOSS less DESI -0.096 ± 0.055
+                                               -1.7 errors | both as one: 0.747 ± 0.100
+   by scale: 40-70 BOSS 0.40 ± 0.19, DESI 0.45 ± 0.18, difference -0.06 ± 0.08 | 70-110 BOSS 0.66 ± 0.16, DESI 0.84 ± 0.17, difference -0.18 ± 0.11 | 110-180 BOSS 0.95 ± 0.13, DESI 0.99 ± 0.14, difference -0.05 ± 0.09 | 180-400 BOSS 0.92 ± 0.12, DESI 0.98 ± 0.13, difference -0.06 ± 0.09
+   power of the maps of galaxies over the mocks: 40-70 BOSS 1.06 ± 0.08, DESI 1.00 ± 0.08, BOSS times DESI 1.02 ± 0.07 | 70-110 BOSS 1.05 ± 0.05, DESI 1.03 ± 0.04, BOSS times DESI 1.05 ± 0.04 | 110-180 BOSS 1.06 ± 0.04, DESI 1.00 ± 0.03, BOSS times DESI 1.06 ± 0.03 | 180-400 BOSS 1.00 ± 0.02, DESI 0.88 ± 0.02, BOSS times DESI 1.07 ± 0.02
+   correlation of the two maps: 40-70 1.030, mocks 1.038 ± 0.005, from the galaxies that both have 0.05 | 70-110 1.060, mocks 1.052 ± 0.006, from the galaxies that both have 0.07 | 110-180 1.128, mocks 1.093 ± 0.006, from the galaxies that both have 0.11 | 180-400 1.395, mocks 1.223 ± 0.009, from the galaxies that both have 0.24
+--- z = 0.6 to 0.75: 6321 square degrees, DESI has 0.40 of BOSS's galaxies there, too
+lensing at the galaxies                        BOSS 0.871 ± 0.139, DESI 0.831 ± 0.121, BOSS less DESI +0.041 ± 0.087
+                                               +0.5 errors | both as one: 0.838 ± 0.120
+   by scale: 40-70 BOSS 1.09 ± 0.26, DESI 1.00 ± 0.27, difference +0.09 ± 0.16 | 70-110 BOSS 0.65 ± 0.25, DESI 0.59 ± 0.18, difference +0.06 ± 0.15 | 110-180 BOSS 0.89 ± 0.17, DESI 0.86 ± 0.19, difference +0.03 ± 0.16 | 180-400 BOSS 0.98 ± 0.19, DESI 1.12 ± 0.15, difference -0.13 ± 0.18
+   power of the maps of galaxies over the mocks: 40-70 BOSS 1.04 ± 0.07, DESI 0.91 ± 0.07, BOSS times DESI 0.99 ± 0.06 | 70-110 BOSS 1.13 ± 0.06, DESI 0.95 ± 0.04, BOSS times DESI 1.06 ± 0.04 | 110-180 BOSS 1.10 ± 0.05, DESI 0.97 ± 0.03, BOSS times DESI 1.10 ± 0.03 | 180-400 BOSS 1.10 ± 0.04, DESI 0.90 ± 0.03, BOSS times DESI 1.17 ± 0.02
+   correlation of the two maps: 40-70 1.055, mocks 1.034 ± 0.012, from the galaxies that both have 0.05 | 70-110 1.077, mocks 1.052 ± 0.013, from the galaxies that both have 0.07 | 110-180 1.150, mocks 1.079 ± 0.008, from the galaxies that both have 0.10 | 180-400 1.394, mocks 1.187 ± 0.014, from the galaxies that both have 0.22
+--- voids
+lensing at the voids on the same sky           BOSS 0.593 ± 0.127, DESI 0.941 ± 0.152, BOSS less DESI -0.348 ± 0.127
+                                               -2.7 errors | mocks that differ more: 1 of 40
+one number for the galaxies and the voids of both: 0.799 ± 0.062, chi2 = 8.4 for 3 degrees of freedom, chance 0.04

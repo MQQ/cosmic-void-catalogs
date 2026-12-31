@@ -277,6 +277,16 @@ def cosmology(folder):
         put('shows' + t, a if a == b else a + ' to ' + b)
     for t, n in (('Near', 'BOSS1'), ('Far', 'BOSS2'), ('One', 'LRG1'), ('Two', 'LRG2'), ('Three', 'LRG+ELG')):
         put('gal' + t, math(pm(*g[n][2:4])))
+    g = L('cross_same_sky_show')
+    a, v = g['z = 0.4 to 0.75'], g['voids']
+    put('sameBoss', math(pm(a[0], a[2])))
+    put('sameDesi', math(pm(a[1], a[3])))
+    put('sameLess', math(pm(-a[4], a[5], 3)))
+    put('sameVoidBoss', math(pm(v[0], v[2])))
+    put('sameVoidDesi', math(pm(v[1], v[3])))
+    put(
+        'sameVoidSigma', math('%.1f\\sigma' % abs(v[4] / v[5]))
+    )  # the lensing where BOSS and DESI see the same sky (same_sky.py)
     put('stretchAll', math('%+.3f\\pm%.3f' % (m[3], m[4])))
     put('gChi', '%.1f' % m[2])
     put('fChi', '%.1f' % m[5])

@@ -56,6 +56,7 @@ A mock without any void of a sample simply has no rows for it. That happens only
 | `cosmology/cross_profile_kappa.npz` | The lensing around the voids by distance, in the surveys and in our mocks | Figure 7 | `cross.py` |
 | `cosmology/cross_supervoids_together.npz` | The cooling by supervoids, for five smoothing lengths | Figure 8 | `supervoids.py` |
 | `cosmology/cross_normal_*.npz`, `cross_parts_show.npz` | Tests of the lensing: the scale of the maps, and the voids against the galaxies | Section 8 | `cross.py`, `parts.py` |
+| `cosmology/cross_same_sky_show.npz` | The lensing by BOSS and by DESI where both see the same sky | Section 9.2 | `same_sky.py` |
 | `statistics/chance_voids.npz` | 1.6 million voids of simulations that `p_empty` had not seen: their chance, and the matter around them | Figure 2 | `chance_voids.py` |
 | `statistics/results.npz`, `compare.npz` | Numbers, sizes, profiles, shapes, and clustering of the voids, in the surveys and the mocks | Figure 3 | `results.py`, `compare.py` |
 | `statistics/pairs_chance.npz`, `pairs/middle_NGC.npz` | Voids that two surveys see | Figure 4 | `pairs_chance.py`, `pairs.py` |

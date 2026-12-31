@@ -1,6 +1,6 @@
 # The final method
 
-Written on 29 December 2026, before the real surveys were read with it. It says how the numbers of the paper on growth, geometry, lensing and gravity will be made, and what changes compared with the results of 28 December, which an appendix of the paper describes. After the freeze (git tag `method-final`) nothing here changes any more, but for the repair of four mistakes on 31 December ([The correction](#the-correction-of-31-december-2026)). The test of the method is in [test-set.md](test-set.md).
+Written on 29 December 2026, before the real surveys were read with it. It says how the numbers of the paper on growth, geometry, lensing and gravity will be made, and what changes compared with the results of 28 December, which an appendix of the paper describes. After the freeze (git tag `method-final`) nothing here changes any more, but for the repair of four mistakes on 31 December ([The correction](#the-correction-of-31-december-2026)). One comparison was added after it ([BOSS and DESI on the same sky](#boss-and-desi-on-the-same-sky)). The test of the method is in [test-set.md](test-set.md).
 
 **What we knew when we wrote this:** the results of 28 December, the two failed checks of the geometry, and the first two answers about false patterns on the sky (`finder/patterns.py`). So this is not a blind analysis.
 What we can promise: the changes were decided for reasons that don't depend on what they do to the results, no result from the real surveys was read with them before, and both sets of results will be in the paper.
@@ -157,6 +157,32 @@ So this is a correction, not a new analysis. The paper gives both sets of values
 - **What no repair touches came out the same:** the growth and the stretch of all five samples of DESI, and the supervoids, to the last digit.
 - **The rest moved as the simulations had said:** they had expected 1.10 and +4.3% for BOSS's growth and stretch, and 0.825 for the lensing of all voids.
 - **The checks give the same verdicts.** The seven lensing maps that should show nothing show nothing (1.3 sigma at most). In maps for a matter density of 0.27 and 0.37 the average stretch moves by −0.2% ± 0.4% and +0.4% ± 0.3% (allowed: 0.65%). The check across the sky fails again: voids look 1.7% ± 0.7% longer from east to west than from north to south, 2.3 sigma. Between the two diagonals it is 0.2% ± 0.7%.
+
+## BOSS and DESI on the same sky
+
+Added on 31 December 2026, after the corrected final reading. BOSS's voids and galaxies lens the CMB too weakly. Is its catalog the reason? BOSS and DESI's red galaxies share a part of the sky between z = 0.4 and 0.75. There the matter is the same for both, and so is the noise of the CMB. So both must show the same lensing.
+I allowed one more reading of the real surveys for this comparison alone. It changes no result.
+
+**How** (`finder/same_sky.py`, [output](../finder/output/same_sky.txt)): both maps of galaxies get the same weights with distance, and the angular scales count as for the voids. What to expect comes from our own mocks, in which one observer sees both surveys in the same matter. DESI's lost fibres are in it.
+
+**The rules,** written and committed before the reading:
+
+- The method passes if the mocks return 1 for both surveys and no difference, within two errors. They returned 1.019 ± 0.013, 1.020 ± 0.012 and −0.001 ± 0.007.
+- What counts is the difference at the galaxies between z = 0.4 and 0.75. BOSS's catalog is the reason if it is more than 2.5 errors below zero.
+- It is not if the difference is within 1.5 errors of zero, and one of 0.2, about what BOSS's galaxies lack, would have been above 2.5 errors. Everything else stays open.
+- The parts in redshift, the scales, the voids and the maps of the galaxies are looked at, but decide nothing.
+
+| Lensing over the simulated one | BOSS | DESI | BOSS less DESI |
+|---|---|---|---|
+| Galaxies, z = 0.4 to 0.75 | 0.754 ± 0.083 | 0.809 ± 0.081 | −0.055 ± 0.047 |
+| Galaxies, z = 0.4 to 0.6 | 0.708 ± 0.102 | 0.804 ± 0.105 | −0.096 ± 0.055 |
+| Galaxies, z = 0.6 to 0.75 | 0.871 ± 0.139 | 0.831 ± 0.121 | +0.041 ± 0.087 |
+| Voids, z = 0.4 to 0.75 | 0.593 ± 0.127 | 0.941 ± 0.152 | −0.348 ± 0.127 |
+
+- **By the rules, BOSS's catalog is not the reason.** The difference is 1.2 errors, and one of 0.2 would have been 4.3. A small fault is still possible: at z = 0.4 to 0.6 BOSS is 1.7 errors lower, where [Maus and others](https://arxiv.org/abs/2505.20656) see a mild difference, too.
+- **Both are low on large scales only:** 0.60 and 0.62 at multipoles of 40 to 70, 0.66 and 0.77 at 70 to 110, and 0.92 to 1.03 above.
+- **Both maps show the same structures,** as strongly as in the mocks: 1.02 ± 0.07 and 1.01 ± 0.04 at the two largest scales, for BOSS's map times DESI's. DESI has a third of BOSS's galaxies there, too.
+- **The voids differ by 2.7 errors.** One of our 40 mocks differs more. One number for the galaxies and the voids of both surveys, 0.80 ± 0.06, fits with a chance of 4%.
 
 ## BOSS and its lost galaxies
 
