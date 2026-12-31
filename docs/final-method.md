@@ -1,6 +1,6 @@
 # The final method
 
-Written on 29 December 2026, before the real surveys were read with it. It says how the numbers of the paper on growth, geometry, lensing and gravity will be made, and what changes compared with the results of 28 December, which are the first version in the paper. After the freeze (git tag `method-final`) nothing here changes any more, but for the repair of four mistakes on 31 December ([The correction](#the-correction-of-31-december-2026)). The test of the method is in [test-set.md](test-set.md).
+Written on 29 December 2026, before the real surveys were read with it. It says how the numbers of the paper on growth, geometry, lensing and gravity will be made, and what changes compared with the results of 28 December, which an appendix of the paper describes. After the freeze (git tag `method-final`) nothing here changes any more, but for the repair of four mistakes on 31 December ([The correction](#the-correction-of-31-december-2026)). The test of the method is in [test-set.md](test-set.md).
 
 **What we knew when we wrote this:** the results of 28 December, the two failed checks of the geometry, and the first two answers about false patterns on the sky (`finder/patterns.py`). So this is not a blind analysis.
 What we can promise: the changes were decided for reasons that don't depend on what they do to the results, no result from the real surveys was read with them before, and both sets of results will be in the paper.
@@ -229,3 +229,17 @@ Added on 31 December 2026, after the final reading. Our own mocks put galaxies i
 These come from eight or nine of the ten simulations, because Amazon took a machine back before the last one was searched. The chance of being truly empty, learned in the published mocks, is right in the new ones, too, within one point for the large voids and the small ones of all four samples. The matter inside the voids is the same within 1% (`SDSS`: 2%, within the noise), so the lensing we expect stays as it is. **We did not change the results.** The paper says so.
 
 The same test shows that the whole chain can be repeated: with the halos as we had used them, the mocks of the first simulation, made again from the public files and searched again, give the published numbers within 0.000001 in 31 of 32 cases. In the last there is one void more or less.
+
+## All versions side by side
+
+Added on 31 December 2026, from the printed results. The paper describes the changes in its last appendix, and gives the results of the first look, of the frozen method, and after the correction. The averages:
+
+| Version | Growth, all | DESI | BOSS | Stretch, all | What was new |
+|---|---|---|---|---|---|
+| First look, 28 December, without `SDSS` and `BGS20` | 0.99 ± 0.04 | 1.02 ± 0.04 | 0.83 ± 0.08 | +0.8% ± 1.3% | |
+| Own mocks for BOSS and `BGS20`, 28 December | 1.04 ± 0.04 | 1.06 ± 0.04 | 0.94 ± 0.07 | +0.3% ± 1.1% | The galaxies of the first mocks clustered 8% to 12% too little |
+| Maps stretched, not galaxies moved, 28 December | 1.02 ± 0.04 | 1.02 ± 0.04 | 1.02 ± 0.06 | +0.1% ± 1.2% | Moving the galaxies also changes the density of a sample. A known stretch of 1.9% in `BOSS2` came out as 5.0% |
+| The frozen method, 29 December | 1.018 ± 0.055 | 0.996 ± 0.059 | 1.079 ± 0.079 | +0.7% ± 1.5% | Everything under [What changes](#what-changes), and larger errors after the test set |
+| The same without the mistakes, 31 December | 1.025 ± 0.055 | 0.996 ± 0.059 | 1.102 ± 0.078 | +0.8% ± 1.5% | [The correction](#the-correction-of-31-december-2026) |
+
+The errors of the first three do not contain the recipes for the galaxies, other universes, and the test set.

@@ -1,7 +1,0 @@
-n=1e-04 swater  N=   726 top300 R>58 match<17: 0.22 (chance 0.01) corrected 0.21 | matter in 30: -0.316 truly empty 0.77 | 1s
-n=1e-04 exodus  N=  2079 top300 R>38 match<17: 0.17 (chance 0.01) corrected 0.16 | matter in 30: -0.314 truly empty 0.79 | 14s
-n=1e-04 versus  N=   182 top91 R>42 match<17: 0.09 (chance 0.00) corrected 0.08 | matter in 30: -0.340 truly empty 0.84 | 18s
-n=1e-04 voxel   N=  2292 top300 R>63 match<17: 0.27 (chance 0.01) corrected 0.26 | matter in 30: -0.326 truly empty 0.79 | 7s
-n=1e-03 swater  N=  5387 top1000 R>36 match<15: 0.56 (chance 0.03) corrected 0.55 | matter in 20: -0.506 truly empty 0.96 | 2s
-n=1e-03 exodus  N= 15384 top1000 R>25 match<15: 0.51 (chance 0.03) corrected 0.50 | matter in 20: -0.496 truly empty 0.97 | 72s
-n=1e-03 versus  N=  3049 top1000 R>27 match<15: 0.42 (chance 0.03) corrected 0.41 | matter in 20: -0.484 truly empty 0.96 | 42s

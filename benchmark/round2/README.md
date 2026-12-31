@@ -2,7 +2,7 @@
 
 It settles which finders to use for DESI, and how to do the AP test with their voids. What the scripts printed is in `output/`.
 
-The universes come from the same simulation as the first test (`../pm.c`, `../gal.c`). There are 24, seeds 101 to 124, each a cube
+The universes come from an approximate simulation (`../pm.c`, `../gal.c`). There are 24, seeds 101 to 124, each a cube
 of 1,024 Mpc/h.
 
 | Sample | Like | Galaxies per cubic Mpc/h | Bias | Universes |

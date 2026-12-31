@@ -69,4 +69,4 @@ if ! env/bin/python -c "import vast.voidfinder" 2> /dev/null; then
   get VAST; rm -rf build/VAST; cp -r finders/VAST build/VAST
   pip_ ./build/VAST
 fi
-say "done. Check it with: env/bin/python benchmark/check.py"
+say "done"

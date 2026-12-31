@@ -1,1 +1,0 @@
-exodus 8950 8973 top1000: within 4 0.61, within 8 0.76, within 15 0.89; R ratio 16-84%: 0.97-1.02

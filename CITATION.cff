@@ -1,9 +1,14 @@
 cff-version: 1.2.0
 message: "If you use the catalogs or the code, please cite the paper."
-title: "Cosmic voids from SDSS, BOSS and DESI DR1"
-type: dataset
+title: "Programs behind the cosmic void catalogs from SDSS, BOSS and DESI DR1"
+type: software
 version: "1.2"
 license: MIT
+doi: 10.5281/zenodo.25851128
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25851125
+    description: "The catalogs"
 repository-code: "https://github.com/MQQ/cosmic-void-catalogs"
 authors:
   - family-names: Mao

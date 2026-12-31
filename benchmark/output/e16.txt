@@ -1,7 +1,0 @@
-train 296s
-g1 corr with true 20 Mpc/h matter: plain count 0.9071, best linear mix 0.9111, trained 0.9252
-g2 corr with true 20 Mpc/h matter: plain count 0.9072, best linear mix 0.9113, trained 0.9246
-pl       minima 8959 | deepest 1000 true voids recovered 0.38 | found ones among 2000 deepest true 0.52 | repeat 0.35 | matter at centres -0.500
-t28      minima 5451 | deepest 1000 true voids recovered 0.33 | found ones among 2000 deepest true 0.44 | repeat 0.47 | matter at centres -0.464
-lin      minima 5945 | deepest 1000 true voids recovered 0.39 | found ones among 2000 deepest true 0.53 | repeat 0.41 | matter at centres -0.494
-trained  minima 6858 | deepest 1000 true voids recovered 0.38 | found ones among 2000 deepest true 0.52 | repeat 0.40 | matter at centres -0.497

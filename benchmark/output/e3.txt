@@ -1,8 +1,0 @@
-S1 true minima N 13732 top1000 dm20 mean -0.615, cut -0.575
-   WFtop20: fraction of 1000 deepest true minima with a galaxy-found void (top1000) within 15: 0.34; within top2000 true: 0.51
-   WFtop25: fraction of 1000 deepest true minima with a galaxy-found void (top1000) within 15: 0.34; within top2000 true: 0.48
-   WFtop30: fraction of 1000 deepest true minima with a galaxy-found void (top1000) within 15: 0.25; within top2000 true: 0.36
-S2 true minima N 13755 top1000 dm20 mean -0.615, cut -0.572
-   WFtop20: fraction of 1000 deepest true minima with a galaxy-found void (top1000) within 15: 0.34; within top2000 true: 0.51
-   WFtop25: fraction of 1000 deepest true minima with a galaxy-found void (top1000) within 15: 0.34; within top2000 true: 0.50
-   WFtop30: fraction of 1000 deepest true minima with a galaxy-found void (top1000) within 15: 0.27; within top2000 true: 0.39

@@ -4,7 +4,7 @@ One set of void catalogs from the three large public galaxy redshift surveys, th
 
 - **26,355 large voids, 109,163 small ones, and 22,177 found by VIDE 2.0,** clear of the survey edges, at redshifts 0.02 to 1.1.
 - **Every void has a probability of being truly empty of matter,** `p_empty`, learned from simulations and tested on others.
-- **The same lists from 3,843 simulated surveys,** for error bars and for what to expect.
+- **The same lists from 985 simulated surveys,** for error bars and for what to expect.
 - **Five tests of the standard model with these voids:** the growth of structure, the geometry of the universe, the lensing of the cosmic microwave background (CMB), gravity, and the cooling of the CMB.
 
 ![Galaxies (gray) and large voids (blue) of the three surveys in a slice through the plane of the celestial equator. The darker the void, the higher is the probability that it is truly empty](docs/figures/slice.png)
@@ -14,7 +14,7 @@ One set of void catalogs from the three large public galaxy redshift surveys, th
 | You want to | Go to |
 |---|---|
 | use the voids | [docs/catalog.md](docs/catalog.md): the samples, every column, how to use them, and what to be careful with |
-| get the files | The lists of the real surveys are attached to the [release](../../releases). All lists, with those of the simulated surveys, are on Zenodo (address to be added) |
+| get the files | All lists, and the numbers behind the figures and tables of the paper, are at Zenodo: [doi:10.5281/zenodo.25851125](https://doi.org/10.5281/zenodo.25851125). Those of the real surveys are also attached to the [release](../../releases) |
 | find voids in your own galaxies | [example.py](example.py): it makes a small universe, finds its voids, and shows the two functions you need |
 | check or repeat the paper | [finder/README.md](finder/README.md): every program in the order in which it ran, and what it printed |
 | know what was fixed in advance | [docs/final-method.md](docs/final-method.md) and [docs/test-set.md](docs/test-set.md), both written before the final results, with later additions that carry their date. [cloud/final](cloud/final/README.md) has the scripts of the final run in their order, and [cloud/v1.2](cloud/v1.2/README.md) those of the correction two days later |
@@ -53,7 +53,7 @@ pip install -r requirements.txt
 python example.py                                # 15 seconds, no data needed
 ```
 
-The full chain needs the public catalogs of the surveys, their simulated surveys, and the halos and the matter of the AbacusSummit simulations. It kept a machine with 192 cores busy for about 33 hours, most of them for the simulated surveys. `setup/` installs the other public finders.
+With the packages `real` and `results` from Zenodo, two programs draw every figure and write every number of the paper again, in a minute ([how](docs/catalog.md#the-files)). The full chain needs the public catalogs of the surveys, their simulated surveys, and the halos and the matter of the AbacusSummit simulations. It kept a machine with 192 cores busy for about 33 hours, most of them for the simulated surveys. `setup/` installs the other public finders.
 
 ## License and credits
 
@@ -63,4 +63,4 @@ The finder, `finder/voids.py`, is our own program, written from scratch. Its met
 
 `setup/revolver.patch` changes the program REVOLVER, which has its own license (GPL-3). It is needed only for the comparisons. REVOLVER, VIDE and the other finders are not part of this repository.
 
-The code was written by Claude (Anthropic) under the direction of the author, Qingqing Mao.
+The code was written with the help of an AI tool, Claude Code (Anthropic), under the supervision of the author, Qingqing Mao.

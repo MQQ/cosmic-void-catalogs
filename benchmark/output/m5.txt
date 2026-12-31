@@ -1,3 +1,0 @@
-S1 voids 4685 truly empty (10%) 0.44, below mean 0.93 | AUC: ZOBOV contrast 0.65, radius 0.78, core density 0.82, avg dens*R 0.69, galaxy count in 20 0.88
-   2 sigma cut (P<0.0455): keeps 526 (0.11), contrast>1.57; truly empty kept 0.79 vs rejected 0.40; matter in 20: -0.431 vs -0.275 | same number by count: 0.94 (-0.488); by radius 0.86
-   3 sigma cut (P<0.0027): keeps 128 (0.03), contrast>2.00; truly empty kept 0.92 vs rejected 0.43; matter in 20: -0.474 vs -0.287 | same number by count: 0.98 (-0.528); by radius 0.95

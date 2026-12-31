@@ -242,6 +242,7 @@ def cosmology(folder):
         put('G' + t, math(updown(R['G_' + k])))
     put('aAllFull', pm(*K['all'][:2]))
     put('GAllFull', updown(R['G_all']))
+    put('GBelow', math('%.1f\\sigma' % ((1 - R['G_all'][0]) / (R['G_all'][2] - R['G_all'][0]))))
     from cosmology import rate, OM
 
     x = {n: R['G_' + n] for n in names}
